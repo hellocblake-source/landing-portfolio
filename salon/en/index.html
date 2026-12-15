@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMIÈRE — beauty salon: cuts, colour, nails, care</title>
+<meta name="description" content="Lumière is a fictional beauty salon (portfolio demo project): haircuts, colour, manicure and treatments. Services and prices, stylists, reviews, online booking.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumière — beauty salon">
+<meta property="og:description" content="A fictional beauty salon: cuts, colour, nails, care. Demo project for portfolio.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Lumière">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Cpath d='M20 12h8v32h16v8H20z' fill='%23ff5a4f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root{--k:#0a0a0a;--w:#fff;--g:#f1f1ee;--g2:#d9d9d4;--mut:#55554f;--c:#ff5a4f;--head:"Anton","Bebas Neue",Impact,"Arial Narrow Bold","Helvetica Neue",Arial,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--k);background:var(--w);overflow-x:hidden}
+svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+h1{font-size:clamp(4rem,15.5vw,13rem)}
+h2{font-size:clamp(2.8rem,8vw,6.5rem)}
+h3{font-size:1.6rem;line-height:1.1}
+p{max-width:60ch}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.dark :focus-visible,header.top :focus-visible,footer :focus-visible{outline-color:var(--c)}
+.skip{position:absolute;left:-999px;top:0;background:var(--c);color:var(--k);padding:12px 18px;z-index:100;font-weight:700}
+.skip:focus{left:0}
+.wrap{width:min(1320px,100% - 40px);margin-inline:auto}
+section{padding:clamp(60px,9vw,130px) 0;position:relative}
+.eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;border:2px solid currentColor;padding:4px 12px;margin-bottom:20px}
+.num{font-family:var(--head);font-size:1rem;letter-spacing:.1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 .95rem var(--body);letter-spacing:.12em;text-transform:uppercase;padding:16px 30px;border:2px solid var(--k);background:var(--c);color:var(--k);text-decoration:none;cursor:pointer;min-height:50px;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translate(-4px,-4px);box-shadow:4px 4px 0 var(--k)}
+.btn.blk{background:var(--k);color:var(--w);border-color:var(--k)}
+.btn.blk:hover{box-shadow:4px 4px 0 var(--c)}
+.btn.out{background:transparent;color:inherit;border-color:currentColor}
+.btn.sm{padding:10px 20px;min-height:44px;font-size:.82rem}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--k);color:var(--w);border-bottom:3px solid var(--c)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-size:1.9rem;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.logo svg{width:34px;height:34px}
+.menu{display:flex;align-items:center;gap:28px}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a.nl{text-decoration:none;font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:8px 0;border-bottom:3px solid transparent}
+nav a.nl:hover{border-color:var(--c)}
+.tools{display:flex;align-items:center;gap:14px}
+.back{font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding:8px 0}
+.back:hover{color:var(--c)}
+.lang{display:inline-flex;border:2px solid var(--w);font-size:.8rem;font-weight:700;letter-spacing:.1em}
+.lang a,.lang span{padding:6px 12px;text-decoration:none;min-width:42px;text-align:center}
+.lang [aria-current]{background:var(--w);color:var(--k)}
+.lang a:hover{background:var(--c);color:var(--k)}
+.burger{display:none;background:none;border:2px solid var(--w);width:46px;height:46px;cursor:pointer;color:var(--w);align-items:center;justify-content:center}
+.burger svg{width:24px;height:24px}
+@media (max-width:1100px){
+.burger{display:inline-flex}
+.menu{position:absolute;left:0;right:0;top:100%;background:var(--k);flex-direction:column;align-items:stretch;gap:20px;padding:20px;border-bottom:3px solid var(--c);display:none;max-height:calc(100vh - 68px);overflow:auto}
+.menu.open{display:flex}
+nav ul{flex-direction:column;gap:2px}
+nav a.nl{display:block;font-size:1.05rem;padding:12px 0;border-bottom:1px solid #333}
+.tools{flex-wrap:wrap}
+}
+/* hero */
+.hero{padding:clamp(30px,5vw,60px) 0 0;background:var(--w)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end}
+.hero-t{grid-column:1/-1;position:relative;z-index:2}
+.hero h1 .o{color:transparent;-webkit-text-stroke:2px var(--k)}
+.hero h1 .c{background:var(--c);padding:0 .08em;display:inline-block;transform:rotate(-1.5deg)}
+.hero-l{grid-column:1/6;margin-top:clamp(24px,3.2vw,48px);align-self:start;position:relative;z-index:3}
+.hero-l p{font-size:1.15rem;margin:0 0 28px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero-r{grid-column:7/13;position:relative;margin-top:-4vw}
+.poster{background:var(--k);aspect-ratio:4/5;position:relative;overflow:hidden}
+.poster svg{width:100%;height:100%}
+.sticker{position:absolute;left:-30px;bottom:30px;background:var(--c);color:var(--k);font-family:var(--head);text-transform:uppercase;font-size:1.5rem;line-height:1;padding:16px 18px;transform:rotate(-6deg);border:3px solid var(--k)}
+.sticker small{display:block;font:700 .75rem var(--body);letter-spacing:.14em;margin-top:4px}
+@media (max-width:860px){.hero-l{grid-column:1/-1;margin-top:20px}.hero-r{grid-column:1/-1;margin-top:20px}.sticker{left:10px}}
+.marquee{background:var(--c);color:var(--k);border-block:3px solid var(--k);overflow:hidden;white-space:nowrap;margin-top:clamp(40px,6vw,80px);padding:14px 0}
+.marquee .track{display:inline-flex;animation:mq 28s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{font-family:var(--head);text-transform:uppercase;font-size:clamp(1.5rem,3.4vw,2.6rem);padding-right:1.2rem;display:inline-flex;align-items:center;gap:1.2rem}
+.marquee span::after{content:"✦";font-size:.7em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:3px solid var(--k)}
+.stats div{padding:28px 20px;border-right:3px solid var(--k)}
+.stats div:last-child{border:0}
+.stats b{font-family:var(--head);font-weight:400;font-size:clamp(2.4rem,6vw,4.5rem);line-height:1;display:block}
+.stats span{font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:560px){.stats{grid-template-columns:1fr}.stats div{border-right:0;border-bottom:3px solid var(--k)}}
+/* section head */
+.head{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end;margin-bottom:clamp(30px,5vw,60px)}
+.head h2{grid-column:1/9}
+.head p{grid-column:9/13;color:var(--mut)}
+@media (max-width:860px){.head h2,.head p{grid-column:1/-1}}
+/* services */
+.svc{background:var(--g)}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:3px solid var(--k);background:var(--w)}
+.tab{flex:1 1 160px;display:flex;align-items:center;justify-content:center;gap:10px;font:400 1.5rem var(--head);text-transform:uppercase;letter-spacing:.04em;padding:16px 18px;border:0;border-right:3px solid var(--k);background:var(--w);color:var(--k);cursor:pointer;min-height:56px}
+.tab:last-child{border-right:0}
+.tab svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square}
+.tab:hover{background:var(--g2)}
+.tab[aria-selected="true"]{background:var(--k);color:var(--c)}
+@media (max-width:620px){.tab{flex-basis:50%;border-bottom:3px solid var(--k)}.tab:nth-child(2n){border-right:0}}
+.panel{background:var(--w);border:3px solid var(--k);border-top:0;padding:clamp(16px,3vw,40px)}
+.panel ul{list-style:none;counter-reset:s}
+.panel li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr auto;gap:2px 20px;padding:20px 0;border-bottom:2px solid var(--k);align-items:baseline}
+.panel li:last-child{border:0}
+.panel li::before{content:"0" counter(s);font-family:var(--head);font-size:1.2rem;color:var(--mut);grid-row:1/3}
+.panel h3{font-size:clamp(1.5rem,3vw,2.2rem)}
+.panel .d{grid-column:2;color:var(--mut)}
+.panel .p{grid-column:3;grid-row:1/3;font-family:var(--head);font-size:clamp(1.8rem,3.5vw,2.8rem);text-align:right;line-height:1;white-space:nowrap}
+.panel .p small{display:block;font:700 .75rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.panel li:hover .p{background:var(--c);padding:0 6px}
+@media (max-width:560px){.panel li{grid-template-columns:2.2rem 1fr}.panel .p{grid-column:2;grid-row:auto;text-align:left;margin-top:6px}}
+.note{margin-top:18px;font-size:.9rem;color:var(--mut)}
+/* about */
+.about{background:var(--k);color:var(--w)}
+.about .eyebrow{color:var(--c)}
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-bottom:clamp(60px,8vw,110px)}
+.about-art{grid-column:1/6;background:var(--c);aspect-ratio:3/4;position:relative;overflow:hidden}
+.about-art svg{position:absolute;inset:0;width:100%;height:100%}
+.about-tx{grid-column:7/13;align-self:center}
+.about-tx p{color:#d4d4cf;margin:24px 0}
+.vals{list-style:none;display:grid;gap:0;border-top:2px solid #444}
+.vals li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:2px solid #444}
+.vals svg{flex:none;width:30px;height:30px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:square}
+@media (max-width:860px){.about-art,.about-tx{grid-column:1/-1}.about-art{aspect-ratio:1/1}}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--w)}
+.master{padding:28px;border-right:3px solid var(--w);background:var(--k)}
+.master:last-child{border-right:0}
+.master:nth-child(2){background:var(--w);color:var(--k)}
+.master svg{width:100%;max-width:220px;aspect-ratio:1;margin-bottom:20px}
+.master .role{font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:8px 0 12px;color:var(--c)}
+.master:nth-child(2) .role{color:var(--k);background:var(--c);display:inline-block;padding:2px 8px}
+.master p{font-size:.97rem}
+@media (max-width:860px){.team{grid-template-columns:1fr}.master{border-right:0;border-bottom:3px solid var(--w)}.master:last-child{border:0}}
+/* slider */
+.cmp{position:relative;aspect-ratio:16/9;border:3px solid var(--k);overflow:hidden;--pos:50%;user-select:none;touch-action:pan-y;max-width:1000px;margin-left:auto}
+.cmp .layer{position:absolute;inset:0}
+.cmp .after{background:linear-gradient(135deg,var(--c),#ffa49c 60%,#fff)}
+.cmp .before{background:linear-gradient(135deg,#bdbdb8,#7c7c78);clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.cmp .layer svg{width:100%;height:100%}
+.chip{position:absolute;top:0;background:var(--k);color:var(--w);font:400 1.3rem var(--head);text-transform:uppercase;letter-spacing:.06em;padding:6px 18px}
+.chip.l{left:0}.chip.r{right:0;background:var(--w);color:var(--k)}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:4px;background:var(--k);transform:translateX(-50%);pointer-events:none}
+.handle i{position:absolute;top:50%;left:50%;width:54px;height:54px;background:var(--k);transform:translate(-50%,-50%) rotate(45deg);display:grid;place-items:center;border:3px solid var(--w)}
+.handle i svg{width:24px;height:24px;stroke:var(--c);fill:none;stroke-width:2.5;transform:rotate(-45deg)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp:has(input:focus-visible){outline:4px solid var(--c);outline-offset:4px}
+.ba-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end}
+.ba-grid .head{grid-column:1/-1;margin-bottom:0}
+.ba-side{grid-column:1/5}
+.ba-main{grid-column:5/13}
+@media (max-width:860px){.ba-side,.ba-main{grid-column:1/-1}}
+/* offers */
+.offers{background:var(--c);border-block:3px solid var(--k)}
+.offers .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--k);background:var(--w)}
+.offer{padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;border-right:3px solid var(--k)}
+.offer:last-child{border-right:0}
+.offer.feat{background:var(--k);color:var(--w)}
+.offer .tag{align-self:flex-start;font-weight:700;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;background:var(--c);color:var(--k);padding:4px 10px}
+.offer .big{font-family:var(--head);font-size:clamp(3.2rem,6vw,5rem);line-height:1}
+.offer.feat .big{color:var(--c)}
+.offer .big small{font:700 .85rem var(--body);letter-spacing:.12em;text-transform:uppercase;margin-left:4px}
+.offer ul{list-style:none;display:grid;gap:6px}
+.offer li::before{content:"→";font-weight:700;margin-right:10px}
+.offer .btn{margin-top:auto;align-self:flex-start}
+.offer.feat .btn.blk{background:var(--c);color:var(--k);border-color:var(--c)}
+@media (max-width:900px){.offers .grid{grid-template-columns:1fr}.offer{border-right:0;border-bottom:3px solid var(--k)}.offer:last-child{border-bottom:0}}
+/* reviews */
+.reviews .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.rev{padding:30px;border:3px solid var(--k);background:var(--w);display:flex;flex-direction:column;gap:18px}
+.rev:nth-child(1){grid-column:1/6}
+.rev:nth-child(2){grid-column:6/13;background:var(--k);color:var(--w);margin-top:50px}
+.rev:nth-child(3){grid-column:3/10;background:var(--c)}
+.rev blockquote{font-family:var(--head);text-transform:uppercase;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.12}
+.rev:nth-child(2) .stars{color:var(--c)}
+.stars{display:flex;gap:4px}
+.stars svg{width:22px;height:22px;fill:currentColor}
+.rev figcaption{font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.rev figcaption span{display:block;font-weight:500;letter-spacing:.06em;text-transform:none;opacity:.85}
+@media (max-width:860px){.rev:nth-child(n){grid-column:1/-1;margin-top:0}}
+/* booking */
+.book{background:var(--g)}
+.book-box{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.book-side{grid-column:1/6}
+.book-side p{color:var(--mut);margin:20px 0}
+.book-side ul{list-style:none;border-top:3px solid var(--k)}
+.book-side li{padding:12px 0;border-bottom:3px solid var(--k);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+.book-side li::before{content:"+ ";color:var(--k);background:var(--c);padding:0 6px;margin-right:8px}
+form{grid-column:7/13;display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--w);border:3px solid var(--k);padding:clamp(20px,3vw,38px);box-shadow:10px 10px 0 var(--k)}
+.f{display:flex;flex-direction:column;gap:6px}
+.full{grid-column:1/-1}
+label{font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+input[type=text],input[type=tel],input[type=date],select,textarea{font:inherit;color:var(--k);background:var(--w);border:2px solid var(--k);padding:12px 14px;min-height:50px;width:100%}
+textarea{resize:vertical;min-height:90px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--c);outline-offset:0;background:#fff7f6}
+.err{color:#b3261e;font-weight:700;font-size:.85rem;min-height:1.1em}
+.demo-note{font-size:.85rem;color:var(--mut)}
+.ok{display:none;grid-column:1/-1;background:var(--k);color:var(--w);padding:22px 24px;border-left:10px solid var(--c)}
+.ok.show{display:block}
+.ok h3{color:var(--c);margin-bottom:8px;font-size:2rem}
+@media (max-width:900px){.book-side,form{grid-column:1/-1}}
+@media (max-width:520px){form{grid-template-columns:1fr}}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.faq-grid .head{grid-column:1/-1}
+.faq-list{grid-column:3/13;border-top:3px solid var(--k)}
+@media (max-width:860px){.faq-list{grid-column:1/-1}}
+details{border-bottom:3px solid var(--k)}
+summary{cursor:pointer;list-style:none;font-family:var(--head);text-transform:uppercase;font-size:clamp(1.4rem,3vw,2.2rem);padding:22px 56px 22px 0;position:relative;min-height:56px;line-height:1.1}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:42px;height:42px;background:var(--k);color:var(--c);display:grid;place-items:center;font:400 1.8rem var(--body)}
+details[open] summary::after{content:"–";background:var(--c);color:var(--k)}
+details p{color:var(--mut);padding:0 0 24px;max-width:60ch}
+/* map */
+.contact-sec{background:var(--k);color:var(--w)}
+.contact-sec .eyebrow{color:var(--c)}
+.map-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:0;border:3px solid var(--w)}
+.map{grid-column:1/9;min-height:360px;background:#1b1b1b}
+.map svg{width:100%;height:100%;min-height:360px}
+.contact{grid-column:9/13;padding:30px;background:var(--c);color:var(--k)}
+.contact h3{font-size:2.4rem;margin-bottom:12px}
+.contact address{font-style:normal;font-weight:700;font-size:1.1rem}
+.hours{list-style:none;margin:18px 0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px solid var(--k);font-weight:500}
+@media (max-width:860px){.map,.contact{grid-column:1/-1}}
+/* footer */
+footer{background:var(--w);color:var(--k);border-top:3px solid var(--k);padding:40px 0 30px}
+footer .big{font-family:var(--head);text-transform:uppercase;font-size:clamp(4rem,19vw,17rem);line-height:.85;letter-spacing:.01em;margin-bottom:24px;overflow:hidden}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+footer .demo{margin-top:24px;padding:16px 20px;background:var(--k);color:var(--w);font-size:.9rem;max-width:none}
+footer .demo strong{color:var(--c)}
+/* motion */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.js .rv{opacity:1;transform:none}
+.marquee{overflow-x:auto}
+}
+</style>
+<meta name="author" content="Catherine Black">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></symbol>
+<symbol id="i-color" viewBox="0 0 24 24"><path d="M12 3c3.5 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2.5-6 6-10z"/><path d="M9.5 14a2.8 2.8 0 0 0 2.5 2.6"/></symbol>
+<symbol id="i-nail" viewBox="0 0 24 24"><path d="M9 21v-7M15 21v-7M9 14a3 3 0 0 1-3-3V8h12v3a3 3 0 0 1-3 3z"/><path d="M12 8V3M10 3h4"/></symbol>
+<symbol id="i-care" viewBox="0 0 24 24"><path d="M12 21c-4-3-7-6-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 4-3 7-7 10z"/><path d="M12 9v6M9 12h6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 2.9 6.6 7.1.7-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.3l7.1-.7z"/></symbol>
+</defs>
+</svg>
+
+<header class="top">
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="Lumière — beauty salon, back to top">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#ff5a4f"/><path d="M20 10h9v34h16v10H20z" fill="#0a0a0a"/></svg>
+<span>Lumière</span></a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<div class="menu" id="menu">
+<nav aria-label="Main menu"><ul>
+<li><a class="nl" href="#services">Services</a></li>
+<li><a class="nl" href="#about">About</a></li>
+<li><a class="nl" href="#results">Results</a></li>
+<li><a class="nl" href="#offers">Offers</a></li>
+<li><a class="nl" href="#reviews">Reviews</a></li>
+<li><a class="nl" href="#contacts">Contact</a></li>
+</ul></nav>
+<div class="tools">
+<a class="back" href="../../index.html">← Portfolio</a>
+<a class="btn sm" href="#booking">Book now</a>
+</div>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding-bottom:0">
+<div class="wrap">
+<div class="hero-grid">
+<div class="hero-t rv"><span class="eyebrow">Beauty salon · Issue 01</span>
+<h1>Hair<br><span class="o">is</span> <span class="c">attitude</span></h1></div>
+<div class="hero-l rv">
+<p>Lumière is a cut, colour and care studio for people who like their beauty bold. Sharp lines, honest advice, zero filler.</p>
+<div class="cta-row"><a class="btn" href="#booking">Book online →</a><a class="btn out" href="#services">See services</a></div>
+</div>
+<div class="hero-r rv">
+<div class="poster" role="img" aria-label="Poster-style illustration: a bold bob haircut silhouette on a coral circle">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="400" height="500" fill="#0a0a0a"/>
+<circle cx="200" cy="210" r="150" fill="#ff5a4f"/>
+<path d="M110 400c-30-120 0-250 90-250s120 130 90 250z" fill="#0a0a0a"/>
+<path d="M130 210c0-60 30-80 70-80s70 20 70 80c-30-24-50-30-70-30s-40 6-70 30z" fill="#fff"/>
+<ellipse cx="200" cy="250" rx="52" ry="68" fill="#fff"/>
+<path d="M148 240c10-50 40-70 52-70s42 20 52 70c-20-26-34-34-52-34s-32 8-52 34z" fill="#0a0a0a"/>
+<path d="M176 290q24 16 48 0" stroke="#ff5a4f" stroke-width="7" fill="none"/>
+<path d="M0 440h400M0 460h400" stroke="#fff" stroke-width="2"/>
+<text x="20" y="490" font-family="Anton,Impact,sans-serif" font-size="30" fill="#fff" letter-spacing="3">LUMIÈRE — N°01</text>
+<path d="M340 30l10 22 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z" fill="#fff"/>
+</svg>
+</div>
+<div class="sticker" aria-hidden="true">−15%<small>First visit</small></div>
+</div>
+</div>
+</div>
+<div class="marquee" aria-hidden="true"><div class="track">
+<span>Cuts</span><span>Colour</span><span>Nails</span><span>Care</span><span>Book today</span><span>Cuts</span><span>Colour</span><span>Nails</span><span>Care</span><span>Book today</span>
+<span>Cuts</span><span>Colour</span><span>Nails</span><span>Care</span><span>Book today</span><span>Cuts</span><span>Colour</span><span>Nails</span><span>Care</span><span>Book today</span>
+</div></div>
+<div class="stats">
+<div><b>12</b><span>Years in the game</span></div>
+<div><b>4.9</b><span>Average guest rating</span></div>
+<div><b>3500+</b><span>Happy guests</span></div>
+</div>
+</section>
+
+<section class="svc" id="services" aria-labelledby="t-serv">
+<div class="wrap">
+<div class="head rv"><h2 id="t-serv">Services<br>&amp; prices</h2><p>Pick a category to see details and approximate prices.</p></div>
+<div class="rv">
+<div class="tabs" role="tablist" aria-label="Service categories" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel" tabindex="0"></div>
+<p class="note">Prices are approximate and depend on hair length and density. This is a demo price list.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about" aria-labelledby="t-about">
+<div class="wrap">
+<div class="about-grid">
+<div class="about-art rv" role="img" aria-label="Abstract black and white illustration with bold geometric shapes">
+<svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="40" y="40" width="320" height="440" fill="#0a0a0a"/><circle cx="200" cy="230" r="110" fill="#fff"/><path d="M60 480c10-110 70-150 140-150s130 40 140 150z" fill="#0a0a0a" stroke="#fff" stroke-width="6"/><rect x="250" y="70" width="90" height="90" fill="#ff5a4f"/><path d="M80 90h120M80 110h90M80 130h60" stroke="#fff" stroke-width="6"/></svg>
+</div>
+<div class="about-tx rv">
+<span class="eyebrow">About the salon</span>
+<h2 id="t-about">No fluff.<br>Just craft.</h2>
+<p>We opened Lumière so that a visit to your stylist feels like stepping into a magazine shoot, minus the stress. A bright room, honest advice, and a team that listens more than it talks.</p>
+<ul class="vals">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-care"/></svg><span>Gentle formulas with no harsh smells</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-color"/></svg><span>Shade and shape chosen just for you</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><span>A free consultation before every service</span></li>
+</ul>
+</div>
+</div>
+<div class="head rv"><h2>The<br>stylists</h2></div>
+<div class="team">
+<article class="master rv">
+<svg viewBox="0 0 150 150" role="img" aria-label="Avatar of stylist Alina Veres"><rect width="150" height="150" fill="#ff5a4f"/><path d="M36 100c-8-50 14-72 39-72s47 22 39 72c-6-26-18-38-39-38s-33 12-39 38z" fill="#0a0a0a"/><ellipse cx="75" cy="78" rx="28" ry="34" fill="#fff"/><path d="M47 76c0-30 14-42 28-42s28 12 28 42c-6-14-14-20-28-20s-22 6-28 20z" fill="#0a0a0a"/><path d="M30 150c4-34 24-44 45-44s41 10 45 44z" fill="#0a0a0a"/><path d="M66 88q9 7 18 0" stroke="#0a0a0a" stroke-width="2.5" fill="none"/></svg>
+<h3>Alina Veres</h3><div class="role">Stylist and colourist</div><p>Fifteen years of working with colour, from soft blonde to deep copper.</p></article>
+<article class="master rv">
+<svg viewBox="0 0 150 150" role="img" aria-label="Avatar of stylist Mira Soldan"><rect width="150" height="150" fill="#0a0a0a"/><path d="M40 70c0-34 16-46 35-46s35 12 35 46c0 22 6 34 12 46-14 6-26 0-30-10H58c-4 10-16 16-30 10 6-12 12-24 12-46z" fill="#ff5a4f"/><ellipse cx="75" cy="76" rx="26" ry="32" fill="#fff"/><path d="M49 70c4-18 14-26 26-26s22 8 26 26c-8-8-16-10-26-10s-18 2-26 10z" fill="#ff5a4f"/><path d="M30 150c4-34 24-44 45-44s41 10 45 44z" fill="#fff"/><path d="M66 86q9 7 18 0" stroke="#0a0a0a" stroke-width="2.5" fill="none"/></svg>
+<h3>Mira Soldan</h3><div class="role">Top stylist</div><p>Creates cuts that are easy to style at home, and teaches her guests how.</p></article>
+<article class="master rv">
+<svg viewBox="0 0 150 150" role="img" aria-label="Avatar of nail artist Elsa Ranich"><rect width="150" height="150" fill="#fff"/><circle cx="75" cy="38" r="16" fill="#0a0a0a"/><path d="M42 80c-2-30 12-48 33-48s35 18 33 48c-6-18-16-26-33-26s-27 8-33 26z" fill="#0a0a0a"/><ellipse cx="75" cy="80" rx="26" ry="32" fill="#f1f1ee" stroke="#0a0a0a" stroke-width="3"/><path d="M49 74c3-16 12-24 26-24s23 8 26 24c-8-8-16-10-26-10s-18 2-26 10z" fill="#0a0a0a"/><path d="M30 150c4-34 24-44 45-44s41 10 45 44z" fill="#ff5a4f"/><path d="M66 90q9 7 18 0" stroke="#0a0a0a" stroke-width="2.5" fill="none"/></svg>
+<h3>Elsa Ranich</h3><div class="role">Nail and care specialist</div><p>Flawless nail shapes and spa rituals you will not want to leave.</p></article>
+</div>
+</div>
+</section>
+
+<section id="results" aria-labelledby="t-res">
+<div class="wrap">
+<div class="ba-grid">
+<div class="ba-side rv"><span class="eyebrow">Results</span><h2 id="t-res">Before<br>/ after</h2><p style="margin-top:20px;color:var(--mut)">Drag the slider to see the difference. The illustration is conceptual.</p></div>
+<div class="ba-main rv">
+<div class="cmp" id="cmp" role="group" aria-label="Before and after colouring comparison">
+<div class="layer after"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none"><path d="M-20 130C120 60 220 200 380 130S650 60 820 140" stroke="#fff" stroke-opacity=".7" stroke-width="30"/><path d="M-20 210C140 140 240 280 400 210S660 140 820 220" stroke="#0a0a0a" stroke-opacity=".25" stroke-width="22"/><path d="M-20 290C120 220 240 360 400 290S660 220 820 300" stroke="#fff" stroke-opacity=".7" stroke-width="30"/><path d="M-20 370C140 300 240 440 400 370S660 300 820 380" stroke="#0a0a0a" stroke-opacity=".25" stroke-width="20"/></g></svg></div>
+<div class="layer before"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none"><path d="M-20 130C100 100 240 160 380 130S680 100 820 140" stroke="#55554f" stroke-opacity=".7" stroke-width="10"/><path d="M-20 170C120 140 260 200 400 170S680 140 820 180" stroke="#55554f" stroke-opacity=".6" stroke-width="8"/><path d="M-20 250C100 220 240 280 380 250S680 220 820 260" stroke="#55554f" stroke-opacity=".7" stroke-width="10"/><path d="M-20 330C120 300 260 360 400 330S680 300 820 340" stroke="#55554f" stroke-opacity=".6" stroke-width="8"/><path d="M-20 400C120 370 260 430 400 400S680 370 820 410" stroke="#55554f" stroke-opacity=".6" stroke-width="8"/></g></svg></div>
+<span class="chip l">Before</span><span class="chip r">After</span>
+<div class="handle" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></i></div>
+<input type="range" min="0" max="100" value="50" id="cmpRange" aria-label="Comparison slider: before on the left, after on the right">
+</div>
+<p class="note">Soft toning and care: from dull strands to living shine.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="offers" id="offers" aria-labelledby="t-off">
+<div class="wrap">
+<div class="head rv"><h2 id="t-off">Memberships<br>&amp; offers</h2><p style="color:var(--k)">Perks for regular guests.</p></div>
+<div class="grid">
+<article class="offer rv"><span class="tag">New guests</span><h3>First visit</h3><div class="big">15%<small>off</small></div><ul><li>On any service</li><li>Free consultation</li><li>Valid for 30 days</li></ul><a class="btn blk" href="#booking">I want this</a></article>
+<article class="offer feat rv"><span class="tag">Membership</span><h3>Lumière Glow</h3><div class="big">$129<small>/ month</small></div><ul><li>Two blow-dries and one treatment</li><li>20% off manicures</li><li>Priority booking</li></ul><a class="btn blk" href="#booking">I want this</a></article>
+<article class="offer rv"><span class="tag">Together</span><h3>Bring a friend</h3><div class="big">$15<small>off each</small></div><ul><li>A discount for you and your friend</li><li>Book the same time slot</li><li>Tea and dessert on us</li></ul><a class="btn blk" href="#booking">I want this</a></article>
+</div>
+</div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="t-rev">
+<div class="wrap">
+<div class="head rv"><h2 id="t-rev">Guests<br>talk</h2><p>What our guests say.</p></div>
+<div class="grid">
+<figure class="rev rv"><div class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“I came for colour and left feeling like I had been to a spa. The shade came out exactly as I dreamed.”</blockquote><figcaption>Katherine M.<span>Colour</span></figcaption></figure>
+<figure class="rev rv"><div class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“Mira understood me instantly. The cut has held its shape for two months, and styling takes five minutes.”</blockquote><figcaption>Daria K.<span>Haircut</span></figcaption></figure>
+<figure class="rev rv"><div class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“So cosy and calm. Elsa's manicure is perfect, and I wore it chip-free for over three weeks.”</blockquote><figcaption>Irene P.<span>Manicure</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="book" id="booking" aria-labelledby="t-book">
+<div class="wrap">
+<div class="book-box">
+<div class="book-side rv">
+<span class="eyebrow">Online booking</span>
+<h2 id="t-book">Pick<br>your slot</h2>
+<p>Fill in the form and we will confirm your booking and send a reminder.</p>
+<ul><li>No prepayment</li><li>Reschedule up to 24 hours before</li><li>Reminder the day before</li></ul>
+</div>
+<form id="bookForm" class="rv" novalidate>
+<div class="f full"><label for="fService">Service</label><select id="fService" required><option value="">Choose…</option></select><span class="err" id="eService" role="alert"></span></div>
+<div class="f"><label for="fDate">Date</label><input type="date" id="fDate" required><span class="err" id="eDate" role="alert"></span></div>
+<div class="f"><label for="fTime">Time</label><select id="fTime" required><option value="">Choose…</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select><span class="err" id="eTime" role="alert"></span></div>
+<div class="f"><label for="fName">Your name</label><input type="text" id="fName" autocomplete="name" required><span class="err" id="eName" role="alert"></span></div>
+<div class="f"><label for="fPhone">Phone</label><input type="tel" id="fPhone" autocomplete="tel" placeholder="+1 (000) 000-0000"></div>
+<div class="f full"><label for="fNote">Notes (optional)</label><textarea id="fNote"></textarea></div>
+<div class="f full"><button class="btn" type="submit">Book now →</button></div>
+<p class="demo-note full">Demo form: nothing is sent anywhere.</p>
+<div class="ok" id="ok" role="status" tabindex="-1"></div>
+</form>
+</div>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="t-faq">
+<div class="wrap">
+<div class="faq-grid">
+<div class="head rv"><h2 id="t-faq">Questions?</h2><p>Frequently asked questions.</p></div>
+<div class="faq-list rv">
+<details><summary>Do I need to pay in advance?</summary><p>No. Bookings are confirmed without prepayment. Just let us know 24 hours ahead if you need to cancel.</p></details>
+<details><summary>How do I choose a service if I am unsure?</summary><p>Book a free consultation. A stylist will assess your hair and suggest a few options.</p></details>
+<details><summary>Can I bring a child?</summary><p>Yes, we have a small kids' corner. Children's haircuts are by appointment.</p></details>
+<details><summary>What products do you use?</summary><p>Professional gentle formulas with no harsh smells. For sensitive skin we choose hypoallergenic products.</p></details>
+<details><summary>How do I reschedule or cancel?</summary><p>Call or message us at least 24 hours before your visit and we will find a new time.</p></details>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact-sec" id="contacts" aria-labelledby="t-con">
+<div class="wrap">
+<div class="head rv"><h2 id="t-con">Find<br>us</h2><p style="color:#d4d4cf">Come and visit.</p></div>
+<div class="map-grid rv">
+<div class="map" role="img" aria-label="Schematic map: Lumière salon at a street corner">
+<svg viewBox="0 0 700 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="700" height="460" fill="#1b1b1b"/>
+<g fill="#2a2a2a"><rect x="40" y="40" width="130" height="90"/><rect x="200" y="30" width="120" height="100"/><rect x="400" y="40" width="110" height="90"/><rect x="540" y="30" width="120" height="100"/><rect x="40" y="190" width="130" height="80"/><rect x="200" y="190" width="120" height="80"/><rect x="540" y="200" width="120" height="70"/><rect x="40" y="320" width="130" height="110"/><rect x="200" y="330" width="120" height="100"/><rect x="400" y="320" width="110" height="110"/><rect x="540" y="320" width="120" height="110"/></g>
+<g stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="14 12"><path d="M0 160H700"/><path d="M360 0V460"/></g>
+<path d="M0 300L700 270" stroke="#555" stroke-width="3" fill="none"/>
+<g transform="translate(360 160)"><rect x="-70" y="-70" width="140" height="140" fill="#ff5a4f" opacity=".18"/><path d="M0 0l-26-52h52z" fill="#ff5a4f"/><rect x="-26" y="-92" width="52" height="42" fill="#ff5a4f"/><rect x="-10" y="-80" width="20" height="18" fill="#0a0a0a"/></g>
+<text x="404" y="130" font-family="Anton,Impact,sans-serif" font-size="30" letter-spacing="2" fill="#fff">LUMIÈRE</text>
+</svg>
+</div>
+<div class="contact">
+<h3>Lumière Salon</h3>
+<address>12 Quiet Alley, Clearhill</address>
+<p>The address is fictional.</p>
+<ul class="hours"><li><span>Mon–Fri</span><span>10 am–8 pm</span></li><li><span>Saturday</span><span>10 am–6 pm</span></li><li><span>Sunday</span><span>11 am–5 pm</span></li></ul>
+<p>Phone: +1 (000) 000-0000 (demo)</p>
+<p style="margin-top:18px"><a class="btn blk sm" href="#booking">Book now</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="big" aria-hidden="true">Lumière</div>
+<div class="row">
+<span>Beauty with attitude.</span>
+<a href="../../index.html">← Portfolio</a>
+</div>
+<p class="demo"><strong>Demo project for portfolio</strong> &middot; A fictional salon. All names, addresses and prices are made up.</p>
+</div>
+<p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Site design &amp; development: © 2026 Catherine Black · <span class="eml" data-u="hello.c.blake" data-d="gmail.com"><noscript>hello.c.blake [at] gmail.com</noscript></span></p>
+</footer>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var S=[
+{id:'cut',name:'Cuts',items:[["Women's haircut",'Consultation, wash, cut and style','$55','from 60 min'],["Men's haircut",'Classic or modern shape, styled','$35','from 45 min'],['Trim','Refresh the shape and remove split ends','$25','30 min'],['Blow-dry styling','Curls, volume or sleek party style','$40','from 40 min']]},
+{id:'color',name:'Colour',items:[['Single-process colour','Permanent or gentle formula, your choice','$95','from 2 h'],['Air touch / highlights','Soft light accents with no harsh lines','$170','from 3.5 h'],['Toning','Refresh your shade and shine','$65','1.5 h'],['Complex colouring','Multi-step techniques and colour correction','$215','from 4 h']]},
+{id:'nail',name:'Nails',items:[['Classic manicure','Cuticle care and nail shaping','$30','45 min'],['Gel manicure','Gel polish in a palette of 80 shades','$45','1.5 h'],['Gel pedicure','Machine treatment and polish','$55','1.5 h'],['Nail art','Nude, artistic and French designs','from $5','on request']]},
+{id:'care',name:'Care',items:[['Hair botox','Deep repair and smoothness','$85','1.5 h'],['Keratin smoothing','Smoothness and shine for up to three months','$130','from 3 h'],['Scalp spa ritual','Exfoliation, massage and a nourishing mask','$50','60 min'],['Express treatment','Mask and professional blow-dry','$32','30 min']]}];
+var ERR='Please fill in this field.',LOC='en-US';
+var OK_T='Thank you, {name}!',OK_P='We look forward to seeing you: {service}, {date} at {time}. A confirmation will follow by phone.',OK_D='This is a demo: nothing was sent anywhere.';
+var bg=document.getElementById('burger'),mn=document.getElementById('menu');
+bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mn.addEventListener('click',function(e){if(e.target.closest('a')){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+var tabs=document.getElementById('tabs'),panel=document.getElementById('panel'),btns=[];
+var icons={cut:'i-cut',color:'i-color',nail:'i-nail',care:'i-care'};
+S.forEach(function(c,i){
+ var b=document.createElement('button');b.type='button';b.className='tab';b.setAttribute('role','tab');
+ b.id='tab-'+c.id;b.setAttribute('aria-controls','panel');
+ b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#'+icons[c.id]+'"/></svg>'+c.name;
+ b.addEventListener('click',function(){sel(i,false)});
+ b.addEventListener('keydown',function(e){var n=null;
+  if(e.key==='ArrowRight')n=(i+1)%S.length;else if(e.key==='ArrowLeft')n=(i-1+S.length)%S.length;
+  else if(e.key==='Home')n=0;else if(e.key==='End')n=S.length-1;
+  if(n!==null){e.preventDefault();sel(n,true)}});
+ tabs.appendChild(b);btns.push(b);
+});
+function sel(i,focus){
+ btns.forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});
+ panel.setAttribute('aria-labelledby',btns[i].id);
+ var h='<ul>';
+ S[i].items.forEach(function(it){h+='<li><h3>'+it[0]+'</h3><div class="d">'+it[1]+'</div><div class="p">'+it[2]+'<small>'+it[3]+'</small></div></li>'});
+ panel.innerHTML=h+'</ul>';
+ if(focus)btns[i].focus();
+}
+sel(0,false);
+var sv=document.getElementById('fService');
+S.forEach(function(c){var g=document.createElement('optgroup');g.label=c.name;c.items.forEach(function(it){var o=document.createElement('option');o.textContent=it[0];g.appendChild(o)});sv.appendChild(g)});
+var cmp=document.getElementById('cmp'),rg=document.getElementById('cmpRange');
+function setPos(){cmp.style.setProperty('--pos',rg.value+'%');rg.setAttribute('aria-valuetext',rg.value+'%')}
+rg.addEventListener('input',setPos);setPos();
+var form=document.getElementById('bookForm'),d=document.getElementById('fDate');
+var now=new Date(),pad=function(n){return(n<10?'0':'')+n};
+d.min=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+function chk(id,eid){var el=document.getElementById(id),er=document.getElementById(eid);
+ var bad=!el.value.trim();er.textContent=bad?ERR:'';el.setAttribute('aria-invalid',bad);return !bad}
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ var a=chk('fService','eService'),b=chk('fDate','eDate'),c=chk('fTime','eTime'),n=chk('fName','eName');
+ var ok=document.getElementById('ok');
+ if(!(a&&b&&c&&n)){ok.className='ok';ok.innerHTML='';return}
+ var dt=new Date(d.value+'T12:00:00');
+ var ds=isNaN(dt)?d.value:dt.toLocaleDateString(LOC,{day:'numeric',month:'long',year:'numeric'});
+ var nm=document.getElementById('fName').value.trim().replace(/[<>&"]/g,'');
+ var s=sv.options[sv.selectedIndex].text;
+ ok.textContent='';var h3=document.createElement('h3');h3.textContent=OK_T.replace('{name}',nm);var p1=document.createElement('p');p1.textContent=OK_P.replace('{service}',s).replace('{date}',ds).replace('{time}',document.getElementById('fTime').value);var p2=document.createElement('p');p2.style.cssText='margin-top:8px;font-size:.9rem';p2.textContent=OK_D;ok.appendChild(h3);ok.appendChild(p1);ok.appendChild(p2);
+ ok.className='ok show';ok.focus();
+});
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var rv=document.querySelectorAll('.rv');
+if(!rm&&'IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+ rv.forEach(function(el){io.observe(el)});
+}else{rv.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>

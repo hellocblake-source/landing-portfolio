@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warm Crumb — a cosy café and bakery</title>
+<meta name="description" content="Warm Crumb is a fictional cosy café: fresh pastry, coffee, brunch and desserts. Demo project for a portfolio.">
+<meta name="theme-color" content="#3F6150">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Warm Crumb — a cosy café">
+<meta property="og:description" content="Fresh pastry from six in the morning, good coffee and a seat saved for you. Demo project for a portfolio.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Warm Crumb">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233F6150'/%3E%3Cpath d='M14 46a18 18 0 0 1 36 0z' fill='%23fff'/%3E%3Cpath d='M24 36l4 6M32 33l4 9M40 36l3 6' stroke='%233F6150' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script>document.documentElement.className+=' js';</script>
+<style>
+:root{--bg:#FFFFFF;--bg2:#F4F5F4;--ink:#2A2D2C;--mute:#566160;--sage:#3F6150;--sage-l:#E3EBE6;--line:#D9DDDB;
+--f-body:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--f-head:"Outfit","Work Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-body);font-size:1rem;line-height:1.7;color:var(--ink);background:var(--bg);overflow-x:hidden}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--f-head);font-weight:300;line-height:1.15;margin:0 0 .6em;color:var(--ink);letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,6vw,3.8rem)}
+h2{font-size:clamp(1.7rem,4vw,2.5rem)}
+h3{font-size:1.2rem;font-weight:400}
+p{margin:0 0 1.1em}
+a{color:var(--sage)}
+.hand{display:block;font-family:var(--f-head);font-weight:500;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:12px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:56px 0}
+.sec-head{margin-bottom:40px;max-width:560px}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{top:8px}
+.util{background:var(--bg2);border-bottom:1px solid var(--line);font-size:.875rem}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;min-height:40px;gap:12px}
+.util a{color:var(--ink);text-decoration:none;padding:6px 4px}
+.util a:hover{color:var(--sage);text-decoration:underline}
+.lang{border:1px solid var(--ink);padding:2px 14px!important;letter-spacing:.08em}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--f-head);font-weight:500;font-size:1.2rem;letter-spacing:.02em;white-space:nowrap}
+.brand svg{width:36px;height:36px;flex:none}
+nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 20px}
+nav.main.open{display:block}
+nav.main ul{list-style:none;margin:0;padding:0;display:grid}
+nav.main a.link{display:block;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
+nav.main a.link:hover{color:var(--sage)}
+.nav-book{margin-top:16px}
+.burger{width:44px;height:44px;border:1px solid var(--ink);background:var(--bg);cursor:pointer;display:grid;place-items:center;padding:0;color:var(--ink)}
+.burger span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.btn.book-top{display:none}
+.bar-r{display:flex;align-items:center;gap:10px}
+.btn{display:inline-block;font:500 .95rem var(--f-body);letter-spacing:.04em;text-decoration:none;text-align:center;border:1px solid var(--sage);border-radius:2px;padding:13px 28px;cursor:pointer;background:var(--sage);color:#fff;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:#2F4D3F;transform:translateY(-2px)}
+.btn.alt,.btn.ghost{background:transparent;color:var(--sage)}
+.btn.alt:hover,.btn.ghost:hover{background:var(--sage-l)}
+.btn.sm{padding:9px 20px;font-size:.9rem}
+.wave{display:none}
+.hero{padding:40px 0 64px;background:var(--bg)}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero p.lead{font-size:1.1rem;max-width:32em;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:6px 16px;font-size:.9rem;margin:0}
+.pill i{width:9px;height:9px;border-radius:50%;background:#777;flex:none}
+.pill.is-open i{background:#2F7D32}
+.pill.is-closed i{background:#B3261E}
+.hero-art{position:relative;max-width:460px;width:100%;margin-inline:auto;aspect-ratio:1/1}
+.blob{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line);background:var(--bg2)}
+.hero-art .ill{position:absolute}
+.hero-art .a1{width:50%;left:25%;top:16%}
+.hero-art .a2{width:26%;left:8%;bottom:14%}
+.hero-art .a3{width:26%;right:8%;bottom:14%}
+#menu{background:var(--bg2)}
+.tabs{display:none;gap:4px;margin-bottom:32px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.js .tabs{display:flex}
+.tab{font:500 .95rem var(--f-body);letter-spacing:.04em;color:var(--mute);background:none;border:0;border-bottom:2px solid transparent;padding:12px 18px;cursor:pointer;margin-bottom:-1px}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--sage);border-bottom-color:var(--sage)}
+.panel-title{display:none}
+.js .panel-wrap[hidden]{display:none}
+.panel-wrap+.panel-wrap{margin-top:32px}
+.js .panel-wrap+.panel-wrap{margin-top:0}
+.panel{display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card{background:var(--bg);border:1px solid var(--line);padding:24px}
+.item{background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0}
+.item .top{display:flex;align-items:baseline;gap:10px}
+.item .nm{font-family:var(--f-head);font-weight:400;font-size:1.1rem}
+.item .dots{flex:1}
+.item .pr{font-family:var(--f-head);font-weight:500;color:var(--sage);white-space:nowrap}
+.item p{margin:4px 0 0;color:var(--mute);font-size:.95rem}
+#week{background:var(--bg)}
+.week{display:grid;gap:32px;align-items:center;border:1px solid var(--line);padding:28px}
+.week .art{background:var(--bg2);border-radius:50%;max-width:260px;width:100%;margin-inline:auto;padding:36px;aspect-ratio:1/1;display:grid;place-items:center}
+.week .art .ill{width:100%;height:auto}
+.price-big{font-family:var(--f-head);font-weight:300;font-size:2rem;color:var(--sage)}
+.price-big small{font:400 .95rem var(--f-body);color:var(--mute);margin-left:10px}
+#story{background:var(--bg2)}
+.story{display:grid;gap:40px;align-items:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{padding-left:30px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:.75em;width:16px;height:1px;background:var(--sage)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0;border-top:1px solid var(--line)}
+.stat{padding:24px 12px 24px 0;border-bottom:1px solid var(--line)}
+.stat b{display:block;font-family:var(--f-head);font-weight:200;font-size:2.8rem;line-height:1.1;color:var(--sage)}
+.stat span{font-size:.9rem;color:var(--mute)}
+#gallery{background:var(--bg)}
+.gal{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.gal figure{margin:0;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.gal figure:hover{border-color:var(--sage);transform:translateY(-3px)}
+.gal .pic{padding:28px;display:grid;place-items:center;background:var(--bg2)}
+.gal .ill{width:60%;max-width:130px;height:auto}
+.gal figcaption{padding:12px 16px;font-family:var(--f-head);font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+#offers{background:var(--bg2)}
+.offers{display:grid;gap:32px}
+.promos{display:grid;gap:16px}
+.promo{position:relative}
+.promo .tag{display:block;font-family:var(--f-head);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:8px}
+.promo h3{margin-bottom:6px;font-size:1.15rem}
+.promo p{margin:0;color:var(--mute)}
+.loyal{background:var(--bg);border:1px solid var(--sage);padding:28px}
+.loyal h3{font-size:1.5rem;font-weight:300}
+.loyal p{color:var(--mute)}
+.stamps{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stamp{width:100%;aspect-ratio:1/1;border-radius:50%;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:300 1.1rem var(--f-head);cursor:pointer;display:grid;place-items:center;padding:0;transition:background .2s,transform .2s}
+.stamp:hover{border-color:var(--sage);transform:scale(1.06)}
+.stamp svg{width:50%;height:50%;display:none}
+.stamp[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#fff}
+.stamp[aria-pressed="true"] .n{display:none}
+.stamp[aria-pressed="true"] svg{display:block}
+.stamp.gift{cursor:default;border-style:dashed;border-color:var(--sage);color:var(--sage);font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.stamp.gift:hover{transform:none}
+.loyal.done .stamp.gift{background:var(--sage-l);border-style:solid}
+.loy-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.loy-status{font-weight:500}
+.loy-msg{min-height:1.7em;margin:12px 0 0;color:var(--sage);font-weight:500}
+#reviews{background:var(--bg)}
+.revs{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.rev{margin:0;display:flex;flex-direction:column;gap:14px;background:var(--bg2);border:0}
+.rev .stars{color:var(--sage);letter-spacing:4px;font-size:.95rem}
+.rev blockquote{margin:0;font-family:var(--f-head);font-weight:300;font-size:1.1rem;line-height:1.6}
+.rev blockquote p{margin:0}
+.rev footer{margin-top:auto;font-weight:500}
+.rev footer span{display:block;font-weight:400;font-size:.9rem;color:var(--mute)}
+#book{background:var(--bg2)}
+.book-box{max-width:760px;background:var(--bg);border:1px solid var(--line);padding:28px}
+.fgrid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{font:400 1rem var(--f-body);color:var(--ink);background:var(--bg);border:1px solid #8A9391;border-radius:2px;padding:11px 14px;width:100%}
+textarea{min-height:84px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#66706E}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+.demo-note{font-size:.875rem;color:var(--mute);margin:16px 0 0}
+.confirm{padding:12px 0}
+.confirm[hidden]{display:none}
+.confirm h3{font-size:1.6rem;font-weight:300}
+.confirm .ill{width:90px;height:90px;display:block;margin-bottom:12px}
+#visit{background:var(--bg)}
+.visit{display:grid;gap:32px}
+.hours-table{width:100%;border-collapse:collapse;margin:16px 0}
+.hours-table th,.hours-table td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.hours-table td{text-align:right;font-weight:500}
+.hours-table tr.today{background:var(--sage-l)}
+.hours-table tr.today th::after{content:" \25CF";color:var(--sage);font-size:.7em}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.contact-list b{display:block;font-family:var(--f-head);font-size:.8rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.map{border:1px solid var(--line);overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.map text{font-family:var(--f-body);font-weight:500}
+footer.foot{background:var(--ink);color:#F1F3F2;padding:48px 0 32px}
+.foot a{color:#CFE0D6}
+.foot .wrap{display:grid;gap:28px}
+.foot .brand{color:#fff}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+.foot-demo{display:inline-block;border:1px solid #F1F3F2;padding:4px 16px;font-family:var(--f-head);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.foot small{color:#D5DAD8}
+@media (min-width:520px){.btn.book-top{display:inline-block}.nav-book{display:none}.wrap{width:min(1120px,100% - 64px)}}
+@media (min-width:700px){section{padding:96px 0}.stamps{gap:14px}.promos{grid-template-columns:repeat(3,1fr)}.week{grid-template-columns:260px 1fr;padding:48px;gap:56px}.story{grid-template-columns:1.2fr 1fr;gap:72px}.visit{grid-template-columns:1fr 1fr;gap:56px}.foot .wrap{grid-template-columns:1.2fr 1fr}}
+@media (min-width:1020px){
+ .burger{display:none}
+ nav.main{display:block;position:static;background:none;border:0;padding:0}
+ nav.main ul{display:flex;gap:4px}
+ nav.main a.link{padding:8px 14px;border:0}
+ .hero .wrap{grid-template-columns:1.1fr .9fr;gap:80px}
+ .offers{grid-template-columns:1fr 1fr;align-items:start}
+ .promos{grid-template-columns:1fr}
+ .hero{padding:72px 0 96px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .btn:hover,.gal figure:hover,.stamp:hover{transform:none}
+}
+</style>
+<meta name="author" content="Catherine Black">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#3F6150"/><path d="M14 46a18 18 0 0 1 36 0z" fill="#fff"/><path d="M24 36l4 6M32 33l4 9M40 36l3 6" stroke="#3F6150" stroke-width="2.5" stroke-linecap="round"/></symbol>
+<symbol id="i-croissant" viewBox="0 0 120 120"><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 84C12 52 38 32 60 32s48 20 48 52c-10-6-16-4-22 2-8-12-16-18-26-18s-18 6-26 18c-6-6-12-8-22-2z"/><path fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M44 42l7 26M60 34v34M76 42l-7 26"/></symbol>
+<symbol id="i-cup" viewBox="0 0 120 120"><path fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M44 36c-6-6 6-10 0-18M64 36c-6-6 6-10 0-18"/><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 48h72v20a36 30 0 0 1-72 0zM94 56h6a11 11 0 0 1 0 22h-9M14 102h88"/></symbol>
+<symbol id="i-cupcake" viewBox="0 0 120 120"><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M32 68h56l-7 36H39zM26 68c-6-14 6-22 16-20 0-14 14-20 22-12 8-6 22 0 20 14 10 2 14 14 8 18z"/><circle cx="60" cy="24" r="7" fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M46 80l3 18M60 80v18M74 80l-3 18"/></symbol>
+<symbol id="i-loaf" viewBox="0 0 120 120"><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 90C8 62 24 38 60 38s52 24 46 52c0 8-6 14-14 14H28c-8 0-14-6-14-14z"/><path fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M42 62l12 16M60 56l12 18M78 62l10 14"/></symbol>
+<symbol id="i-latte" viewBox="0 0 120 120"><circle cx="56" cy="60" r="44" fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="60" r="32" fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M56 82C36 68 38 48 49 47c4 0 7 3 7 6 0-3 3-6 7-6 11 1 13 21-7 35z"/><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M100 50h8a9 9 0 0 1 0 18h-8"/></symbol>
+<symbol id="i-eggs" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="60" r="38" fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="#2A2D2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M36 56c0-12 14-16 24-10 10-8 26 0 24 14 6 10-2 22-14 22-6 8-18 8-24 0-10-2-16-14-10-26z"/><circle cx="60" cy="60" r="12" fill="none" stroke="#3F6150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="util"><div class="wrap">
+<a href="../../index.html" title="Back to the portfolio">← Portfolio</a>
+</div></div>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Warm Crumb"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#logo"/></svg><span>Warm Crumb</span></a>
+<nav class="main" id="nav" aria-label="Main menu"><ul><li><a class="link" href="#menu">Menu</a></li><li><a class="link" href="#story">About</a></li><li><a class="link" href="#gallery">Gallery</a></li><li><a class="link" href="#offers">Offers</a></li><li><a class="link" href="#reviews">Reviews</a></li><li><a class="link" href="#visit">Visit</a></li></ul><a class="btn sm nav-book" href="#book">Book a table</a></nav>
+<div class="bar-r"><a class="btn sm book-top" href="#book">Book a table</a>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Site menu"><span></span></button></div>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<div>
+<span class="hand">welcome in!</span>
+<h1>Warm bread, hot coffee and a table that’s already waiting for you</h1>
+<p class="lead">A tiny bakery-café on the corner of Baker’s Lane. We bake from six in the morning, brew without rushing and never ask “have you decided yet?”.</p>
+<div class="cta"><a class="btn" href="#menu">See the menu</a><a class="btn alt" href="#book">Book a table</a></div>
+<p class="pill js-status" role="status"><i aria-hidden="true"></i><span class="txt"></span></p>
+</div>
+<div class="hero-art"><div class="blob" aria-hidden="true"></div>
+<svg class="ill a1" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cup"/></svg><svg class="ill a2" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-croissant"/></svg><svg class="ill a3" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cupcake"/></svg>
+
+<span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Illustration: a coffee cup, a croissant and a cupcake</span>
+</div></div></section>
+
+<section id="menu" aria-labelledby="menu-h"><div class="wrap">
+<div class="sec-head"><span class="hand">what’s on the counter today</span><h2 id="menu-h">Menu</h2></div>
+<div class="tabs" role="tablist" aria-label="Menu sections"><button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" tabindex="0" type="button">Coffee</button><button class="tab" role="tab" id="tab-pastry" aria-controls="panel-pastry" aria-selected="false" tabindex="-1" type="button">Pastry</button><button class="tab" role="tab" id="tab-brunch" aria-controls="panel-brunch" aria-selected="false" tabindex="-1" type="button">Breakfast</button><button class="tab" role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1" type="button">Desserts</button></div>
+<div class="panel-wrap" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee"><h3 class="panel-title">Coffee</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Espresso</span><span class="dots" aria-hidden="true"></span><span class="pr">$2.50</span></div><p>Rich, with a caramel note</p></li><li class="card item"><div class="top"><span class="nm">Americano</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.00</span></div><p>Espresso with hot water</p></li><li class="card item"><div class="top"><span class="nm">Cappuccino</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.80</span></div><p>Velvety foam, 7 oz</p></li><li class="card item"><div class="top"><span class="nm">Latte</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.20</span></div><p>Soft and milky, 10 oz</p></li><li class="card item"><div class="top"><span class="nm">Flat white</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.40</span></div><p>Double shot, silky milk</p></li><li class="card item"><div class="top"><span class="nm">Warm Crumb Raf</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.90</span></div><p>Cream, vanilla and a pinch of cinnamon</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-pastry" aria-labelledby="tab-pastry"><h3 class="panel-title">Pastry</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Butter croissant</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.20</span></div><p>Forty layers, local dairy butter</p></li><li class="card item"><div class="top"><span class="nm">Almond croissant</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.00</span></div><p>Almond cream and toasted flakes</p></li><li class="card item"><div class="top"><span class="nm">Cinnamon bun</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.60</span></div><p>Fluffy, with cream-cheese icing</p></li><li class="card item"><div class="top"><span class="nm">Apple turnover</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.40</span></div><p>Apples, vanilla, sugar crust</p></li><li class="card item"><div class="top"><span class="nm">Berry jam scone</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.70</span></div><p>Warm, with clotted cream</p></li><li class="card item"><div class="top"><span class="nm">Sourdough slice</span><span class="dots" aria-hidden="true"></span><span class="pr">$2.00</span></div><p>Butter and flaky sea salt</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-brunch" aria-labelledby="tab-brunch"><h3 class="panel-title">Breakfast</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Pear porridge</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.50</span></div><p>Made with milk, caramelised pear and nuts</p></li><li class="card item"><div class="top"><span class="nm">Cheese pancakes</span><span class="dots" aria-hidden="true"></span><span class="pr">$5.50</span></div><p>Three, sour cream and house jam</p></li><li class="card item"><div class="top"><span class="nm">Herb omelette</span><span class="dots" aria-hidden="true"></span><span class="pr">$5.80</span></div><p>Cheese, tomatoes, a slice of toast</p></li><li class="card item"><div class="top"><span class="nm">Avocado toast</span><span class="dots" aria-hidden="true"></span><span class="pr">$6.60</span></div><p>Poached egg, seeds, lemon</p></li><li class="card item"><div class="top"><span class="nm">Granola and yoghurt</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.90</span></div><p>Berries, honey, coconut flakes</p></li><li class="card item"><div class="top"><span class="nm">Warm Crumb shakshuka</span><span class="dots" aria-hidden="true"></span><span class="pr">$6.40</span></div><p>Eggs in tomato sauce with bread</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet"><h3 class="panel-title">Desserts</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Carrot cupcake</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.60</span></div><p>Walnut and cream cheese</p></li><li class="card item"><div class="top"><span class="nm">Chocolate brownie</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.90</span></div><p>Fudgy, with sea salt</p></li><li class="card item"><div class="top"><span class="nm">Lemon cheesecake</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.90</span></div><p>Silky, on a shortbread base</p></li><li class="card item"><div class="top"><span class="nm">Honey cake</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.40</span></div><p>Six thin layers and sour cream</p></li><li class="card item"><div class="top"><span class="nm">Apple tart</span><span class="dots" aria-hidden="true"></span><span class="pr">$4.60</span></div><p>Thin pastry and cinnamon</p></li><li class="card item"><div class="top"><span class="nm">Caramel ice cream</span><span class="dots" aria-hidden="true"></span><span class="pr">$3.40</span></div><p>Two scoops, salted caramel</p></li></ul></div>
+</div></section>
+
+<section id="week" aria-labelledby="week-h"><div class="wrap"><div class="week">
+
+<div class="art"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Illustration: a croissant"><use href="#i-croissant"/></svg></div>
+<div><span class="hand">dish of the week</span><h2 id="week-h">Cinnamon swirl with orange glaze</h2><p>The dough rests overnight and we roll it by hand in the morning: cinnamon, brown sugar and orange zest. Served warm, and cheaper with a Warm Crumb Raf.</p>
+<p class="price-big">$3.70<small>$4.40 with a raf</small></p>
+<a class="btn" href="#book">Book a table</a></div>
+</div></div></section>
+
+<section id="story" aria-labelledby="story-h"><div class="wrap story">
+<div><span class="hand">our story</span><h2 id="story-h">It all started with one oven</h2><p>Warm Crumb opened in 2019 in a former bakery: one old oven, three tables and a grandmother’s sourdough recipe. Today there are ten tables, and the starter is still the same.</p><p>We have soft lighting, wooden shelves of books, blankets on the chairs and board games. Come with a laptop, with friends, or just sit with a cup and watch the street.</p><ul class="checks"><li>Pastry is baked every morning; we never sell yesterday’s</li><li>Lactose-free milk and gluten-free desserts available</li><li>Pets welcome: there’s a water bowl for dogs</li><li>Quiet hours 9–11am: no loud music</li></ul></div>
+<div class="stats"><div class="stat"><b>2019</b><span>opened</span></div><div class="stat"><b>10</b><span>tables, none spare</span></div><div class="stat"><b>6am</b><span>first tray out of the oven</span></div></div>
+</div></section>
+
+<section id="gallery" aria-labelledby="gal-h"><div class="wrap">
+<div class="sec-head"><span class="hand">little joys from our counter</span><h2 id="gal-h">Take a peek inside</h2></div>
+<ul class="gal"><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Golden croissants"><use href="#i-croissant"/></svg></div><figcaption>Croissants</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="A latte with a heart"><use href="#i-latte"/></svg></div><figcaption>Latte art</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="A cupcake with a cherry"><use href="#i-cupcake"/></svg></div><figcaption>Cupcakes</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Sourdough loaf"><use href="#i-loaf"/></svg></div><figcaption>Bread</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="A cup of coffee"><use href="#i-cup"/></svg></div><figcaption>Coffee</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Fried eggs with herbs"><use href="#i-eggs"/></svg></div><figcaption>Breakfast</figcaption></figure></li></ul>
+</div></section>
+
+<section id="offers" aria-labelledby="off-h"><div class="wrap">
+<div class="sec-head"><span class="hand">small treats for regulars</span><h2 id="off-h">Offers and loyalty card</h2></div>
+<div class="offers">
+<div class="promos"><div class="card promo"><span class="tag">until 11am</span><h3>Breakfast and coffee</h3><p>Any breakfast with a coffee at half price, before the whole town is awake.</p></div><div class="card promo"><span class="tag">3–5pm</span><h3>Happy hours</h3><p>20% off all pastry on weekday afternoons.</p></div><div class="card promo"><span class="tag">two of you</span><h3>Bring a friend</h3><p>Visit as a pair at the weekend and get a dessert with your tea on us.</p></div></div>
+<div class="loyal" id="loyal"><h3>Loyalty card</h3><p>Every 10th coffee is on us! Tap the stamps to see how it works (demo).</p>
+<ul class="stamps" style="list-style:none"><li><button type="button" class="stamp" data-i="1" aria-pressed="false" aria-label="Stamp 1"><span class="n" aria-hidden="true">1</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="2" aria-pressed="false" aria-label="Stamp 2"><span class="n" aria-hidden="true">2</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="3" aria-pressed="false" aria-label="Stamp 3"><span class="n" aria-hidden="true">3</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="4" aria-pressed="false" aria-label="Stamp 4"><span class="n" aria-hidden="true">4</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="5" aria-pressed="false" aria-label="Stamp 5"><span class="n" aria-hidden="true">5</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="6" aria-pressed="false" aria-label="Stamp 6"><span class="n" aria-hidden="true">6</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="7" aria-pressed="false" aria-label="Stamp 7"><span class="n" aria-hidden="true">7</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="8" aria-pressed="false" aria-label="Stamp 8"><span class="n" aria-hidden="true">8</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="9" aria-pressed="false" aria-label="Stamp 9"><span class="n" aria-hidden="true">9</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><div class="stamp gift" role="img" aria-label="10th coffee is free">Free</div></li></ul>
+<div class="loy-foot"><span class="loy-status" id="loy-status" aria-live="polite"></span><button class="btn alt sm" id="loy-reset" type="button">Start over</button></div>
+<p class="loy-msg" id="loy-msg" role="status"></p></div>
+</div></div></section>
+
+<section id="reviews" aria-labelledby="rev-h"><div class="wrap">
+<div class="sec-head"><span class="hand">fictional, but very warm</span><h2 id="rev-h">What guests say</h2></div>
+<ul class="revs" style="list-style:none;margin:0;padding:0"><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>The croissants smell so good you want to move in. I’m taking one more for my neighbour before she comes for hers.</p></blockquote><footer>Martha<span>comes in on Saturdays</span></footer></li><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>Found the perfect place to work: quiet, a socket at every table and a flat white that’s always hot. The staff remembered my order the second time.</p></blockquote><footer>Theo<span>freelancer</span></footer></li><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>We came for breakfast with the kids. The pancakes vanished faster than the tea cooled. They found colouring sheets and a blanket for the little ones.</p></blockquote><footer>June<span>mum of two</span></footer></li></ul>
+</div></section>
+
+<section id="book" aria-labelledby="book-h"><div class="wrap">
+<div class="sec-head"><span class="hand">we’ll save the cosiest spot for you</span><h2 id="book-h">Book a table</h2></div>
+<div class="book-box">
+<form id="book-form" novalidate>
+<div class="fgrid">
+<div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name" placeholder="E.g. Anna"></div>
+<div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+1 (555) 010-0142"></div>
+<div class="field"><label for="f-date">Date</label><input id="f-date" name="date" type="date" required></div>
+<div class="field"><label for="f-time">Time</label><select id="f-time" name="time" required></select></div>
+<div class="field"><label for="f-guests">Guests</label><select id="f-guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7–8</option></select></div>
+<div class="field full"><label for="f-comment">Requests (optional)</label><textarea id="f-comment" name="comment" placeholder="High chair, by the window…"></textarea></div>
+</div>
+<p style="margin:18px 0 0"><button class="btn" type="submit">Book a table</button></p>
+<p class="demo-note">This is a demo form: nothing is sent anywhere.</p>
+</form>
+<div class="confirm" id="confirm" hidden role="status" aria-live="polite"><svg class="ill " viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cup"/></svg><h3>Your table is waiting!</h3><p id="ok-text"></p><p class="demo-note">Demo: the booking was not actually sent.</p><button class="btn alt sm" type="button" id="again">New booking</button></div>
+</div></div></section>
+
+<section id="visit" aria-labelledby="vis-h"><div class="wrap">
+<div class="sec-head"><span class="hand">we’re here every day</span><h2 id="vis-h">Opening hours and contacts</h2></div>
+<div class="visit">
+<div class="card"><h3>Opening hours</h3>
+<p class="pill js-status" role="status"><i aria-hidden="true"></i><span class="txt"></span></p>
+<table class="hours-table"><tbody><tr data-days="1,2,3,4,5"><th scope="row">Mon–Fri</th><td>8:00 am–9:00 pm</td></tr><tr data-days="0,6"><th scope="row">Sat–Sun</th><td>9:00 am–10:00 pm</td></tr></tbody></table>
+<p class="demo-note">Compared with your device’s clock (demo).</p>
+<h3 style="margin-top:20px">How to find us</h3>
+<ul class="contact-list"><li><b>Address:</b>12 Baker’s Lane, Cosy Hollow<br><small>The address is fictional.</small></li><li><b>Phone:</b><a href="tel:+15550100142">+1 (555) 010-0142</a></li><li><b>Email:</b><a href="mailto:hello@warmcrumb.example">hello@warmcrumb.example</a></li></ul>
+</div>
+<div class="map"><svg viewBox="0 0 480 340" role="img" aria-label="Schematic map: Warm Crumb café at the corner of Baker’s Lane and Apple Street">
+<rect width="480" height="340" fill="#F1F3F2"/>
+<path d="M0 262c80-30 140 20 220-8s150-20 260 12v74H0z" fill="#DCE6E1"/>
+<text x="250" y="316" font-size="14" fill="#3F6150" text-anchor="middle" transform="rotate(-2 250 316)">Brook River</text>
+<rect x="28" y="28" width="120" height="86" rx="18" fill="#DDE7E0"/><circle cx="64" cy="62" r="11" fill="#9DB5A6"/><circle cx="96" cy="78" r="14" fill="#8FA99A"/><circle cx="120" cy="52" r="9" fill="#9DB5A6"/>
+<text x="88" y="106" font-size="12" fill="#3F6150" text-anchor="middle">park</text>
+<g fill="#E4E7E6" stroke="#CDD2D0" stroke-width="2"><rect x="190" y="28" width="110" height="64" rx="10"/><rect x="330" y="28" width="122" height="64" rx="10"/><rect x="330" y="150" width="122" height="64" rx="10"/><rect x="28" y="150" width="120" height="64" rx="10"/><rect x="190" y="212" width="110" height="26" rx="8"/></g>
+<g fill="#FFFFFF" stroke="#CDD2D0" stroke-width="2"><rect x="0" y="108" width="480" height="26"/><rect x="156" y="0" width="26" height="262"/><rect x="304" y="0" width="22" height="262"/></g>
+<g stroke="#CDD2D0" stroke-width="2" stroke-dasharray="10 8" fill="none"><path d="M0 121h480"/><path d="M169 0v262"/><path d="M315 0v262"/></g>
+<text x="60" y="126" font-size="12" fill="#566160">Baker’s Ln</text>
+<text x="0" y="0" font-size="12" fill="#566160" transform="translate(163 190) rotate(-90)">Apple St</text>
+<g transform="translate(169 121)"><circle r="20" fill="#3F6150" opacity=".35"/><path d="M0 8C-16-12-14-30 0-30s16 18 0 38z" fill="#3F6150" stroke="#2A2D2C" stroke-width="2.5" transform="translate(0 -4)"/><circle cx="0" cy="-22" r="5" fill="#FFFFFF"/></g>
+<g transform="translate(178 70)"><rect x="-4" y="-18" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#2A2D2C" stroke-width="2"/><text x="48" y="0" font-size="13" fill="#2A2D2C" text-anchor="middle">Warm Crumb</text></g>
+</svg></div>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#logo"/></svg><span>Warm Crumb</span></a>
+<p style="margin-top:10px"><small>A fictional café. All names, addresses and contacts are made up.</small></p></div>
+<div><span class="foot-demo">Demo project for portfolio</span>
+<nav aria-label="Navigation" style="margin-top:14px"><ul><li><a href="../../index.html">← Portfolio</a></li><li><a href="#top">Back to top</a></li></ul></nav></div>
+</div><p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Site design &amp; development: © 2026 Catherine Black · <span class="eml" data-u="hello.c.blake" data-d="gmail.com"><noscript>hello.c.blake [at] gmail.com</noscript></span></p>
+</footer>
+<script>
+(function(){
+ var T={"lang": "en", "locale": "en-US", "stOpen": "Open now · until {t}", "stToday": "Closed · opens today at {t}", "stTom": "Closed · opens tomorrow at {t}", "loyStatus": "Stamps: {n} of 9", "loyDone": "Hooray! Your next coffee is on us.", "okP": "{name}, we’ve noted: {date} at {time}, guests: {guests}. See you at Warm Crumb!", "noSlots": "No slots left today"};
+ var root=document.documentElement;
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ /* opening hours: [open,close] in hours, by getDay() (0 = Sunday) */
+ var HOURS=[[9,22],[8,21],[8,21],[8,21],[8,21],[8,21],[9,22]];
+ function fmt(h){var n=Math.floor(h),m=Math.round((h-n)*60);
+  var t=(n<10?'0':'')+n+':'+(m<10?'0':'')+m;
+  if(T.lang==='en'){var ap=n>=12?'pm':'am',h12=n%12||12;return h12+':'+(m<10?'0':'')+m+' '+ap}
+  return t}
+ function status(d){
+  var day=d.getDay(),now=d.getHours()+d.getMinutes()/60,h=HOURS[day];
+  if(now>=h[0]&&now<h[1])return{open:true,text:T.stOpen.replace('{t}',fmt(h[1]))};
+  if(now<h[0])return{open:false,text:T.stToday.replace('{t}',fmt(h[0]))};
+  return{open:false,text:T.stTom.replace('{t}',fmt(HOURS[(day+1)%7][0]))};
+ }
+ window.__cafeStatus=status;
+ function paintStatus(){
+  var s=status(new Date());
+  var els=document.querySelectorAll('.js-status');
+  for(var i=0;i<els.length;i++){els[i].classList.toggle('is-open',s.open);els[i].classList.toggle('is-closed',!s.open);
+   var tx=els[i].querySelector('.txt');if(tx)tx.textContent=s.text}
+  var d=new Date().getDay(),rows=document.querySelectorAll('.hours-table tr');
+  for(var j=0;j<rows.length;j++){var wk=rows[j].getAttribute('data-days');
+   if(wk){rows[j].classList.toggle('today',wk.split(',').indexOf(String(d))>-1)}}
+ }
+ paintStatus();setInterval(paintStatus,60000);
+ /* burger */
+ var bg=document.getElementById('burger'),nav=document.getElementById('nav');
+ if(bg&&nav){bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o?'true':'false')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}})}
+ /* tabs */
+ var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),panels=[].slice.call(document.querySelectorAll('[role=tabpanel]'));
+ function selectTab(t,focus){tabs.forEach(function(x,i){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;panels[i].hidden=!on});if(focus)t.focus()}
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){selectTab(t)});
+  t.addEventListener('keydown',function(e){var n=null;
+   if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];else if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+   else if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];
+   if(n){e.preventDefault();selectTab(n,true)}})});
+ if(tabs.length)selectTab(tabs[0]);
+ /* loyalty card */
+ var KEY='warmcrumb-stamps',st=[].slice.call(document.querySelectorAll('.stamp[data-i]')),count=0;
+ var lsEl=document.getElementById('loy-status'),lm=document.getElementById('loy-msg'),card=document.getElementById('loyal');
+ try{count=Math.max(0,Math.min(9,parseInt(localStorage.getItem(KEY),10)||0))}catch(e){}
+ function paintStamps(msg){st.forEach(function(b,i){b.setAttribute('aria-pressed',i<count?'true':'false')});
+  lsEl.textContent=T.loyStatus.replace('{n}',count);card.classList.toggle('done',count===9);
+  lm.textContent=msg||(count===9?T.loyDone:'');
+  try{localStorage.setItem(KEY,String(count))}catch(e){}}
+ st.forEach(function(b,i){b.addEventListener('click',function(){count=(i+1===count)?i:i+1;paintStamps()})});
+ var rs=document.getElementById('loy-reset');if(rs)rs.addEventListener('click',function(){count=0;paintStamps()});
+ paintStamps();
+ /* booking */
+ var form=document.getElementById('book-form'),conf=document.getElementById('confirm'),dt=document.getElementById('f-date'),tm=document.getElementById('f-time');
+ function pad(n){return(n<10?'0':'')+n}
+ function ymd(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+ function parse(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+ var today=new Date();dt.min=ymd(today);
+ function buildTimes(){
+  var d=dt.value?parse(dt.value):today,h=HOURS[d.getDay()],isToday=ymd(d)===ymd(new Date()),now=new Date(),cur=now.getHours()+now.getMinutes()/60,html='',n=0;
+  for(var x=h[0];x<=h[1]-1;x+=0.5){if(isToday&&x<=cur)continue;html+='<option value="'+fmt(x)+'">'+fmt(x)+'</option>';n++}
+  if(!n){html='<option value="">'+T.noSlots+'</option>'}
+  tm.innerHTML=html;tm.disabled=!n}
+ dt.addEventListener('change',buildTimes);buildTimes();
+ form.addEventListener('submit',function(e){e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return}
+  var d=parse(dt.value),ds=d.toLocaleDateString(T.locale,{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('ok-text').textContent=T.okP.replace('{name}',document.getElementById('f-name').value.trim()).replace('{date}',ds).replace('{time}',tm.value).replace('{guests}',document.getElementById('f-guests').value);
+  form.hidden=true;conf.hidden=false;conf.setAttribute('tabindex','-1');conf.focus()});
+ document.getElementById('again').addEventListener('click',function(){form.reset();buildTimes();conf.hidden=true;form.hidden=false;document.getElementById('f-name').focus()});
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>

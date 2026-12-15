@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мастер Ключ — мастер на час: приедем за 60 минут</title>
+<meta name="description" content="Мастер Ключ: сборка мебели, сантехника, электрика, навеска и мелкий ремонт. Мастер приедет за 60 минут, цена до начала работ, гарантия 12 месяцев. Демо-проект.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Мастер Ключ — мастер на час: приедем за 60 минут">
+<meta property="og:description" content="Мастер Ключ: сборка мебели, сантехника, электрика, навеска и мелкий ремонт. Мастер приедет за 60 минут, цена до начала работ, гарантия 12 месяцев. Демо-проект.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Мастер Ключ">
+<meta name="theme-color" content="#FFD400">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='8' fill='%23FFD400' stroke='%230a0a0a' stroke-width='6'/%3E%3Ccircle cx='24' cy='28' r='10' fill='%230a0a0a'/%3E%3Cpath d='M32 28h22M44 28v12M52 28v8' stroke='%230a0a0a' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root{--y:#FFD400;--o:#FF5A1F;--k:#0a0a0a;--w:#fff;--paper:#FFF7CC;--bw:4px;--sh:8px 8px 0 var(--k);--sh-s:5px 5px 0 var(--k);
+--display:"Archivo Black","Arial Black","Helvetica Neue",Arial,sans-serif;--body:"Space Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"Space Mono",ui-monospace,Menlo,Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.5;color:var(--k);background:var(--paper);overflow-x:hidden}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;margin:0;text-transform:uppercase;overflow-wrap:anywhere;hyphens:auto}
+h2{font-size:clamp(1.9rem,6.2vw,3.6rem);letter-spacing:-.01em}
+h3{font-size:1.25rem;line-height:1.1}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--k);color:var(--y);padding:10px 14px;z-index:100;font-weight:700}
+.skip:focus{left:8px}
+:focus-visible{outline:4px solid var(--o);outline-offset:3px}
+.bar :focus-visible,footer :focus-visible,.dark :focus-visible{outline-color:var(--y)}
+.mono{font-family:var(--mono);font-weight:700}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-family:var(--display);text-transform:uppercase;font-size:1rem;line-height:1.1;text-decoration:none;color:var(--k);background:var(--y);border:var(--bw) solid var(--k);padding:.85em 1.2em;box-shadow:var(--sh-s);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--k)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--k)}
+.btn.o{background:var(--o)}
+.btn.w{background:var(--w)}
+.btn.lg{font-size:1.15rem;padding:1em 1.4em}
+/* header */
+.bar{position:sticky;top:0;z-index:50;background:var(--y);border-bottom:var(--bw) solid var(--k)}
+.bar .top{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);text-transform:uppercase;font-size:1.3rem;line-height:1;margin-right:auto}
+.logo svg{width:48px;height:48px;flex:none}
+.logo small{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.04em;margin-top:3px}
+.back,.lang{font-weight:700;font-size:.9rem;text-decoration:none;border:3px solid var(--k);background:var(--w);padding:.4em .7em;box-shadow:3px 3px 0 var(--k);white-space:nowrap}
+.lang{background:var(--k);color:var(--y)}
+.back:hover,.lang:hover{transform:translate(-1px,-1px)}
+.bar .btn{padding:.6em .9em;font-size:.9rem;box-shadow:4px 4px 0 var(--k)}
+nav{border-top:3px solid var(--k);background:var(--w)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+nav a{display:block;padding:.6em .9em;font-weight:700;text-decoration:none;white-space:nowrap;text-transform:uppercase;font-size:.82rem;letter-spacing:.03em}
+nav a:hover{background:var(--y)}
+/* ticker */
+.ticker{background:var(--k);color:var(--y);border-bottom:var(--bw) solid var(--k);overflow:hidden;white-space:nowrap;font-family:var(--display);text-transform:uppercase;font-size:1rem;padding:.55em 0}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 28s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+/* hero */
+.hero{background:var(--y);border-bottom:var(--bw) solid var(--k);padding:40px 0 56px;position:relative;overflow:hidden}
+.hero .grid{display:grid;gap:36px;grid-template-columns:1fr;align-items:center}
+.kicker{display:inline-block;background:var(--k);color:var(--y);font-family:var(--mono);font-weight:700;font-size:.85rem;padding:.35em .7em;transform:rotate(-2deg);margin-bottom:18px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,9.5vw,5.6rem);letter-spacing:-.02em}
+.hero h1 mark{background:var(--k);color:var(--y);padding:0 .12em;display:inline-block;transform:rotate(-1.5deg)}
+.hero h1 .u{background:var(--o);padding:0 .1em;border:var(--bw) solid var(--k);display:inline-block;transform:rotate(1.5deg)}
+.hero p.lead{font-size:1.2rem;max-width:34em;margin:22px 0 26px;font-weight:500}
+.cta{display:flex;gap:14px 16px;flex-wrap:wrap}
+.badges{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.badges li{background:var(--w);border:3px solid var(--k);box-shadow:4px 4px 0 var(--k);padding:.55em .7em;font-weight:700;font-size:.9rem;line-height:1.2;display:flex;gap:.5em;align-items:flex-start}
+.badges li:nth-child(odd){transform:rotate(-1deg)}
+.badges li:nth-child(even){transform:rotate(1deg)}
+.badges b{font-family:var(--display);font-weight:400;background:var(--k);color:var(--y);padding:0 .35em;flex:none}
+.art{position:relative;background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh);padding:14px;transform:rotate(2deg);max-width:520px;width:100%;justify-self:center}
+.art svg{display:block;width:100%;height:auto}
+.stamp{position:absolute;right:-8px;top:-20px;background:var(--o);border:var(--bw) solid var(--k);font-family:var(--display);text-transform:uppercase;text-align:center;padding:.5em .8em;transform:rotate(10deg);font-size:.95rem;line-height:1;box-shadow:4px 4px 0 var(--k)}
+.stamp b{display:block;font-size:2.2rem;font-weight:400}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px}
+.stat{background:var(--k);color:var(--y);border:3px solid var(--k);padding:.6em .5em;text-align:center}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,6vw,2.6rem);line-height:1}
+.stat span{font-size:.75rem;font-weight:700;text-transform:uppercase;color:var(--w);letter-spacing:.03em}
+/* sections */
+section{padding:64px 0;border-bottom:var(--bw) solid var(--k)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 24px;margin-bottom:34px}
+.tag{font-family:var(--mono);font-weight:700;background:var(--y);border:3px solid var(--k);padding:.2em .6em;transform:rotate(-2deg);display:inline-block;font-size:.9rem;text-transform:uppercase}
+.head p{margin:0;max-width:34em;font-weight:500}
+.dark{background:var(--k);color:var(--w)}
+.dark .tag{background:var(--y);color:var(--k)}
+.yel{background:var(--y)}
+/* calculator */
+.calc{display:grid;gap:26px;grid-template-columns:1fr}
+.panel{background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh);padding:22px;color:var(--k)}
+label,.lbl{display:block;font-weight:700;margin-bottom:.35em;text-transform:uppercase;font-size:.85rem;letter-spacing:.03em}
+select,input[type=text],input[type=tel],input[type=number],textarea{width:100%;font:inherit;font-weight:500;color:var(--k);background:var(--w);border:var(--bw) solid var(--k);padding:.7em .8em;border-radius:0;min-height:52px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#000 50%),linear-gradient(135deg,#000 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 14px) 50%;background-size:8px 8px;background-repeat:no-repeat;padding-right:2.4em}
+textarea{min-height:110px;resize:vertical}
+.field{margin-bottom:18px}
+.qty{display:flex;align-items:stretch}
+.qty button{width:56px;font-family:var(--display);font-size:1.6rem;border:var(--bw) solid var(--k);background:var(--y);cursor:pointer;color:var(--k)}
+.qty button:active{background:var(--o)}
+.qty input{text-align:center;border-left:0;border-right:0;font-family:var(--mono);font-weight:700;font-size:1.3rem;-moz-appearance:textfield}
+.qty input::-webkit-outer-spin-button,.qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.chk{display:flex;gap:12px;align-items:center;cursor:pointer;text-transform:none;font-size:1rem;letter-spacing:0}
+.chk input{width:28px;height:28px;accent-color:var(--o);flex:none;margin:0}
+.result{background:var(--y);}
+.result dl{margin:0 0 14px}
+.result .row{display:flex;justify-content:space-between;gap:12px;border-bottom:3px dashed var(--k);padding:.5em 0;font-weight:500}
+.result dt,.result dd{margin:0}
+.result dd{font-family:var(--mono);font-weight:700;white-space:nowrap}
+.total{font-family:var(--mono);font-weight:700;font-size:clamp(2.6rem,11vw,4.4rem);line-height:1;background:var(--k);color:var(--y);display:block;padding:.2em .3em;margin:12px 0;transform:rotate(-1deg);overflow-wrap:anywhere}
+.small{font-size:.85rem;font-weight:500}
+/* services */
+.cards{display:grid;gap:22px;grid-template-columns:1fr}
+.card{background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh-s);padding:18px;display:flex;flex-direction:column;gap:10px;position:relative;transition:transform .12s}
+.card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 var(--k)}
+.card .ico{width:72px;height:72px;background:var(--y);border:3px solid var(--k);padding:6px;box-shadow:3px 3px 0 var(--k)}
+.card:nth-child(3n+2) .ico{background:var(--o)}
+.card .num{position:absolute;right:14px;top:10px;font-family:var(--display);font-size:2.4rem;line-height:1;color:var(--k);opacity:.9}
+.card p{margin:0;flex:1}
+.price{font-family:var(--mono);font-weight:700;background:var(--k);color:var(--y);padding:.35em .6em;align-self:flex-start;font-size:.95rem}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:22px;grid-template-columns:1fr;counter-reset:s}
+.steps li{background:var(--w);color:var(--k);border:var(--bw) solid var(--k);box-shadow:6px 6px 0 var(--y);padding:18px;position:relative}
+.steps .n{font-family:var(--display);font-size:4.5rem;line-height:.9;color:var(--y);-webkit-text-stroke:3px var(--k);display:block;margin-bottom:6px}
+.steps h3{margin-bottom:8px}
+.steps p{margin:0}
+/* guarantee */
+.guar{display:grid;gap:30px;grid-template-columns:1fr;align-items:center}
+.seal{width:min(280px,80%);justify-self:center;transform:rotate(-8deg)}
+.guar ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.guar li{background:var(--w);border:3px solid var(--k);box-shadow:4px 4px 0 var(--k);padding:.7em .9em;font-weight:700;display:flex;gap:.7em}
+.guar li::before{content:"✓";font-family:var(--display);background:var(--k);color:var(--y);width:1.7em;height:1.7em;display:grid;place-items:center;flex:none}
+/* gallery */
+.gal{display:grid;gap:24px;grid-template-columns:1fr}
+.gal figure{margin:0;background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh-s);padding:12px}
+.gal figure:nth-child(odd){transform:rotate(-.8deg)}
+.gal figure:nth-child(even){transform:rotate(.8deg)}
+.gal svg{display:block;width:100%;height:auto}
+.gal figcaption{font-weight:700;margin-top:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.gal figcaption .mono{background:var(--y);border:3px solid var(--k);padding:.1em .5em;font-size:.85rem}
+/* reviews */
+.rev{display:grid;gap:24px;grid-template-columns:1fr}
+.rev figure{margin:0;background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh-s);padding:20px;position:relative}
+.rev figure:nth-child(2){background:var(--y)}
+.rev figure:nth-child(odd){transform:rotate(-1deg)}
+.rev figure:nth-child(even){transform:rotate(1deg)}
+.rev blockquote{margin:0 0 14px;font-weight:500;font-size:1.05rem}
+.rev blockquote::before{content:"“";display:block;font-family:var(--display);font-size:4rem;line-height:.6;margin-bottom:6px}
+.stars{font-family:var(--mono);font-weight:700;letter-spacing:.1em;background:var(--k);color:var(--y);display:inline-block;padding:.1em .5em;margin-bottom:8px}
+.rev figcaption{font-weight:700;text-transform:uppercase;font-size:.85rem}
+/* area */
+.area{display:grid;gap:28px;grid-template-columns:1fr;align-items:start}
+.map{background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh);padding:10px}
+.map svg{display:block;width:100%;height:auto}
+.zones{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.zones li{background:var(--w);color:var(--k);border:3px solid var(--k);box-shadow:4px 4px 0 var(--y);padding:.7em .9em;display:flex;justify-content:space-between;gap:12px;align-items:center;font-weight:700}
+.zones .mono{background:var(--y);border:3px solid var(--k);padding:.1em .5em;white-space:nowrap}
+/* form */
+.order{display:grid;gap:28px;grid-template-columns:1fr}
+.order form .row2{display:grid;gap:18px;grid-template-columns:1fr}
+.ok{display:none;background:var(--y);border:var(--bw) solid var(--k);box-shadow:var(--sh);padding:26px;text-align:left}
+.ok.show{display:block;animation:pop .3s ease-out}
+.ok h3{font-size:1.8rem;margin-bottom:10px}
+.ok .big{font-family:var(--mono);font-weight:700;font-size:1.3rem;background:var(--k);color:var(--y);display:inline-block;padding:.2em .6em;margin:6px 0 16px}
+@keyframes pop{from{transform:scale(.96) rotate(-1deg);opacity:0}to{transform:none;opacity:1}}
+.err{display:none;color:var(--k);background:var(--o);border:3px solid var(--k);font-weight:700;padding:.4em .7em;margin-top:6px;font-size:.9rem}
+.invalid+.err,.invalid~.err{display:block}
+.invalid{border-color:var(--o);box-shadow:0 0 0 3px var(--k)}
+/* faq */
+.faq{display:grid;gap:16px;max-width:900px}
+details{background:var(--w);border:var(--bw) solid var(--k);box-shadow:var(--sh-s)}
+summary{cursor:pointer;list-style:none;padding:1em 3.2em 1em 1em;font-family:var(--display);text-transform:uppercase;font-size:1.05rem;line-height:1.15;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:12px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:grid;place-items:center;background:var(--y);border:3px solid var(--k);font-size:1.4rem}
+details[open] summary::after{content:"−";background:var(--o)}
+details[open] summary{background:var(--y);border-bottom:var(--bw) solid var(--k)}
+details p{padding:1em;margin:0}
+/* footer */
+footer{background:var(--k);color:var(--w);padding:44px 0 26px}
+footer .cols{display:grid;gap:26px;grid-template-columns:1fr}
+footer a{color:var(--y)}
+footer .logo{color:var(--y)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer h3{color:var(--y);margin-bottom:10px;font-size:1rem}
+.demo{margin-top:30px;border:3px dashed var(--y);padding:.8em 1em;color:var(--y);font-weight:700;text-align:center;text-transform:uppercase;font-family:var(--mono);font-size:.85rem}
+@media(min-width:600px){
+.badges{grid-template-columns:repeat(4,1fr)}
+.cards{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}
+.gal{grid-template-columns:repeat(2,1fr)}
+.order form .row2{grid-template-columns:1fr 1fr}
+footer .cols{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:900px){
+.wrap{padding:0 28px}
+.hero .grid{grid-template-columns:1.15fr .85fr}
+.badges{grid-template-columns:repeat(2,1fr)}
+.calc{grid-template-columns:1.1fr .9fr}
+.cards{grid-template-columns:repeat(4,1fr)}
+.steps{grid-template-columns:repeat(4,1fr)}
+.guar{grid-template-columns:.8fr 1.2fr}
+.rev{grid-template-columns:repeat(3,1fr)}
+.area{grid-template-columns:1.3fr .7fr}
+.order{grid-template-columns:.8fr 1.2fr}
+footer .cols{grid-template-columns:2fr 1fr 1fr}
+nav ul{justify-content:center}
+}
+@media(min-width:1200px){.badges{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:420px){
+:root{--bw:3px;--sh:5px 5px 0 var(--k);--sh-s:4px 4px 0 var(--k)}
+.logo{font-size:1.1rem}.logo svg{width:40px;height:40px}
+.stamp{right:-2px}
+.panel{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.ticker span{padding-left:0}
+.ticker{white-space:normal}
+}
+</style>
+<meta name="author" content="Екатерина Чернявская">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<g id="gA" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></g>
+<symbol id="i-assembly" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-40 32 32)"><rect x="24" y="4" width="16" height="26" rx="4" fill="#fff"/><path d="M32 30V58M28 58h8"/></g></symbol>
+<symbol id="i-plumbing" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(40 32 32)"><rect x="27" y="22" width="10" height="38" rx="4" fill="#fff"/><circle cx="32" cy="16" r="12" fill="#fff"/><rect x="28" y="1" width="8" height="14" fill="#FFD400" stroke="none"/></g></symbol>
+<symbol id="i-electric" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><polygon points="36,4 14,36 30,36 26,60 50,26 34,26" fill="#fff"/></symbol>
+<symbol id="i-hanging" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="14" width="48" height="40" fill="#fff"/><rect x="16" y="22" width="32" height="24" fill="#0a0a0a"/><circle cx="32" cy="7" r="3" fill="#0a0a0a"/><path d="M32 10l-14 4M32 10l14 4"/></symbol>
+<symbol id="i-locks" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="28" width="40" height="30" fill="#fff"/><path d="M20 28V20a12 12 0 0 1 24 0v8"/><circle cx="32" cy="41" r="4" fill="#0a0a0a"/><path d="M32 43v8"/></symbol>
+<symbol id="i-appliances" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="6" width="44" height="52" fill="#fff"/><path d="M10 18h44"/><circle cx="32" cy="38" r="12" fill="#0a0a0a"/><circle cx="18" cy="12" r="1.5" fill="#0a0a0a"/><circle cx="26" cy="12" r="1.5" fill="#0a0a0a"/></symbol>
+<symbol id="i-repair" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="8" width="42" height="16" fill="#fff"/><path d="M48 16h8v18H30v8"/><rect x="25" y="42" width="10" height="16" fill="#fff"/></symbol>
+<symbol id="i-sealing" viewBox="0 0 64 64" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="18" width="34" height="18" rx="4" fill="#fff"/><path d="M40 24l16 6-16 4M18 36v14a4 4 0 0 0 4 4h4"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="bar">
+<div class="wrap">
+<div class="top">
+<a class="logo" href="#top" aria-label="Мастер Ключ">
+<svg viewBox="0 0 64 64" role="img" aria-label="Логотип Мастер Ключ: ключ на оранжевом квадрате"><rect x="4" y="4" width="56" height="56" fill="#fff" stroke="#0a0a0a" stroke-width="5"/><rect x="10" y="10" width="44" height="44" fill="#FF5A1F" stroke="#0a0a0a" stroke-width="3"/><circle cx="24" cy="30" r="9" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/><circle cx="24" cy="30" r="3" fill="#0a0a0a"/><path d="M32 30h18M42 30v10M49 30v7" stroke="#0a0a0a" stroke-width="5" stroke-linecap="square" fill="none"/></svg>
+<span>Мастер Ключ<small>МАСТЕР НА ЧАС</small></span>
+</a>
+<a class="back" href="../../index.html">← Портфолио</a>
+<a class="lang" href="../en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+<a class="btn" href="#order">Вызвать мастера</a>
+</div>
+</div>
+<nav aria-label="Разделы страницы"><div class="wrap"><ul>
+<li><a href="#calc">Расчёт</a></li><li><a href="#services">Услуги</a></li><li><a href="#how">Как работаем</a></li><li><a href="#guarantee">Гарантия</a></li><li><a href="#gallery">Работы</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#area">Районы</a></li><li><a href="#faq">Вопросы</a></li>
+</ul></div></nav>
+</header>
+
+<main id="main">
+<div id="top" class="hero">
+<div class="wrap grid">
+<div>
+<span class="kicker">Мастер на час · 7 дней в неделю</span>
+<h1>Мастер на час <mark>за 60</mark> минут <span class="u">к вам</span></h1>
+<p class="lead">Соберём шкаф, починим кран, повесим телевизор и заменим розетку. Называем цену до начала работ и работаем аккуратно.</p>
+<div class="cta">
+<a class="btn o lg" href="#order">Вызвать мастера</a>
+<a class="btn w lg" href="#calc">Рассчитать цену</a>
+</div>
+<ul class="badges"><li><b>60</b><span>Приезд от 60 минут</span></li><li><b>12</b><span>Гарантия на работу, мес.</span></li><li><b>✓</b><span>Цена до начала работ</span></li><li><b>★</b><span>Мастера с проверкой</span></li></ul>
+<div class="stats" role="list"><div class="stat" role="listitem"><b>3 800+</b><span>заявок</span></div><div class="stat" role="listitem"><b>4,9</b><span>средняя оценка</span></div><div class="stat" role="listitem"><b>0 ₽</b><span>за выезд при заказе от 2 услуг</span></div></div>
+</div>
+<div class="art">
+<div class="stamp" aria-hidden="true"><b>60</b>МИН</div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Рисунок: ящик с инструментами, из которого торчат молоток, гаечный ключ и отвёртка">
+<rect width="400" height="320" fill="#FFD400"/>
+<g stroke="#0a0a0a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-22 105 120)"><rect x="96" y="30" width="18" height="140" fill="#fff"/><rect x="66" y="16" width="78" height="32" fill="#FF5A1F"/></g>
+<g transform="rotate(24 300 120)"><rect x="291" y="62" width="18" height="120" fill="#fff"/><circle cx="300" cy="56" r="26" fill="#fff"/><rect x="291" y="22" width="18" height="30" fill="#FFD400" stroke="none"/></g>
+<g transform="rotate(4 200 110)"><rect x="190" y="46" width="20" height="40" rx="6" fill="#FF5A1F"/><path d="M200 86V160M194 160h12"/></g>
+<rect x="40" y="150" width="320" height="140" fill="#FF5A1F"/>
+<rect x="40" y="150" width="320" height="38" fill="#fff"/>
+<path d="M150 150V122a12 12 0 0 1 12-12h76a12 12 0 0 1 12 12v28" fill="none"/>
+<rect x="172" y="170" width="56" height="36" fill="#FFD400"/>
+<circle cx="200" cy="188" r="5" fill="#0a0a0a"/>
+<path d="M40 232h320" />
+<rect x="52" y="246" width="98" height="24" fill="#fff"/>
+<text x="101" y="264" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="13" fill="#0a0a0a" stroke="none">ПОМОЩЬ</text>
+<rect x="250" y="246" width="98" height="24" fill="#fff"/>
+<text x="299" y="264" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="13" fill="#0a0a0a" stroke="none">РЯДОМ</text>
+</g>
+</svg>
+</div>
+</div>
+</div>
+<div class="ticker" aria-hidden="true"><span>Сборка мебели ★ Сантехника ★ Электрика ★ Навеска ★ Замки и двери ★ Подключение техники ★ Мелкий ремонт ★ Герметизация ★ Сборка мебели ★ Сантехника ★ Электрика ★ Навеска ★</span></div>
+
+<section id="calc" aria-labelledby="calc-h">
+<div class="wrap">
+<div class="head"><span class="tag">01</span><h2 id="calc-h">Посчитайте цену за минуту</h2><p>Выберите работу и количество: итог пересчитается сразу. Это демо-расчёт, цены вымышленные.</p></div>
+<div class="calc">
+<form class="panel" id="calc-form" novalidate>
+<div class="field"><label for="c-type">Тип работ</label>
+<select id="c-type" name="type"><option value="assembly" data-price="900" data-unit="предмет" selected>Сборка мебели — от 900 ₽</option><option value="plumbing" data-price="1200" data-unit="узел">Сантехника — от 1 200 ₽</option><option value="electric" data-price="700" data-unit="точка">Электрика — от 700 ₽</option><option value="hanging" data-price="350" data-unit="предмет">Навеска — от 350 ₽</option><option value="locks" data-price="1300" data-unit="замок">Двери и замки — от 1 300 ₽</option><option value="appliances" data-price="1000" data-unit="прибор">Подключение техники — от 1 000 ₽</option><option value="repair" data-price="1500" data-unit="час">Мелкий ремонт — от 1 500 ₽</option><option value="sealing" data-price="250" data-unit="метр">Герметизация — от 250 ₽</option></select></div>
+<div class="field"><label for="c-qty"><span>Количество</span> (<span id="c-unit"></span>)</label>
+<div class="qty"><button type="button" id="c-minus" aria-label="Уменьшить количество">−</button><input id="c-qty" name="qty" type="number" inputmode="numeric" min="1" max="20" step="1" value="2"><button type="button" id="c-plus" aria-label="Увеличить количество">+</button></div></div>
+<div class="field"><label class="chk" for="c-urgent"><input type="checkbox" id="c-urgent"><span>Срочный выезд (+30% к итогу)</span></label></div>
+<p class="small" style="margin:0">Выезд мастера и диагностика включены в расчёт отдельной строкой.</p>
+</form>
+<div class="panel result" aria-live="polite">
+<div class="lbl">Ваш расчёт</div>
+<dl>
+<div class="row"><dt>Выезд мастера</dt><dd id="r-visit"></dd></div>
+<div class="row"><dt id="r-work-l"></dt><dd id="r-work"></dd></div>
+<div class="row"><dt>Срочность</dt><dd id="r-sur"></dd></div>
+</dl>
+<span class="lbl">Итого</span>
+<output class="total" id="r-total" for="c-type c-qty c-urgent">0</output>
+<a class="btn o" href="#order">Заказать по этой цене</a>
+<p class="small" style="margin:14px 0 0">Демо-калькулятор: итог = выезд + количество × цена, срочность добавляет 30%.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" class="yel" aria-labelledby="srv-h">
+<div class="wrap">
+<div class="head"><span class="tag">02</span><h2 id="srv-h">Услуги и цены</h2><p>Восемь самых частых задач по дому. Цены «от»: точную называем до начала работ.</p></div>
+<div class="cards"><article class="card"><span class="num" aria-hidden="true">01</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-assembly"/></svg><h3>Сборка мебели</h3><p>Шкафы, кровати, комоды и кухни из коробок: по схеме и без лишних деталей.</p><span class="price">от 900 ₽ / предмет</span></article><article class="card"><span class="num" aria-hidden="true">02</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-plumbing"/></svg><h3>Сантехника</h3><p>Смесители, сифоны, унитазы, мелкие протечки и засоры.</p><span class="price">от 1 200 ₽ / узел</span></article><article class="card"><span class="num" aria-hidden="true">03</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-electric"/></svg><h3>Электрика</h3><p>Розетки, выключатели, светильники и люстры. Безопасно и по правилам.</p><span class="price">от 700 ₽ / точка</span></article><article class="card"><span class="num" aria-hidden="true">04</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-hanging"/></svg><h3>Навеска</h3><p>Полки, телевизор, зеркала, карнизы и картины: ровно с первого раза.</p><span class="price">от 350 ₽ / предмет</span></article><article class="card"><span class="num" aria-hidden="true">05</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-locks"/></svg><h3>Двери и замки</h3><p>Замена замков, петли, регулировка и ремонт дверей.</p><span class="price">от 1 300 ₽ / замок</span></article><article class="card"><span class="num" aria-hidden="true">06</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-appliances"/></svg><h3>Подключение техники</h3><p>Стиральные и посудомоечные машины, плиты, вытяжки.</p><span class="price">от 1 000 ₽ / прибор</span></article><article class="card"><span class="num" aria-hidden="true">07</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-repair"/></svg><h3>Мелкий ремонт</h3><p>Шпаклёвка, покраска, откосы, мелкие работы по дому.</p><span class="price">от 1 500 ₽ / час</span></article><article class="card"><span class="num" aria-hidden="true">08</span><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-sealing"/></svg><h3>Герметизация</h3><p>Силикон в ванной, швы, окна, щели и стыки.</p><span class="price">от 250 ₽ / метр</span></article></div>
+</div>
+</section>
+
+<section id="how" class="dark" aria-labelledby="how-h">
+<div class="wrap">
+<div class="head"><span class="tag">03</span><h2 id="how-h">Как работаем</h2></div>
+<ol class="steps"><li><span class="n" aria-hidden="true">1</span><h3>Заявка</h3><p>Оставляете заявку на сайте или звоните. Уточняем задачу за 5 минут.</p></li><li><span class="n" aria-hidden="true">2</span><h3>Цена</h3><p>Называем итоговую цену до начала работ. Без сюрпризов.</p></li><li><span class="n" aria-hidden="true">3</span><h3>Приезд</h3><p>Мастер приезжает в удобное окно с инструментом и расходниками.</p></li><li><span class="n" aria-hidden="true">4</span><h3>Сдача</h3><p>Делаем, убираем за собой, вы проверяете и платите по факту.</p></li></ol>
+</div>
+</section>
+
+<section id="guarantee" aria-labelledby="g-h">
+<div class="wrap guar">
+<svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Печать: гарантия 12 месяцев">
+<polygon fill="#FFD400" stroke="#0a0a0a" stroke-width="6" stroke-linejoin="round" points="100,6 118,22 142,16 152,38 176,42 174,66 194,82 180,102 194,122 174,136 176,160 152,164 142,186 118,180 100,194 82,180 58,186 48,164 24,160 26,136 6,122 20,102 6,82 26,66 24,42 48,38 58,16 82,22"/>
+<circle cx="100" cy="100" r="58" fill="#fff" stroke="#0a0a0a" stroke-width="5"/>
+<text x="100" y="112" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="56" fill="#0a0a0a">12</text>
+<text x="100" y="136" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="17" fill="#0a0a0a">МЕСЯЦЕВ</text>
+<text x="100" y="80" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="15" fill="#0a0a0a">ГАРАНТИЯ</text>
+</svg>
+<div>
+<div class="head" style="margin-bottom:0"><span class="tag">04</span><h2 id="g-h">Гарантия на всё</h2></div>
+<p style="margin-top:18px;font-weight:500;max-width:36em">Если что-то пошло не так по нашей вине, мастер вернётся и всё исправит. Бесплатно.</p>
+<ul><li>12 месяцев гарантии на выполненную работу</li><li>Исправляем недочёты бесплатно в течение 3 дней</li><li>Фото результата и акт выполненных работ</li><li>Оплата только после того, как вы приняли работу</li></ul>
+</div>
+</div>
+</section>
+
+<section id="gallery" class="yel" aria-labelledby="gal-h">
+<div class="wrap">
+<div class="head"><span class="tag">05</span><h2 id="gal-h">Работы: до и после</h2><p>Рисованные примеры типичных задач. Это иллюстрации, а не фото.</p></div>
+<div class="gal">
+<figure><svg viewBox="0 0 440 220" role="img" aria-label="Было: перекошенная полка. Стало: ровная полка с книгами"><rect x="6" y="6" width="198" height="190" fill="#fff" stroke="#0a0a0a" stroke-width="4"/><rect x="236" y="6" width="198" height="190" fill="#FFF7CC" stroke="#0a0a0a" stroke-width="4"/><rect x="6" y="196" width="198" height="20" fill="#0a0a0a"/><rect x="236" y="196" width="198" height="20" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/><text x="105" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#FFD400">ДО</text><text x="335" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#0a0a0a">ПОСЛЕ</text><path d="M212 100h16M222 92l8 8-8 8" stroke="#0a0a0a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(10 105 90)"><rect x="40" y="82" width="130" height="12" fill="#FFD400"/></g><rect x="150" y="150" width="30" height="8" fill="#FF5A1F" transform="rotate(-20 165 154)"/><path d="M60 40l6 8M80 34l-4 10" stroke-width="3"/><rect x="266" y="82" width="140" height="12" fill="#FFD400"/><path d="M286 94v22h12M386 94v22h-12" fill="none"/><rect x="282" y="52" width="16" height="30" fill="#FF5A1F"/><rect x="300" y="44" width="14" height="38" fill="#fff"/><rect x="316" y="56" width="18" height="26" fill="#0a0a0a"/><circle cx="372" cy="68" r="12" fill="#fff"/></g></svg><figcaption><span>Полка на кронштейнах</span><span class="mono">35 мин</span></figcaption></figure>
+<figure><svg viewBox="0 0 440 220" role="img" aria-label="Было: течёт кран и лужа. Стало: сухо, галочка"><rect x="6" y="6" width="198" height="190" fill="#fff" stroke="#0a0a0a" stroke-width="4"/><rect x="236" y="6" width="198" height="190" fill="#FFF7CC" stroke="#0a0a0a" stroke-width="4"/><rect x="6" y="196" width="198" height="20" fill="#0a0a0a"/><rect x="236" y="196" width="198" height="20" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/><text x="105" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#FFD400">ДО</text><text x="335" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#0a0a0a">ПОСЛЕ</text><path d="M212 100h16M222 92l8 8-8 8" stroke="#0a0a0a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M40 60h70a22 22 0 0 1 22 22v8" fill="none" stroke-width="12"/><path d="M40 60h70a22 22 0 0 1 22 22v8" fill="none" stroke="#FFD400" stroke-width="4"/><path d="M132 104c-8 14-8 20 0 20s8-6 0-20zM132 140c-6 10-6 14 0 14s6-4 0-14z" fill="#FF5A1F"/><ellipse cx="132" cy="176" rx="46" ry="9" fill="#FF5A1F"/><path d="M270 60h70a22 22 0 0 1 22 22v8" fill="none" stroke-width="12"/><path d="M270 60h70a22 22 0 0 1 22 22v8" fill="none" stroke="#FFD400" stroke-width="4"/><path d="M290 150l14 16 32-38" fill="none" stroke-width="10"/><path d="M290 150l14 16 32-38" fill="none" stroke="#FFD400" stroke-width="3"/></g></svg><figcaption><span>Смеситель на кухне</span><span class="mono">50 мин</span></figcaption></figure>
+<figure><svg viewBox="0 0 440 220" role="img" aria-label="Было: торчат провода. Стало: двойная розетка"><rect x="6" y="6" width="198" height="190" fill="#fff" stroke="#0a0a0a" stroke-width="4"/><rect x="236" y="6" width="198" height="190" fill="#FFF7CC" stroke="#0a0a0a" stroke-width="4"/><rect x="6" y="196" width="198" height="20" fill="#0a0a0a"/><rect x="236" y="196" width="198" height="20" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/><text x="105" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#FFD400">ДО</text><text x="335" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#0a0a0a">ПОСЛЕ</text><path d="M212 100h16M222 92l8 8-8 8" stroke="#0a0a0a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="70" y="40" width="70" height="70" fill="#0a0a0a"/><path d="M105 110c0 30-30 20-30 50M120 110c10 25 20 20 20 44" fill="none" stroke="#FF5A1F" stroke-width="6"/><path d="M60 150l-8-10M158 152l10-8" stroke-width="3"/><rect x="296" y="40" width="70" height="70" fill="#fff"/><circle cx="318" cy="75" r="7" fill="#0a0a0a"/><circle cx="344" cy="75" r="7" fill="#0a0a0a"/><circle cx="331" cy="52" r="3" fill="#0a0a0a"/><circle cx="331" cy="98" r="3" fill="#0a0a0a"/><path d="M382 130l-12 32h20l-12 28" fill="none" stroke="#FF5A1F" stroke-width="5"/></g></svg><figcaption><span>Розетка вместо проводов</span><span class="mono">40 мин</span></figcaption></figure>
+<figure><svg viewBox="0 0 440 220" role="img" aria-label="Было: перекошенная дверь. Стало: ровная дверь с замком"><rect x="6" y="6" width="198" height="190" fill="#fff" stroke="#0a0a0a" stroke-width="4"/><rect x="236" y="6" width="198" height="190" fill="#FFF7CC" stroke="#0a0a0a" stroke-width="4"/><rect x="6" y="196" width="198" height="20" fill="#0a0a0a"/><rect x="236" y="196" width="198" height="20" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/><text x="105" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#FFD400">ДО</text><text x="335" y="211" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="14" fill="#0a0a0a">ПОСЛЕ</text><path d="M212 100h16M222 92l8 8-8 8" stroke="#0a0a0a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><polygon points="60,30 140,42 140,186 60,186" fill="#FFD400"/><polygon points="140,42 168,34 168,186 140,186" fill="#0a0a0a"/><circle cx="128" cy="116" r="6" fill="#fff"/><path d="M150 100l10 3M150 130l10-2" stroke="#FF5A1F" stroke-width="5"/><rect x="276" y="30" width="84" height="156" fill="#FFD400"/><rect x="290" y="46" width="56" height="48" fill="#fff"/><circle cx="346" cy="130" r="8" fill="#fff"/><rect x="350" y="150" width="0" height="0"/><rect x="326" y="150" width="22" height="22" fill="#FF5A1F"/><circle cx="337" cy="161" r="3" fill="#0a0a0a"/></g></svg><figcaption><span>Дверь и замок</span><span class="mono">60 мин</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="reviews" aria-labelledby="rev-h">
+<div class="wrap">
+<div class="head"><span class="tag">06</span><h2 id="rev-h">Отзывы</h2><p>Три вымышленных отзыва для демонстрации оформления.</p></div>
+<div class="rev"><figure><span class="stars" aria-label="Оценка 5 из 5">★★★★★</span><blockquote><p>Собрали большой шкаф и повесили полки за один визит. Мастер приехал вовремя и унёс весь мусор.</p></blockquote><figcaption>Анна К. · Сборка мебели</figcaption></figure><figure><span class="stars" aria-label="Оценка 5 из 5">★★★★★</span><blockquote><p>Текло под раковиной, в субботу вечером. Приехали за час, цена совпала с названной по телефону.</p></blockquote><figcaption>Игорь Т. · Сантехника</figcaption></figure><figure><span class="stars" aria-label="Оценка 5 из 5">★★★★★</span><blockquote><p>Заменили три розетки и повесили светильник. Всё ровно и чисто, остался доволен.</p></blockquote><figcaption>Марина В. · Электрика</figcaption></figure></div>
+</div>
+</section>
+
+<section id="area" class="dark" aria-labelledby="area-h">
+<div class="wrap">
+<div class="head"><span class="tag">07</span><h2 id="area-h">Зона обслуживания</h2><p>Вымышленный город и районы: схема нужна только для демонстрации.</p></div>
+<div class="area">
+<div class="map">
+<svg viewBox="0 0 480 330" role="img" aria-label="Схема вымышленного района: три зоны вокруг базы, река и дороги" font-family="Space Grotesk,Arial,sans-serif">
+<rect width="480" height="330" fill="#fff"/>
+<g stroke="#0a0a0a" stroke-width="3" fill="none"><path d="M0 70H480M0 150H480M0 240H480M90 0V330M200 0V330M330 0V330M420 0V330" stroke-width="2" stroke-dasharray="2 8"/></g>
+<circle cx="240" cy="165" r="158" fill="#fff" stroke="#0a0a0a" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="240" cy="165" r="108" fill="#FFE766" stroke="#0a0a0a" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="240" cy="165" r="58" fill="#FFD400" stroke="#0a0a0a" stroke-width="4"/>
+<path d="M-10 230 C80 190 120 270 210 240 S330 190 400 250 S470 270 500 250" fill="none" stroke="#0a0a0a" stroke-width="22"/>
+<path d="M-10 230 C80 190 120 270 210 240 S330 190 400 250 S470 270 500 250" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="14 10"/>
+<g fill="#0a0a0a"><rect x="60" y="40" width="40" height="26"/><rect x="360" y="44" width="46" height="28"/><rect x="48" y="110" width="30" height="24"/><rect x="394" y="120" width="34" height="26"/></g>
+<g stroke="#0a0a0a" stroke-width="4" fill="#FF5A1F"><polygon points="240,140 247,158 266,158 251,169 257,187 240,176 223,187 229,169 214,158 233,158"/></g>
+<g font-weight="700" font-size="15" fill="#0a0a0a" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="middle">
+<text x="240" y="208">Центр</text>
+<text x="150" y="108">Северный</text>
+<text x="345" y="118">Речной</text>
+<text x="120" y="190">Заводской</text>
+<text x="370" y="205">Луговой</text>
+<text x="240" y="26" font-size="13">Пригород: 60+ мин</text>
+</g>
+<g font-family="Space Mono,monospace" font-weight="700" font-size="13" fill="#0a0a0a" text-anchor="middle"><rect x="212" y="141" width="56" height="0" fill="none"/></g>
+<g transform="translate(18 292)"><rect width="150" height="28" fill="#0a0a0a"/><text x="75" y="19" text-anchor="middle" font-family="Space Mono,monospace" font-weight="700" font-size="12" fill="#FFD400">ЗОНЫ ПРИЕЗДА</text></g>
+</svg>
+</div>
+<ul class="zones"><li><span>Центр, Северный</span><span class="mono">30–45 мин</span></li><li><span>Речной, Заводской</span><span class="mono">45–60 мин</span></li><li><span>Луговой и пригород</span><span class="mono">60–90 мин</span></li></ul>
+</div>
+</div>
+</section>
+
+<section id="order" class="yel" aria-labelledby="ord-h">
+<div class="wrap order">
+<div>
+<div class="head" style="margin-bottom:18px"><span class="tag">08</span><h2 id="ord-h">Вызвать мастера</h2></div>
+<p style="font-weight:500;max-width:30em">Оставьте имя и телефон. Мы перезвоним за 10 минут и назовём цену.</p>
+<p class="mono" style="background:var(--k);color:var(--y);display:inline-block;padding:.4em .7em;transform:rotate(-1.5deg)">Телефон: +0 000 000-00-00</p>
+<p class="small">Форма демонстрационная: данные никуда не отправляются.</p>
+</div>
+<div>
+<form class="panel" id="order-form" novalidate aria-describedby="ord-note">
+<div class="row2">
+<div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name">Введите имя (минимум 2 буквы).</div></div>
+<div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+0 000 000-00-00" required aria-describedby="e-phone"><div class="err" id="e-phone">Введите телефон: минимум 7 цифр.</div></div>
+</div>
+<div class="field"><label for="f-type">Что нужно сделать</label><select id="f-type" name="type"><option value="assembly">Сборка мебели</option><option value="plumbing">Сантехника</option><option value="electric">Электрика</option><option value="hanging">Навеска</option><option value="locks">Двери и замки</option><option value="appliances">Подключение техники</option><option value="repair">Мелкий ремонт</option><option value="sealing">Герметизация</option><option value="other">Другое</option></select></div>
+<div class="field"><label for="f-msg">Комментарий</label><textarea id="f-msg" name="msg" placeholder="Например: собрать шкаф и повесить две полки"></textarea></div>
+<button class="btn o lg" type="submit">Отправить заявку</button>
+<p class="small" id="ord-note" style="margin:14px 0 0">Нажимая кнопку, вы видите демо-подтверждение. Ничего не отправляется.</p>
+</form>
+<div class="ok" id="ok" role="status" tabindex="-1">
+<h3>Заявка принята</h3>
+<p><span id="ok-name"></span>спасибо! Мастер перезвонит в течение 10 минут.</p>
+<span class="big">Приезд: от 60 минут</span>
+<p class="small">Это демо: реальная заявка не создана.</p>
+<button type="button" class="btn w" id="ok-reset">Новая заявка</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<div class="wrap">
+<div class="head"><span class="tag">09</span><h2 id="faq-h">Частые вопросы</h2></div>
+<div class="faq"><details><summary>Сколько стоит выезд?</summary><p>В демо-расчёте выезд стоит 500 ₽ и входит в итог. При заказе от двух услуг выезд бесплатный.</p></details><details><summary>Мастер привозит инструмент?</summary><p>Да, полный набор. Расходники (саморезы, силикон, клеммы) мастер берёт с собой и учитывает в смете.</p></details><details><summary>Можно ли вызвать срочно?</summary><p>Да, срочный выезд добавляет 30% к итогу. Приезжаем от 60 минут.</p></details><details><summary>Что с гарантией?</summary><p>12 месяцев на работу. Если проблема возникла по нашей вине, исправим бесплатно.</p></details><details><summary>Как оплатить?</summary><p>После приёмки работы: наличными или переводом. Цена не меняется без вашего согласия.</p></details></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div>
+<a class="logo" href="#top" aria-label="Мастер Ключ"><span>Мастер Ключ<small>МАСТЕР НА ЧАС</small></span></a>
+<p style="margin-top:14px;max-width:30em">Мастер Ключ — вымышленный сервис «мастер на час». Страница создана для портфолио.</p>
+</div>
+<div><h3>Разделы</h3><ul><li><a href="#calc">Расчёт</a></li><li><a href="#services">Услуги</a></li><li><a href="#faq">Вопросы</a></li><li><a href="../../index.html">← Портфолио</a></li><li><a href="../en/" hreflang="en" lang="en">English version</a></li></ul></div>
+<div><h3>Контакты</h3><ul><li class="mono">+0 000 000-00-00</li><li><a href="mailto:hello@example.com">hello@example.com</a></li><li>Ежедневно 8:00–22:00</li></ul></div>
+</div>
+<p class="demo">Демо-проект для портфолио · Все имена, цены и контакты вымышлены</p>
+</div>
+<p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Дизайн и вёрстка сайта: © 2026 Екатерина Чернявская · <span class="eml" data-u="ppgolik" data-d="mail.ru"><noscript>ppgolik [at] mail.ru</noscript></span></p>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var C={"locale": "ru-RU", "prefix": "", "suffix": " ₽", "visit": 500, "surge": 0.3, "comma": ","};
+var $=function(id){return document.getElementById(id)};
+function fmt(n){var s=n.toLocaleString(C.locale);return C.prefix+s+C.suffix}
+/* calculator */
+var type=$('c-type'),qty=$('c-qty'),urg=$('c-urgent');
+function clampQty(){var v=parseInt(qty.value,10);if(isNaN(v)||v<1)v=1;if(v>20)v=20;return v}
+function calc(){
+ var opt=type.options[type.selectedIndex];
+ var price=Number(opt.getAttribute('data-price'));
+ var unit=opt.getAttribute('data-unit');
+ var q=clampQty();
+ var work=q*price, sub=C.visit+work;
+ var sur=urg.checked?Math.round(sub*C.surge):0;
+ var total=sub+sur;
+ $('c-unit').textContent=unit;
+ $('r-visit').textContent=fmt(C.visit);
+ $('r-work-l').textContent=q+' × '+fmt(price)+' / '+unit;
+ $('r-work').textContent=fmt(work);
+ $('r-sur').textContent=sur?'+'+fmt(sur):fmt(0);
+ $('r-total').textContent=fmt(total);
+ return total;
+}
+type.addEventListener('change',calc);
+urg.addEventListener('change',calc);
+qty.addEventListener('input',calc);
+qty.addEventListener('blur',function(){qty.value=clampQty();calc()});
+$('c-minus').addEventListener('click',function(){qty.value=Math.max(1,clampQty()-1);calc()});
+$('c-plus').addEventListener('click',function(){qty.value=Math.min(20,clampQty()+1);calc()});
+$('calc-form').addEventListener('submit',function(e){e.preventDefault()});
+calc();
+window.__calc=calc;
+/* form */
+var form=$('order-form'),ok=$('ok');
+function mark(el,bad){el.classList.toggle('invalid',bad);el.setAttribute('aria-invalid',bad?'true':'false')}
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=$('f-name'),p=$('f-phone');
+ var badN=n.value.trim().length<2;
+ var badP=p.value.replace(/\D/g,'').length<7;
+ mark(n,badN);mark(p,badP);
+ if(badN){n.focus();return}
+ if(badP){p.focus();return}
+ $('ok-name').textContent=n.value.trim()+C.comma;
+ form.style.display='none';
+ ok.classList.add('show');
+ ok.focus();
+});
+['f-name','f-phone'].forEach(function(id){$(id).addEventListener('input',function(){mark($(id),false)})});
+$('ok-reset').addEventListener('click',function(){
+ form.reset();ok.classList.remove('show');form.style.display='';$('f-name').focus();
+});
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>

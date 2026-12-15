@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тёплый хлеб — уютная кофейня и пекарня</title>
+<meta name="description" content="«Тёплый хлеб» — вымышленная уютная кофейня: свежая выпечка, кофе, завтраки и десерты. Демо-проект для портфолио.">
+<meta name="theme-color" content="#B4492A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Тёплый хлеб — уютная кофейня">
+<meta property="og:description" content="Свежая выпечка с шести утра, кофе и места, где вас ждут. Демо-проект для портфолио.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Тёплый хлеб">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23B4492A'/%3E%3Cpath d='M12 46c-2-12 8-20 20-20s22 8 20 20c0 4-3 6-6 6H18c-3 0-6-2-6-6z' fill='%23FFF6E5'/%3E%3Cpath d='M24 36l5 6M33 34l5 7M42 37l4 5' stroke='%23B4492A' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 24C24 18 22 10 28 9c2 0 4 2 4 4 0-2 2-4 4-4 6 1 4 9-4 15z' fill='%23E0A526'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script>document.documentElement.className+=' js';</script>
+<style>
+:root{--c0:#FFF6E5;--c1:#FFFBF2;--c2:#FAE5AE;--c3:#E4EAC8;--c4:#F6D5C4;--dark:#3B2A1E;--soft:#5A4636;
+--terra:#B4492A;--terra-d:#8F3519;--mustard:#E0A526;--olive:#5F6B2E;--olive-d:#454E1F;--line:#E6CFA8;
+--r:24px;--shadow:0 6px 0 rgba(59,42,30,.12);
+--f-body:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+--f-hand:"Caveat","Segoe Script","Comic Sans MS",cursive;
+--f-logo:"Pacifico","Brush Script MT","Segoe Script",cursive;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-body);font-size:1.0625rem;line-height:1.6;color:var(--dark);background:var(--c0);overflow-x:hidden}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--f-logo);font-weight:400;line-height:1.2;margin:0 0 .5em;color:var(--terra-d)}
+h1{font-size:clamp(2rem,6.4vw,3.5rem)}
+h2{font-size:clamp(1.75rem,4.6vw,2.6rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+a{color:var(--terra-d)}
+.hand{font-family:var(--f-hand);font-weight:700;font-size:1.6rem;line-height:1.1;color:var(--olive-d)}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:44px 0}
+.sec-head{text-align:center;margin-bottom:28px}
+.sec-head .hand{display:block}
+:focus-visible{outline:3px solid var(--dark);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:8px;top:-60px;background:var(--dark);color:#fff;padding:10px 16px;border-radius:12px;z-index:100}
+.skip:focus{top:8px}
+/* utility strip + header */
+.util{background:var(--dark);color:#FFF6E5;font-size:.9rem}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;min-height:40px;gap:12px}
+.util a{color:#FFF6E5;text-decoration:none;font-weight:700;padding:6px 4px}
+.util a:hover{text-decoration:underline}
+.lang{border:2px solid #FFF6E5;border-radius:999px;padding:2px 14px!important}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,246,229,.96);border-bottom:2px dashed var(--line);backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--terra-d);font-family:var(--f-logo);font-size:1.3rem;white-space:nowrap}
+.brand svg{width:42px;height:42px;flex:none}
+.brand:hover svg{animation:wiggle .6s}
+nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--c1);border-bottom:3px solid var(--terra);padding:12px 16px 18px}
+nav.main.open{display:block}
+nav.main ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+nav.main a.link{display:block;padding:10px 12px;border-radius:14px;text-decoration:none;font-weight:800;color:var(--dark)}
+nav.main a.link:hover{background:var(--c2)}
+.nav-book{margin-top:10px}
+.burger{width:46px;height:46px;border:2px solid var(--dark);border-radius:14px;background:var(--c1);cursor:pointer;display:grid;place-items:center;padding:0;color:var(--dark)}
+.burger span{display:block;width:22px;height:3px;background:currentColor;border-radius:3px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:22px;height:3px;background:currentColor;border-radius:3px}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.btn.book-top{display:none}
+.bar-r{display:flex;align-items:center;gap:10px}
+/* buttons */
+.btn{display:inline-block;font:800 1rem var(--f-body);text-decoration:none;text-align:center;border:2px solid var(--dark);border-radius:999px;padding:12px 24px;cursor:pointer;background:var(--terra);color:#fff;box-shadow:0 4px 0 var(--dark);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 7px 0 var(--dark)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--dark)}
+.btn.alt{background:var(--mustard);color:var(--dark)}
+.btn.ghost{background:var(--c1);color:var(--dark)}
+.btn.sm{padding:8px 18px;font-size:.95rem}
+/* waves */
+.wave{display:block;line-height:0;margin-top:-1px}
+.wave svg{display:block;width:100%;height:clamp(28px,5vw,60px)}
+/* hero */
+.hero{padding:28px 0 36px;background:var(--c0)}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero p.lead{font-size:1.15rem;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--c1);border:2px solid var(--dark);border-radius:999px;padding:6px 16px;font-weight:800;font-size:.95rem}
+.pill i{width:12px;height:12px;border-radius:50%;background:#777;flex:none}
+.pill.is-open i{background:#2F7D32;box-shadow:0 0 0 4px rgba(47,125,50,.25)}
+.pill.is-closed i{background:#B3261E}
+.hero-art{position:relative;max-width:460px;width:100%;margin-inline:auto;aspect-ratio:1/1}
+.blob{position:absolute;inset:6%;background:var(--mustard);border-radius:58% 42% 55% 45%/48% 56% 44% 52%;border:3px solid var(--dark)}
+.hero-art .ill{position:absolute;filter:drop-shadow(0 6px 0 rgba(59,42,30,.15))}
+.hero-art .a1{width:58%;left:20%;top:18%}
+.hero-art .a2{width:36%;left:2%;bottom:6%;transform:rotate(-10deg)}
+.hero-art .a3{width:34%;right:2%;bottom:10%;transform:rotate(8deg)}
+.sticker{position:absolute;font-family:var(--f-hand);font-weight:700;font-size:1.35rem;line-height:1.1;padding:8px 16px;border:2px solid var(--dark);border-radius:14px;box-shadow:3px 4px 0 rgba(59,42,30,.25);color:var(--dark)}
+.sticker.s1{background:var(--c4);top:2%;left:0;transform:rotate(-8deg)}
+.sticker.s2{background:var(--c3);top:6%;right:0;transform:rotate(6deg)}
+/* menu */
+#menu{background:var(--c1)}
+.tabs{display:none;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.js .tabs{display:flex}
+.tab{font:800 1rem var(--f-body);color:var(--dark);background:var(--c0);border:2px solid var(--dark);border-radius:999px;padding:10px 22px;cursor:pointer;transition:transform .15s}
+.tab:hover{transform:translateY(-3px) rotate(-2deg)}
+.tab[aria-selected="true"]{background:var(--terra);color:#fff;box-shadow:0 4px 0 var(--dark)}
+.panel h3.panel-title{display:none}
+.js .panel-wrap[hidden]{display:none}
+.panel{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.panel-wrap+.panel-wrap{margin-top:14px}
+.js .panel-wrap+.panel-wrap{margin-top:0}
+.card{background:#fff;border:2px solid var(--dark);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow);transition:transform .2s}
+.card:hover{animation:bounce .5s}
+.item .top{display:flex;align-items:baseline;gap:8px}
+.item .nm{font-weight:800;font-size:1.1rem}
+.item .dots{flex:1;border-bottom:2px dotted var(--terra);transform:translateY(-4px);min-width:12px}
+.item .pr{font-weight:800;color:var(--terra-d);white-space:nowrap}
+.item p{margin:4px 0 0;color:var(--soft);font-size:.97rem}
+/* week */
+#week{background:var(--c2)}
+.week{display:grid;gap:24px;align-items:center;background:var(--c1);border:3px solid var(--dark);border-radius:32px;padding:24px;box-shadow:0 8px 0 var(--dark);position:relative}
+.week .art{background:var(--c4);border-radius:50%;border:2px solid var(--dark);padding:18px;max-width:280px;margin-inline:auto;width:100%}
+.week .art .ill{width:100%;height:auto;display:block}
+.price-big{font-family:var(--f-logo);font-size:2rem;color:var(--terra-d)}
+.price-big small{font:700 1rem var(--f-body);color:var(--soft);margin-left:8px}
+.week .sticker{top:-18px;right:14px;background:var(--mustard);transform:rotate(5deg)}
+/* story */
+#story{background:var(--c0)}
+.story{display:grid;gap:28px;align-items:center}
+.checks{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:8px}
+.checks li{padding-left:34px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:.2em;width:22px;height:22px;border-radius:50%;background:var(--olive) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px}
+.stat{padding:18px 14px;text-align:center;border-radius:var(--r);border:2px solid var(--dark);box-shadow:var(--shadow);transition:transform .2s}
+.stat:nth-child(1){background:var(--c4);transform:rotate(-3deg)}
+.stat:nth-child(2){background:var(--c3);transform:rotate(2deg)}
+.stat:nth-child(3){background:var(--c2);transform:rotate(-2deg)}
+.stat:hover{transform:rotate(0) translateY(-5px)}
+.stat b{display:block;font-family:var(--f-logo);font-weight:400;font-size:2.2rem;color:var(--terra-d)}
+.stat span{font-size:.95rem;font-weight:700}
+/* gallery */
+#gallery{background:var(--c3)}
+.gal{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.gal figure{margin:0;border:2px solid var(--dark);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:var(--shadow);transition:transform .2s}
+.gal figure:hover{animation:bounce .5s}
+.gal .pic{padding:16px;display:grid;place-items:center}
+.gal li:nth-child(6n+1) .pic{background:var(--c2)}
+.gal li:nth-child(6n+2) .pic{background:var(--c4)}
+.gal li:nth-child(6n+3) .pic{background:var(--c1)}
+.gal li:nth-child(6n+4) .pic{background:var(--c4)}
+.gal li:nth-child(6n+5) .pic{background:var(--c2)}
+.gal li:nth-child(6n) .pic{background:var(--c1)}
+.gal .ill{width:70%;max-width:150px;height:auto}
+.gal li:nth-child(odd) figure{transform:rotate(-1.5deg)}
+.gal li:nth-child(even) figure{transform:rotate(1.5deg)}
+.gal figcaption{padding:10px 14px;font-family:var(--f-hand);font-weight:700;font-size:1.4rem;text-align:center;border-top:2px solid var(--dark);background:#fff;color:var(--dark)}
+/* offers */
+#offers{background:var(--c0)}
+.offers{display:grid;gap:20px}
+.promos{display:grid;gap:16px}
+.promo{position:relative;padding-top:34px}
+.promo .tag{position:absolute;top:-14px;left:18px;background:var(--mustard);border:2px solid var(--dark);border-radius:12px;padding:2px 14px;font-family:var(--f-hand);font-weight:700;font-size:1.35rem;transform:rotate(-4deg);color:var(--dark)}
+.promo h3{margin-bottom:6px;font-size:1.15rem;font-family:var(--f-body);font-weight:800;color:var(--dark)}
+.promo p{margin:0;color:var(--soft)}
+.loyal{background:var(--terra);color:#fff;border:3px solid var(--dark);border-radius:32px;padding:24px;box-shadow:0 8px 0 var(--dark);position:relative}
+.loyal h3{color:#fff;font-size:1.6rem}
+.loyal p{color:#fff}
+.stamps{list-style:none;margin:16px 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stamp{width:100%;aspect-ratio:1/1;border-radius:50%;border:3px dashed #FFE9D6;background:rgba(255,255,255,.12);color:#fff;font:800 1.1rem var(--f-body);cursor:pointer;display:grid;place-items:center;padding:0;transition:transform .15s,background .2s}
+.stamp:hover{transform:scale(1.1) rotate(-6deg)}
+.stamp svg{width:70%;height:70%;display:none}
+.stamp[aria-pressed="true"]{background:var(--c1);border:3px solid var(--dark);color:var(--terra-d);animation:pop .35s}
+.stamp[aria-pressed="true"] .n{display:none}
+.stamp[aria-pressed="true"] svg{display:block}
+.stamp.gift{cursor:default;border-style:solid;background:var(--mustard);color:var(--dark);font-size:.8rem;line-height:1.1;font-weight:800;border-color:var(--dark)}
+.stamp.gift:hover{transform:none}
+.loyal.done .stamp.gift{animation:bounce .9s 2;background:#fff}
+.loy-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.loy-status{font-weight:800}
+.loyal .btn{box-shadow:0 4px 0 var(--dark)}
+.loy-msg{min-height:1.6em;font-family:var(--f-hand);font-weight:700;font-size:1.5rem;margin:10px 0 0;color:#fff}
+/* reviews */
+#reviews{background:var(--c4)}
+.revs{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.rev{margin:0;position:relative;display:flex;flex-direction:column;gap:12px}
+.rev:nth-child(odd){transform:rotate(-1deg)}.rev:nth-child(even){transform:rotate(1deg)}
+.rev .stars{color:#8A5A00;letter-spacing:3px;font-size:1.2rem}
+.rev blockquote{margin:0}
+.rev blockquote p{margin:0}
+.rev footer{margin-top:auto;font-weight:800}
+.rev footer span{display:block;font-family:var(--f-hand);font-size:1.3rem;color:var(--olive-d)}
+/* booking */
+#book{background:var(--c1)}
+.book-box{max-width:760px;margin-inline:auto;background:#fff;border:3px solid var(--dark);border-radius:32px;padding:24px;box-shadow:0 8px 0 var(--dark)}
+.fgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.field{display:flex;flex-direction:column;gap:4px}
+.field.full{grid-column:1/-1}
+label{font-weight:800;font-size:.95rem}
+input,select,textarea{font:600 1rem var(--f-body);color:var(--dark);background:var(--c0);border:2px solid var(--dark);border-radius:14px;padding:11px 14px;width:100%}
+textarea{min-height:84px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#6B5848}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.demo-note{font-size:.9rem;color:var(--soft);margin:14px 0 0}
+.confirm{text-align:center;padding:12px 0}
+.confirm[hidden]{display:none}
+.confirm h3{font-size:1.8rem}
+.confirm .ill{width:110px;height:110px;margin:0 auto 6px;display:block}
+/* visit */
+#visit{background:var(--c0)}
+.visit{display:grid;gap:24px}
+.hours-table{width:100%;border-collapse:collapse;margin:12px 0}
+.hours-table th,.hours-table td{padding:10px 8px;border-bottom:2px dotted var(--line);text-align:left}
+.hours-table td{text-align:right;font-weight:800}
+.hours-table tr.today{background:var(--c2)}
+.hours-table tr.today th::after{content:" ●";color:var(--terra-d)}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.contact-list b{display:block;font-family:var(--f-hand);font-size:1.4rem;color:var(--olive-d);line-height:1}
+.map{border:3px solid var(--dark);border-radius:var(--r);overflow:hidden;background:#EFE3C2;box-shadow:var(--shadow)}
+.map svg{display:block;width:100%;height:auto}
+.map text{font-family:var(--f-body);font-weight:800}
+/* footer */
+footer.foot{background:var(--dark);color:#FFF6E5;padding:36px 0 28px}
+.foot a{color:#FFE2A8}
+.foot .wrap{display:grid;gap:22px}
+.foot .brand{color:#FFF6E5}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot-demo{display:inline-block;background:var(--mustard);color:var(--dark);font-family:var(--f-hand);font-weight:700;font-size:1.5rem;padding:4px 18px;border-radius:14px;transform:rotate(-2deg);border:2px solid #FFF6E5;justify-self:start}
+.foot small{color:#EBDCC3}
+/* animations */
+@keyframes bounce{0%{transform:translateY(0)}35%{transform:translateY(-9px) rotate(-1deg)}65%{transform:translateY(-2px)}100%{transform:translateY(0)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-art .a1{animation:floaty 5s ease-in-out infinite}
+/* responsive */
+@media (min-width:520px){.btn.book-top{display:inline-block}.nav-book{display:none}.wrap{width:min(1120px,100% - 48px)}.brand{font-size:1.5rem}}
+@media (min-width:700px){section{padding:64px 0}.stamps{gap:14px}.promos{grid-template-columns:repeat(3,1fr)}.week{grid-template-columns:260px 1fr;padding:34px}.story{grid-template-columns:1.2fr 1fr}.visit{grid-template-columns:1fr 1fr}.foot .wrap{grid-template-columns:1.2fr 1fr}}
+@media (min-width:1020px){
+ .burger{display:none}
+ nav.main{display:block;position:static;background:none;border:0;padding:0}
+ nav.main ul{display:flex;gap:2px}
+ nav.main a.link{padding:8px 12px}
+ .hero .wrap{grid-template-columns:1.1fr .9fr}
+ .offers{grid-template-columns:1fr 1fr;align-items:start}
+ .promos{grid-template-columns:1fr}
+ .hero{padding:48px 0 56px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .btn:hover,.tab:hover,.stamp:hover{transform:none}
+}
+</style>
+<meta name="author" content="Екатерина Чернявская">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="logo" viewBox="0 0 64 64">
+<circle cx="32" cy="32" r="30" fill="#B4492A"/>
+<path d="M12 46c-2-12 8-20 20-20s22 8 20 20c0 4-3 6-6 6H18c-3 0-6-2-6-6z" fill="#FFF6E5"/>
+<path d="M24 36l5 6M33 34l5 7M42 37l4 5" stroke="#B4492A" stroke-width="3" stroke-linecap="round"/>
+<path d="M32 24C24 18 22 10 28 9c2 0 4 2 4 4 0-2 2-4 4-4 6 1 4 9-4 15z" fill="#E0A526"/>
+</symbol>
+<symbol id="i-croissant" viewBox="0 0 120 120">
+<g stroke="#8A4F12" stroke-width="2.5" stroke-linejoin="round">
+<ellipse cx="22" cy="84" rx="9" ry="14" transform="rotate(55 22 84)" fill="#D58E2B"/>
+<ellipse cx="98" cy="84" rx="9" ry="14" transform="rotate(-55 98 84)" fill="#D58E2B"/>
+<ellipse cx="37" cy="70" rx="14" ry="22" transform="rotate(32 37 70)" fill="#E3A33A"/>
+<ellipse cx="83" cy="70" rx="14" ry="22" transform="rotate(-32 83 70)" fill="#E3A33A"/>
+<ellipse cx="60" cy="62" rx="19" ry="28" fill="#F0B84C"/>
+</g>
+<g fill="none" stroke="#8A4F12" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M48 44q12 6 24 0"/><path d="M45 58q15 7 30 0"/><path d="M47 72q13 6 26 0"/></g>
+<path d="M52 38q4-6 10-4" stroke="#FFF3D0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85"/>
+</symbol>
+<symbol id="i-cup" viewBox="0 0 120 120">
+<path d="M42 40q-8-8 0-15t0-14M62 40q-8-8 0-15t0-14" fill="none" stroke="#B4492A" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<ellipse cx="58" cy="102" rx="44" ry="9" fill="#E8C9A0" stroke="#6B3A1E" stroke-width="2.5"/>
+<path d="M22 52h72v18a36 30 0 0 1-72 0z" fill="#FFF6E5" stroke="#6B3A1E" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M94 58h6a11 11 0 0 1 0 22h-9" fill="none" stroke="#6B3A1E" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M25 74h66" stroke="#B4492A" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<ellipse cx="58" cy="52" rx="36" ry="7" fill="#7A4A2A" stroke="#6B3A1E" stroke-width="2.5"/>
+</symbol>
+<symbol id="i-cupcake" viewBox="0 0 120 120">
+<path d="M30 72h60l-8 34H38z" fill="#B4492A" stroke="#6E2B14" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M45 74l3 30M60 74v30M75 74l-3 30" stroke="#8F3519" stroke-width="2.5"/>
+<path d="M24 74C18 60 30 52 38 54 36 40 52 32 62 40 72 32 88 40 84 54 94 52 102 64 94 74z" fill="#F7C6A8" stroke="#6E2B14" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke-width="3" stroke-linecap="round"><path d="M44 58l5-3" stroke="#5F6B2E"/><path d="M68 52l5 3" stroke="#E0A526"/><path d="M78 64l5-2" stroke="#5F6B2E"/><path d="M52 68l4 3" stroke="#B4492A"/></g>
+<circle cx="60" cy="30" r="8" fill="#B4492A" stroke="#6E2B14" stroke-width="2.5"/>
+<path d="M60 22q2-8 9-10" fill="none" stroke="#5F6B2E" stroke-width="2.5" stroke-linecap="round"/>
+</symbol>
+<symbol id="i-loaf" viewBox="0 0 120 120">
+<path d="M14 88c-6-28 12-50 46-50s52 22 46 50c0 8-6 14-14 14H28c-8 0-14-6-14-14z" fill="#D9963A" stroke="#7A4310" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M42 60l14 18M60 54l14 20M78 60l12 16" stroke="#F6D9A0" stroke-width="6" stroke-linecap="round"/>
+<path d="M26 74q4-14 16-20" fill="none" stroke="#F3C275" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<symbol id="i-latte" viewBox="0 0 120 120">
+<path d="M97 50h10a9 9 0 0 1 0 18H97" fill="none" stroke="#6B3A1E" stroke-width="3" stroke-linecap="round"/>
+<circle cx="58" cy="60" r="46" fill="#FFF6E5" stroke="#6B3A1E" stroke-width="2.5"/>
+<circle cx="58" cy="60" r="35" fill="#7A4A2A" stroke="#6B3A1E" stroke-width="2.5"/>
+<path d="M58 84C36 68 38 48 50 47c5 0 8 4 8 7 0-3 3-7 8-7 12 1 14 21-8 37z" fill="#F6E7CF"/>
+</symbol>
+<symbol id="i-eggs" viewBox="0 0 120 120">
+<circle cx="60" cy="60" r="52" fill="#FFFBF2" stroke="#6B3A1E" stroke-width="2.5"/>
+<circle cx="60" cy="60" r="41" fill="none" stroke="#E8C9A0" stroke-width="3"/>
+<path d="M34 56c0-14 16-18 26-12 10-8 28 0 26 16 6 10-2 24-16 24-6 8-20 8-26 0-12-2-18-16-10-28z" fill="#fff" stroke="#CFA77A" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="60" cy="60" r="13" fill="#F2B01E" stroke="#B87A0A" stroke-width="2"/>
+<path d="M54 55q3-4 7-3" stroke="#FFF3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#5F6B2E"><ellipse cx="90" cy="86" rx="5" ry="2.8" transform="rotate(-40 90 86)"/><ellipse cx="82" cy="92" rx="5" ry="2.8" transform="rotate(10 82 92)"/></g>
+</symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">К содержимому</a>
+<div class="util"><div class="wrap">
+<a href="../../index.html" title="Вернуться в портфолио">← Портфолио</a>
+<a class="lang" href="../en/" hreflang="en" lang="en" title="Switch to English">EN</a>
+</div></div>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Тёплый хлеб"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#logo"/></svg><span>Тёплый хлеб</span></a>
+<nav class="main" id="nav" aria-label="Основное меню"><ul><li><a class="link" href="#menu">Меню</a></li><li><a class="link" href="#story">О нас</a></li><li><a class="link" href="#gallery">Галерея</a></li><li><a class="link" href="#offers">Акции</a></li><li><a class="link" href="#reviews">Отзывы</a></li><li><a class="link" href="#visit">Контакты</a></li></ul><a class="btn sm nav-book" href="#book">Забронировать</a></nav>
+<div class="bar-r"><a class="btn sm book-top" href="#book">Забронировать</a>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню сайта"><span></span></button></div>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<div>
+<span class="hand">добро пожаловать!</span>
+<h1>Тёплый хлеб, горячий кофе и стол, который уже ждёт вас</h1>
+<p class="lead">Маленькая пекарня-кофейня на углу Булочного переулка. Печём с шести утра, варим не торопясь и никогда не спрашиваем «вы уже определились?».</p>
+<div class="cta"><a class="btn" href="#menu">Смотреть меню</a><a class="btn alt" href="#book">Забронировать столик</a></div>
+<p class="pill js-status" role="status"><i aria-hidden="true"></i><span class="txt"></span></p>
+</div>
+<div class="hero-art"><div class="blob" aria-hidden="true"></div>
+<svg class="ill a1" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cup"/></svg><svg class="ill a2" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-croissant"/></svg><svg class="ill a3" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cupcake"/></svg>
+<span class="sticker s1">печём с 6:00!</span><span class="sticker s2">кофе с собой −10%</span>
+<span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Иллюстрация: чашка кофе, круассан и кекс</span>
+</div></div></section>
+<div class="wave" style="background:var(--c0)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="var(--c1)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="menu" aria-labelledby="menu-h"><div class="wrap">
+<div class="sec-head"><span class="hand">что сегодня на стойке</span><h2 id="menu-h">Меню</h2></div>
+<div class="tabs" role="tablist" aria-label="Разделы меню"><button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" tabindex="0" type="button">Кофе</button><button class="tab" role="tab" id="tab-pastry" aria-controls="panel-pastry" aria-selected="false" tabindex="-1" type="button">Выпечка</button><button class="tab" role="tab" id="tab-brunch" aria-controls="panel-brunch" aria-selected="false" tabindex="-1" type="button">Завтраки</button><button class="tab" role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1" type="button">Десерты</button></div>
+<div class="panel-wrap" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee"><h3 class="panel-title">Кофе</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Эспрессо</span><span class="dots" aria-hidden="true"></span><span class="pr">150 ₽</span></div><p>Плотный, с карамельной ноткой</p></li><li class="card item"><div class="top"><span class="nm">Американо</span><span class="dots" aria-hidden="true"></span><span class="pr">180 ₽</span></div><p>Эспрессо с горячей водой</p></li><li class="card item"><div class="top"><span class="nm">Капучино</span><span class="dots" aria-hidden="true"></span><span class="pr">230 ₽</span></div><p>Бархатная пенка, 200 мл</p></li><li class="card item"><div class="top"><span class="nm">Латте</span><span class="dots" aria-hidden="true"></span><span class="pr">250 ₽</span></div><p>Мягкий и молочный, 300 мл</p></li><li class="card item"><div class="top"><span class="nm">Флэт уайт</span><span class="dots" aria-hidden="true"></span><span class="pr">260 ₽</span></div><p>Двойной эспрессо и шёлковое молоко</p></li><li class="card item"><div class="top"><span class="nm">Раф «Тёплый»</span><span class="dots" aria-hidden="true"></span><span class="pr">290 ₽</span></div><p>Сливки, ваниль и щепотка корицы</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-pastry" aria-labelledby="tab-pastry"><h3 class="panel-title">Выпечка</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Круассан сливочный</span><span class="dots" aria-hidden="true"></span><span class="pr">190 ₽</span></div><p>Сорок слоёв, масло из местной молочной</p></li><li class="card item"><div class="top"><span class="nm">Круассан с миндалём</span><span class="dots" aria-hidden="true"></span><span class="pr">240 ₽</span></div><p>Миндальный крем и хрустящие лепестки</p></li><li class="card item"><div class="top"><span class="nm">Булочка с корицей</span><span class="dots" aria-hidden="true"></span><span class="pr">210 ₽</span></div><p>Пышная, с сырным кремом</p></li><li class="card item"><div class="top"><span class="nm">Слойка с яблоком</span><span class="dots" aria-hidden="true"></span><span class="pr">200 ₽</span></div><p>Яблоки, ваниль, сахарная корочка</p></li><li class="card item"><div class="top"><span class="nm">Скон с ягодным джемом</span><span class="dots" aria-hidden="true"></span><span class="pr">220 ₽</span></div><p>Тёплый, с топлёными сливками</p></li><li class="card item"><div class="top"><span class="nm">Хлеб на закваске</span><span class="dots" aria-hidden="true"></span><span class="pr">120 ₽</span></div><p>Ломтик с маслом и морской солью</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-brunch" aria-labelledby="tab-brunch"><h3 class="panel-title">Завтраки</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Овсянка с грушей</span><span class="dots" aria-hidden="true"></span><span class="pr">260 ₽</span></div><p>На молоке, с карамелизованной грушей и орехами</p></li><li class="card item"><div class="top"><span class="nm">Сырники</span><span class="dots" aria-hidden="true"></span><span class="pr">320 ₽</span></div><p>Три штуки, сметана и домашний джем</p></li><li class="card item"><div class="top"><span class="nm">Омлет с зеленью</span><span class="dots" aria-hidden="true"></span><span class="pr">340 ₽</span></div><p>Сыр, томаты, ломтик тоста</p></li><li class="card item"><div class="top"><span class="nm">Тост с авокадо</span><span class="dots" aria-hidden="true"></span><span class="pr">390 ₽</span></div><p>Яйцо-пашот, семена, лимон</p></li><li class="card item"><div class="top"><span class="nm">Гранола с йогуртом</span><span class="dots" aria-hidden="true"></span><span class="pr">290 ₽</span></div><p>Ягоды, мёд, кокосовая стружка</p></li><li class="card item"><div class="top"><span class="nm">Шакшука «Тёплая»</span><span class="dots" aria-hidden="true"></span><span class="pr">380 ₽</span></div><p>Яйца в томатном соусе с хлебом</p></li></ul></div><div class="panel-wrap" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet"><h3 class="panel-title">Десерты</h3><ul class="panel" style="list-style:none;margin:0;padding:0"><li class="card item"><div class="top"><span class="nm">Морковный кекс</span><span class="dots" aria-hidden="true"></span><span class="pr">210 ₽</span></div><p>Грецкий орех и крем-чиз</p></li><li class="card item"><div class="top"><span class="nm">Шоколадный брауни</span><span class="dots" aria-hidden="true"></span><span class="pr">230 ₽</span></div><p>Влажный, с морской солью</p></li><li class="card item"><div class="top"><span class="nm">Чизкейк с лимоном</span><span class="dots" aria-hidden="true"></span><span class="pr">290 ₽</span></div><p>Нежный, на песочной основе</p></li><li class="card item"><div class="top"><span class="nm">Медовик</span><span class="dots" aria-hidden="true"></span><span class="pr">260 ₽</span></div><p>Шесть коржей и сметанный крем</p></li><li class="card item"><div class="top"><span class="nm">Тарт с яблоком</span><span class="dots" aria-hidden="true"></span><span class="pr">270 ₽</span></div><p>Тонкое тесто и корица</p></li><li class="card item"><div class="top"><span class="nm">Пломбир с карамелью</span><span class="dots" aria-hidden="true"></span><span class="pr">200 ₽</span></div><p>Два шарика, солёная карамель</p></li></ul></div>
+</div></section>
+<div class="wave" style="background:var(--c1)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="var(--c2)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="week" aria-labelledby="week-h"><div class="wrap"><div class="week">
+<span class="sticker">только до воскресенья</span>
+<div class="art"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Иллюстрация: круассан"><use href="#i-croissant"/></svg></div>
+<div><span class="hand">блюдо недели</span><h2 id="week-h">Улитка с корицей и апельсиновой глазурью</h2><p>Тесто отдыхает всю ночь, а утром мы сворачиваем его вручную: корица, коричневый сахар и цедра апельсина. Подаём тёплой, с чашкой раф «Тёплый» со скидкой.</p>
+<p class="price-big">220 ₽<small>260 ₽ с раф</small></p>
+<a class="btn" href="#book">Забронировать</a></div>
+</div></div></section>
+<div class="wave" style="background:var(--c2)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="transform:scaleX(-1)"><path fill="var(--c0)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="story" aria-labelledby="story-h"><div class="wrap story">
+<div><span class="hand">наша история</span><h2 id="story-h">Всё началось с одной духовки</h2><p>Кафе «Тёплый хлеб» открылось в 2019 году в бывшей булочной: одна старая духовка, три стола и бабушкин рецепт закваски. Сегодня столов уже десять, а закваска всё та же.</p><p>У нас мягкий свет, деревянные полки с книгами, пледы на спинках стульев и настольные игры. Можно прийти с ноутбуком, с друзьями или просто посидеть с чашкой и посмотреть в окно.</p><ul class="checks"><li>Выпечка готовится каждое утро, вчерашнюю не продаём</li><li>Есть безлактозное молоко и безглютеновые десерты</li><li>Приходите с питомцами: для собак есть миска воды</li><li>Тихие часы с 9 до 11: без громкой музыки</li></ul></div>
+<div class="stats"><div class="stat"><b>2019</b><span>открылись</span></div><div class="stat"><b>10</b><span>столов и ни одного лишнего</span></div><div class="stat"><b>6:00</b><span>первая партия из печи</span></div></div>
+</div></section>
+<div class="wave" style="background:var(--c0)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="var(--c3)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="gallery" aria-labelledby="gal-h"><div class="wrap">
+<div class="sec-head"><span class="hand">маленькие радости на нашей стойке</span><h2 id="gal-h">Заглянем внутрь</h2></div>
+<ul class="gal"><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Золотистые круассаны"><use href="#i-croissant"/></svg></div><figcaption>Круассаны</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Латте с сердечком"><use href="#i-latte"/></svg></div><figcaption>Латте-арт</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Кекс с вишенкой"><use href="#i-cupcake"/></svg></div><figcaption>Кексы</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Хлеб на закваске"><use href="#i-loaf"/></svg></div><figcaption>Хлеб</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Чашка кофе"><use href="#i-cup"/></svg></div><figcaption>Кофе</figcaption></figure></li><li><figure><div class="pic"><svg class="ill " viewBox="0 0 120 120" role="img" aria-label="Яичница с зеленью"><use href="#i-eggs"/></svg></div><figcaption>Завтраки</figcaption></figure></li></ul>
+</div></section>
+<div class="wave" style="background:var(--c3)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="transform:scaleX(-1)"><path fill="var(--c0)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="offers" aria-labelledby="off-h"><div class="wrap">
+<div class="sec-head"><span class="hand">приятные мелочи для своих</span><h2 id="off-h">Акции и карта лояльности</h2></div>
+<div class="offers">
+<div class="promos"><div class="card promo"><span class="tag">до 11:00</span><h3>Завтрак с кофе</h3><p>Любой завтрак и кофе за полцены, пока не проснулся весь город.</p></div><div class="card promo"><span class="tag">15:00–17:00</span><h3>Счастливые часы</h3><p>Скидка 20% на всю выпечку в будни после обеда.</p></div><div class="card promo"><span class="tag">вдвоём</span><h3>Приведи друга</h3><p>Придите вдвоём в выходной: десерт к чаю в подарок.</p></div></div>
+<div class="loyal" id="loyal"><h3>Карта лояльности</h3><p>Каждый 10-й кофе в подарок! Нажимайте на штампы, чтобы попробовать, как это работает (демо).</p>
+<ul class="stamps" style="list-style:none"><li><button type="button" class="stamp" data-i="1" aria-pressed="false" aria-label="Штамп 1"><span class="n" aria-hidden="true">1</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="2" aria-pressed="false" aria-label="Штамп 2"><span class="n" aria-hidden="true">2</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="3" aria-pressed="false" aria-label="Штамп 3"><span class="n" aria-hidden="true">3</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="4" aria-pressed="false" aria-label="Штамп 4"><span class="n" aria-hidden="true">4</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="5" aria-pressed="false" aria-label="Штамп 5"><span class="n" aria-hidden="true">5</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="6" aria-pressed="false" aria-label="Штамп 6"><span class="n" aria-hidden="true">6</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="7" aria-pressed="false" aria-label="Штамп 7"><span class="n" aria-hidden="true">7</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="8" aria-pressed="false" aria-label="Штамп 8"><span class="n" aria-hidden="true">8</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><button type="button" class="stamp" data-i="9" aria-pressed="false" aria-label="Штамп 9"><span class="n" aria-hidden="true">9</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li><li><div class="stamp gift" role="img" aria-label="10-й кофе в подарок">Подарок</div></li></ul>
+<div class="loy-foot"><span class="loy-status" id="loy-status" aria-live="polite"></span><button class="btn alt sm" id="loy-reset" type="button">Начать заново</button></div>
+<p class="loy-msg" id="loy-msg" role="status"></p></div>
+</div></div></section>
+<div class="wave" style="background:var(--c0)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="var(--c4)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="reviews" aria-labelledby="rev-h"><div class="wrap">
+<div class="sec-head"><span class="hand">вымышленные, но очень тёплые</span><h2 id="rev-h">Что говорят гости</h2></div>
+<ul class="revs" style="list-style:none;margin:0;padding:0"><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote><p>Круассаны здесь пахнут так, что хочется остаться жить. Беру с собой ещё один для соседки, пока она не пришла за своим.</p></blockquote><footer>Марта<span>заходит по субботам</span></footer></li><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote><p>Нашёл идеальное место для работы: тихо, розетки у каждого стола, а флэт уайт всегда горячий. Хозяева запомнили мой заказ со второго раза.</p></blockquote><footer>Игнат<span>фрилансер</span></footer></li><li class="card rev" style="list-style:none"><div class="stars" role="img" aria-label="5 из 5 звёзд">★★★★★</div><blockquote><p>Пришли с детьми на завтрак. Сырники исчезли быстрее, чем остыл чай. Для малышей нашли раскраски и пледик.</p></blockquote><footer>Ася<span>мама двоих</span></footer></li></ul>
+</div></section>
+<div class="wave" style="background:var(--c4)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="transform:scaleX(-1)"><path fill="var(--c1)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="book" aria-labelledby="book-h"><div class="wrap">
+<div class="sec-head"><span class="hand">мы сохраним для вас самое уютное место</span><h2 id="book-h">Забронировать столик</h2></div>
+<div class="book-box">
+<form id="book-form" novalidate>
+<div class="fgrid">
+<div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" required autocomplete="name" placeholder="Например, Анна"></div>
+<div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+7 (000) 123-45-67"></div>
+<div class="field"><label for="f-date">Дата</label><input id="f-date" name="date" type="date" required></div>
+<div class="field"><label for="f-time">Время</label><select id="f-time" name="time" required></select></div>
+<div class="field"><label for="f-guests">Гостей</label><select id="f-guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7–8</option></select></div>
+<div class="field full"><label for="f-comment">Пожелания (необязательно)</label><textarea id="f-comment" name="comment" placeholder="Детское кресло, у окна…"></textarea></div>
+</div>
+<p style="margin:18px 0 0"><button class="btn" type="submit">Забронировать</button></p>
+<p class="demo-note">Это демо-форма: данные никуда не отправляются.</p>
+</form>
+<div class="confirm" id="confirm" hidden role="status" aria-live="polite"><svg class="ill " viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#i-cup"/></svg><h3>Столик ждёт вас!</h3><p id="ok-text"></p><p class="demo-note">Демо: на самом деле бронь никуда не отправлена.</p><button class="btn alt sm" type="button" id="again">Новая бронь</button></div>
+</div></div></section>
+<div class="wave" style="background:var(--c1)" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="var(--c0)" d="M0 36c120 34 240 34 360 6s240-40 360-12 240 40 360 14 240-30 360-8V70H0z"/></svg></div>
+<section id="visit" aria-labelledby="vis-h"><div class="wrap">
+<div class="sec-head"><span class="hand">ждём вас каждый день</span><h2 id="vis-h">Часы работы и контакты</h2></div>
+<div class="visit">
+<div class="card"><h3>Часы работы</h3>
+<p class="pill js-status" role="status"><i aria-hidden="true"></i><span class="txt"></span></p>
+<table class="hours-table"><tbody><tr data-days="1,2,3,4,5"><th scope="row">Пн–Пт</th><td>08:00–21:00</td></tr><tr data-days="0,6"><th scope="row">Сб–Вс</th><td>09:00–22:00</td></tr></tbody></table>
+<p class="demo-note">Время сравнивается с часами вашего устройства (демо).</p>
+<h3 style="margin-top:20px">Как нас найти</h3>
+<ul class="contact-list"><li><b>Адрес:</b>Булочный переулок, 12, г. Уютнов<br><small>Адрес вымышленный.</small></li><li><b>Телефон:</b><a href="tel:+70001234567">+7 (000) 123-45-67</a></li><li><b>Почта:</b><a href="mailto:hello@warmcrumb.example">hello@warmcrumb.example</a></li></ul>
+</div>
+<div class="map"><svg viewBox="0 0 480 340" role="img" aria-label="Схематичная карта: кафе «Тёплый хлеб» на углу Булочного переулка и Яблочной улицы">
+<rect width="480" height="340" fill="#F2E6C8"/>
+<path d="M0 262c80-30 140 20 220-8s150-20 260 12v74H0z" fill="#BFE0E4"/>
+<text x="250" y="316" font-size="14" fill="#25545C" text-anchor="middle" transform="rotate(-2 250 316)">речка Ручейка</text>
+<rect x="28" y="28" width="120" height="86" rx="18" fill="#C9D9A0"/><circle cx="64" cy="62" r="11" fill="#7C9440"/><circle cx="96" cy="78" r="14" fill="#6B8434"/><circle cx="120" cy="52" r="9" fill="#7C9440"/>
+<text x="88" y="106" font-size="12" fill="#3F4F1B" text-anchor="middle">сквер</text>
+<g fill="#E7C79C" stroke="#CFA77A" stroke-width="2"><rect x="190" y="28" width="110" height="64" rx="10"/><rect x="330" y="28" width="122" height="64" rx="10"/><rect x="330" y="150" width="122" height="64" rx="10"/><rect x="28" y="150" width="120" height="64" rx="10"/><rect x="190" y="212" width="110" height="26" rx="8"/></g>
+<g fill="#FFFBF2" stroke="#CDB58C" stroke-width="2"><rect x="0" y="108" width="480" height="26"/><rect x="156" y="0" width="26" height="262"/><rect x="304" y="0" width="22" height="262"/></g>
+<g stroke="#CDB58C" stroke-width="2" stroke-dasharray="10 8" fill="none"><path d="M0 121h480"/><path d="M169 0v262"/><path d="M315 0v262"/></g>
+<text x="60" y="126" font-size="12" fill="#5A4636">Булочный пер.</text>
+<text x="0" y="0" font-size="12" fill="#5A4636" transform="translate(163 190) rotate(-90)">Яблочная ул.</text>
+<g transform="translate(169 121)"><circle r="20" fill="#E0A526" opacity=".35"/><path d="M0 8C-16-12-14-30 0-30s16 18 0 38z" fill="#B4492A" stroke="#3B2A1E" stroke-width="2.5" transform="translate(0 -4)"/><circle cx="0" cy="-22" r="5" fill="#FFF6E5"/></g>
+<g transform="translate(178 70)"><rect x="-4" y="-18" width="104" height="26" rx="13" fill="#FFFBF2" stroke="#3B2A1E" stroke-width="2"/><text x="48" y="0" font-size="13" fill="#8F3519" text-anchor="middle">Тёплый хлеб</text></g>
+</svg></div>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#logo"/></svg><span>Тёплый хлеб</span></a>
+<p style="margin-top:10px"><small>Вымышленное кафе. Все имена, адреса и контакты придуманы.</small></p></div>
+<div><span class="foot-demo">Демо-проект для портфолио</span>
+<nav aria-label="Навигация" style="margin-top:14px"><ul><li><a href="../../index.html">← Портфолио</a></li><li><a href="../en/" hreflang="en" lang="en">EN</a></li><li><a href="#top">Наверх</a></li></ul></nav></div>
+</div><p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Дизайн и вёрстка сайта: © 2026 Екатерина Чернявская · <span class="eml" data-u="ppgolik" data-d="mail.ru"><noscript>ppgolik [at] mail.ru</noscript></span></p>
+</footer>
+<script>
+(function(){
+ var T={"lang": "ru", "locale": "ru-RU", "stOpen": "Открыто сейчас · до {t}", "stToday": "Закрыто · откроемся сегодня в {t}", "stTom": "Закрыто · откроемся завтра в {t}", "loyStatus": "Штампов: {n} из 9", "loyDone": "Ура! Следующий кофе за наш счёт.", "okP": "{name}, мы записали: {date} в {time}, гостей: {guests}. До встречи в «Тёплом хлебе»!", "noSlots": "Сегодня свободных слотов нет"};
+ var root=document.documentElement;
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ /* opening hours: [open,close] in hours, by getDay() (0 = Sunday) */
+ var HOURS=[[9,22],[8,21],[8,21],[8,21],[8,21],[8,21],[9,22]];
+ function fmt(h){var n=Math.floor(h),m=Math.round((h-n)*60);
+  var t=(n<10?'0':'')+n+':'+(m<10?'0':'')+m;
+  if(T.lang==='en'){var ap=n>=12?'pm':'am',h12=n%12||12;return h12+':'+(m<10?'0':'')+m+' '+ap}
+  return t}
+ function status(d){
+  var day=d.getDay(),now=d.getHours()+d.getMinutes()/60,h=HOURS[day];
+  if(now>=h[0]&&now<h[1])return{open:true,text:T.stOpen.replace('{t}',fmt(h[1]))};
+  if(now<h[0])return{open:false,text:T.stToday.replace('{t}',fmt(h[0]))};
+  return{open:false,text:T.stTom.replace('{t}',fmt(HOURS[(day+1)%7][0]))};
+ }
+ window.__cafeStatus=status;
+ function paintStatus(){
+  var s=status(new Date());
+  var els=document.querySelectorAll('.js-status');
+  for(var i=0;i<els.length;i++){els[i].classList.toggle('is-open',s.open);els[i].classList.toggle('is-closed',!s.open);
+   var tx=els[i].querySelector('.txt');if(tx)tx.textContent=s.text}
+  var d=new Date().getDay(),rows=document.querySelectorAll('.hours-table tr');
+  for(var j=0;j<rows.length;j++){var wk=rows[j].getAttribute('data-days');
+   if(wk){rows[j].classList.toggle('today',wk.split(',').indexOf(String(d))>-1)}}
+ }
+ paintStatus();setInterval(paintStatus,60000);
+ /* burger */
+ var bg=document.getElementById('burger'),nav=document.getElementById('nav');
+ if(bg&&nav){bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o?'true':'false')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}})}
+ /* tabs */
+ var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),panels=[].slice.call(document.querySelectorAll('[role=tabpanel]'));
+ function selectTab(t,focus){tabs.forEach(function(x,i){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;panels[i].hidden=!on});if(focus)t.focus()}
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){selectTab(t)});
+  t.addEventListener('keydown',function(e){var n=null;
+   if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];else if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+   else if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];
+   if(n){e.preventDefault();selectTab(n,true)}})});
+ if(tabs.length)selectTab(tabs[0]);
+ /* loyalty card */
+ var KEY='warmcrumb-stamps',st=[].slice.call(document.querySelectorAll('.stamp[data-i]')),count=0;
+ var lsEl=document.getElementById('loy-status'),lm=document.getElementById('loy-msg'),card=document.getElementById('loyal');
+ try{count=Math.max(0,Math.min(9,parseInt(localStorage.getItem(KEY),10)||0))}catch(e){}
+ function paintStamps(msg){st.forEach(function(b,i){b.setAttribute('aria-pressed',i<count?'true':'false')});
+  lsEl.textContent=T.loyStatus.replace('{n}',count);card.classList.toggle('done',count===9);
+  lm.textContent=msg||(count===9?T.loyDone:'');
+  try{localStorage.setItem(KEY,String(count))}catch(e){}}
+ st.forEach(function(b,i){b.addEventListener('click',function(){count=(i+1===count)?i:i+1;paintStamps()})});
+ var rs=document.getElementById('loy-reset');if(rs)rs.addEventListener('click',function(){count=0;paintStamps()});
+ paintStamps();
+ /* booking */
+ var form=document.getElementById('book-form'),conf=document.getElementById('confirm'),dt=document.getElementById('f-date'),tm=document.getElementById('f-time');
+ function pad(n){return(n<10?'0':'')+n}
+ function ymd(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+ function parse(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+ var today=new Date();dt.min=ymd(today);
+ function buildTimes(){
+  var d=dt.value?parse(dt.value):today,h=HOURS[d.getDay()],isToday=ymd(d)===ymd(new Date()),now=new Date(),cur=now.getHours()+now.getMinutes()/60,html='',n=0;
+  for(var x=h[0];x<=h[1]-1;x+=0.5){if(isToday&&x<=cur)continue;html+='<option value="'+fmt(x)+'">'+fmt(x)+'</option>';n++}
+  if(!n){html='<option value="">'+T.noSlots+'</option>'}
+  tm.innerHTML=html;tm.disabled=!n}
+ dt.addEventListener('change',buildTimes);buildTimes();
+ form.addEventListener('submit',function(e){e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return}
+  var d=parse(dt.value),ds=d.toLocaleDateString(T.locale,{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('ok-text').textContent=T.okP.replace('{name}',document.getElementById('f-name').value.trim()).replace('{date}',ds).replace('{time}',tm.value).replace('{guests}',document.getElementById('f-guests').value);
+  form.hidden=true;conf.hidden=false;conf.setAttribute('tabindex','-1');conf.focus()});
+ document.getElementById('again').addEventListener('click',function(){form.reset();buildTimes();conf.hidden=true;form.hidden=false;document.getElementById('f-name').focus()});
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>

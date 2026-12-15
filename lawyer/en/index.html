@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reval &amp; Partners — Law Practice | Counsel for Businesses and Individuals</title>
+<meta name="description" content="Reval &amp; Partners is a fictional law practice (demo project): corporate law, real estate, family law, tax, employment disputes and business defence.">
+<meta name="theme-color" content="#F1EFEA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reval &amp; Partners — Law Practice">
+<meta property="og:description" content="A rigorous approach, clear terms, plain steps. Portfolio demo landing page.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Reval &amp; Partners">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230F6B63'/%3E%3Cpath d='M14 29V11h7.5a5.5 5.5 0 0 1 0 11H14m8 0 5 7' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script>document.documentElement.className+=' js';</script>
+<style>
+:root{--bg:#F1EFEA;--surf:#fff;--ink:#14201F;--muted:#4A5654;--acc:#0F6B63;--acc-d:#0A4F49;--acc-l:#DCEBE8;--line:rgba(20,32,31,.14);--r:24px;--r2:14px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Plus Jakarta Sans","DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.65;color:var(--ink);background:var(--bg);overflow-x:hidden}
+h1,h2,h3{font-family:inherit;font-weight:700;line-height:1.15;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,5.6vw,3.9rem)}
+h2{font-size:clamp(1.7rem,3.8vw,2.6rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:inherit}
+svg{max-width:100%}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--acc);color:#fff;padding:.6em 1em;z-index:100;font-weight:600}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+.site-head{position:sticky;top:0;z-index:50;background:rgba(241,239,234,.97);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:40px;height:40px}
+.logo-t{font-weight:800;font-size:1.02rem;line-height:1.1;white-space:nowrap;letter-spacing:-.01em}
+.logo-t small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:22px}
+.menu ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.menu a.nl{text-decoration:none;font-size:.93rem;font-weight:600;padding:8px 12px;border-radius:999px}
+.menu a.nl:hover{background:var(--acc-l);color:var(--acc-d)}
+.tools{display:flex;align-items:center;gap:14px}
+.lang{display:flex;gap:2px;font-size:.82rem;font-weight:700;background:#fff;border-radius:999px;padding:3px;border:1px solid var(--line)}
+.lang a,.lang span{padding:4px 10px;text-decoration:none;border-radius:999px}
+.lang [aria-current]{background:var(--acc);color:#fff}
+.lang a:hover{background:var(--acc-l)}
+.back{font-size:.88rem;text-decoration:none;color:var(--muted);white-space:nowrap;font-weight:500}
+.back:hover{color:var(--acc-d);text-decoration:underline}
+.burger{display:none;background:#fff;border:1px solid var(--line);width:44px;height:44px;cursor:pointer;padding:0;border-radius:14px}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--ink);margin:0 auto;position:relative;border-radius:2px}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.btn{display:inline-block;font:inherit;font-weight:700;font-size:.95rem;text-decoration:none;padding:.85em 1.6em;border:2px solid var(--acc);cursor:pointer;border-radius:999px;background:var(--acc);color:#fff;transition:background .25s,color .25s,border-color .25s;text-align:center}
+.btn:hover{background:var(--acc-d);border-color:var(--acc-d)}
+.btn.ghost{background:transparent;color:var(--acc-d)}
+.btn.ghost:hover{background:var(--acc-l);border-color:var(--acc)}
+.dark .btn{background:#fff;color:var(--acc-d);border-color:#fff}
+.dark .btn:hover{background:var(--acc-l)}
+.btn.sm{padding:.6em 1.2em;font-size:.9rem}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+section{padding:clamp(56px,9vw,104px) 0}
+.dark{background:var(--acc-d);color:#fff}
+.alt{background:#E7E4DD}
+.head{max-width:680px;margin:0 0 44px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;color:var(--acc-d);background:var(--acc-l);padding:5px 14px;border-radius:999px;margin-bottom:16px}
+.dark .eyebrow{background:rgba(255,255,255,.14);color:#fff}
+.rule{display:none}
+.lead{font-size:1.12rem;color:var(--muted)}
+.dark .lead{color:#D5E6E3}
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(48px,8vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .lead{max-width:560px;margin-bottom:28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hero .facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600}
+.hero .quote{background:var(--acc);color:#fff;border-radius:32px;padding:clamp(26px,4vw,44px);position:relative;margin:0}
+.hero .quote::before{content:"\201C";font-size:6rem;line-height:.6;font-weight:800;display:block;height:44px}
+.hero .quote blockquote{margin:0 0 22px;font-size:clamp(1.15rem,2.3vw,1.45rem);line-height:1.45;font-weight:600;letter-spacing:-.01em}
+.hero .quote figcaption{font-size:.9rem;border-top:1px solid rgba(255,255,255,.4);padding-top:14px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:start}
+.card{background:var(--surf);border-radius:var(--r);border:2px solid transparent;transition:border-color .2s}
+.card:hover{border-color:var(--acc)}
+.card summary{list-style:none;cursor:pointer;padding:26px 64px 26px 26px;position:relative}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:"+";position:absolute;right:20px;top:24px;width:34px;height:34px;border-radius:50%;background:var(--acc-l);color:var(--acc-d);display:flex;align-items:center;justify-content:center;font-size:1.4rem;line-height:1;font-weight:600}
+.card[open] summary::after{content:"\2212"}
+.card .ico{width:52px;height:52px;border-radius:16px;background:var(--acc-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--acc-d)}
+.card .ico svg{width:28px;height:28px}
+.card h3{margin:0 0 6px}
+.card summary p{margin:0;color:var(--muted);font-size:.97rem}
+.card .more{margin:0 26px;padding:16px 0 26px;border-top:1px solid var(--line)}
+.card .more ul{margin:0;padding-left:1.1em;color:var(--muted)}
+.card .more li{margin-bottom:.35em}
+.card.hl{box-shadow:0 0 0 3px var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.stat{background:var(--surf);border-radius:var(--r);padding:34px 28px}
+.stat b{display:block;font-weight:800;font-size:clamp(3.4rem,9vw,5.6rem);line-height:1;letter-spacing:-.04em;color:var(--acc);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:12px;font-size:1rem;font-weight:600;color:var(--muted)}
+.team{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.person{padding:26px;background:var(--surf);border-radius:var(--r)}
+.person svg{width:112px;height:112px;display:block;margin:0 0 18px}
+.person h3{margin-bottom:2px}
+.person .role{color:var(--acc-d);font-size:.85rem;font-weight:700;margin-bottom:12px;display:block}
+.person p{color:var(--muted);font-size:.97rem;margin:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));counter-reset:s}
+.steps li{background:var(--surf);border-radius:var(--r);padding:28px 26px}
+.steps li::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;margin-bottom:16px}
+.steps h3{font-size:1.1rem}
+.steps p{color:var(--muted);font-size:.97rem;margin:0}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));align-items:stretch}
+.plan{background:var(--surf);border-radius:var(--r);padding:34px 28px;display:flex;flex-direction:column;position:relative}
+.plan.feat{background:var(--acc);color:#fff}
+.plan .tag{position:absolute;top:18px;right:18px;background:#fff;color:var(--acc-d);font-size:.74rem;font-weight:800;padding:4px 12px;border-radius:999px}
+.plan .price{font-size:2.5rem;font-weight:800;letter-spacing:-.03em;color:var(--acc);margin:8px 0 2px}
+.plan.feat .price{color:#fff}
+.plan .dur{font-size:.9rem;color:var(--muted);margin-bottom:20px;display:block}
+.plan.feat .dur{color:#E3F0EE}
+.plan ul{list-style:none;padding:0;margin:0 0 26px;flex:1}
+.plan li{padding:9px 0 9px 28px;position:relative;font-size:.97rem}
+.plan li::before{content:"";position:absolute;left:0;top:14px;width:16px;height:16px;border-radius:50%;background:var(--acc-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3 4.7-4.8' fill='none' stroke='%230A4F49' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan.feat .btn{background:#fff;color:var(--acc-d);border-color:#fff}
+.plan.feat .btn:hover{background:var(--acc-l)}
+.note{font-size:.9rem;color:var(--muted);margin-top:24px}
+.quiz{max-width:780px;background:var(--surf);border-radius:32px;padding:clamp(22px,4vw,44px)}
+.q-prog{font-size:.85rem;font-weight:700;color:var(--acc-d);margin-bottom:10px;min-height:1.4em}
+.q-bar{height:6px;border-radius:6px;background:var(--acc-l);margin-bottom:24px;overflow:hidden}
+.q-bar i{display:block;height:100%;background:var(--acc);width:0;border-radius:6px}
+.quiz fieldset{border:0;margin:0;padding:0;min-width:0}
+.quiz legend{font-size:1.4rem;font-weight:700;padding:0;margin-bottom:16px;line-height:1.3;letter-spacing:-.01em}
+.opt{display:block;margin-bottom:10px}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:block;border:2px solid var(--line);padding:14px 16px 14px 48px;cursor:pointer;position:relative;border-radius:var(--r2);transition:background .2s,border-color .2s;font-weight:500}
+.opt span::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border:2px solid var(--muted);border-radius:50%}
+.opt input:checked+span{background:var(--acc-l);border-color:var(--acc);color:var(--acc-d);font-weight:700}
+.opt input:checked+span::before{border-color:var(--acc);background:var(--acc);box-shadow:inset 0 0 0 3px var(--acc-l)}
+.opt input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.opt span:hover{border-color:var(--acc)}
+.q-nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.q-res h3{font-size:1.7rem}
+.q-res .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.q-res .kick{font-size:.82rem;font-weight:700;color:var(--acc-d);display:inline-block;background:var(--acc-l);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.revs{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.rev{margin:0;background:var(--surf);border-radius:var(--r);padding:30px 26px}
+.rev::before{content:"\201C";font-size:4rem;line-height:.6;font-weight:800;color:var(--acc);display:block;height:30px}
+.rev blockquote{margin:0 0 18px}
+.rev figcaption{font-size:.88rem;color:var(--acc-d);font-weight:700}
+.faq{max-width:820px}
+.faq details{background:var(--surf);border-radius:var(--r2);margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 60px 20px 22px;font-size:1.05rem;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;margin-top:-15px;width:30px;height:30px;border-radius:50%;background:var(--acc-l);color:var(--acc-d);display:flex;align-items:center;justify-content:center;font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 22px 20px;margin:0;color:var(--muted)}
+.contact{display:grid;gap:44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.cinfo p{color:#D5E6E3}
+.cinfo ul{list-style:none;padding:0;margin:26px 0 0}
+.cinfo li{padding:14px 0;border-top:1px solid rgba(255,255,255,.25)}
+.cinfo li b{display:block;font-size:.8rem;font-weight:700;color:#BFDCD7}
+.form{background:var(--surf);color:var(--ink);padding:clamp(22px,4vw,38px);border-radius:32px}
+.f{margin-bottom:16px}
+.f label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.f input[type=text],.f select,.f textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid transparent;padding:12px 14px;border-radius:var(--r2)}
+.f input[type=text]:focus,.f select:focus,.f textarea:focus{border-color:var(--acc);outline:none;background:#fff}
+.f textarea{min-height:110px;resize:vertical}
+.f .err{display:none;color:#9A1B1B;font-size:.85rem;margin-top:4px}
+.f.bad .err{display:block}
+.f.bad input,.f.bad select,.f.bad textarea{border-color:#9A1B1B}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
+.chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--acc)}
+.ok{display:none;padding:20px 6px}
+.sent .ok{display:block}
+.sent form{display:none}
+.demo-note{font-size:.82rem;color:var(--muted);margin:14px 0 0}
+footer{background:#0E1A19;color:#C3CFCD;padding:44px 0 30px;font-size:.92rem}
+footer .top{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.18);margin-bottom:22px}
+footer .logo{color:#fff}
+footer .logo-t small{color:#C3CFCD}
+footer a{color:#fff}
+.disc{max-width:860px;margin:0 0 14px}
+.demo{display:inline-block;background:var(--acc-l);color:var(--acc-d);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+@media (max-width:1100px){
+ .burger{display:block}
+ .head-in{position:relative}
+ .js .menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 20px 22px;gap:14px;box-shadow:0 14px 24px rgba(20,32,31,.1)}
+ .js .menu.open{display:flex}
+ .menu{flex-direction:column;align-items:stretch}
+ .menu ul{flex-direction:column;gap:0}
+ .menu ul a.nl{display:block;padding:12px 8px;border-radius:12px}
+ .tools{flex-wrap:wrap;gap:12px}
+}
+@media (max-width:360px){.wrap{padding:0 14px}.logo svg{width:34px;height:34px}.logo-t{font-size:.92rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+<meta name="author" content="Catherine Black">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap head-in">
+<a class="logo" href="#top" aria-label="Reval &amp; Partners"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="12" fill="#0F6B63"/><path d="M14 29V11h7.5a5.5 5.5 0 0 1 0 11H14m8 0 5 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-t">Reval &amp; Partners<small>Law Practice</small></span></a>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+<div class="menu" id="menu">
+<nav aria-label="Main navigation"><ul><li><a class="nl" href="#practice">Practice areas</a></li><li><a class="nl" href="#team">Team</a></li><li><a class="nl" href="#process">How we work</a></li><li><a class="nl" href="#pricing">Pricing</a></li><li><a class="nl" href="#faq">FAQ</a></li></ul></nav>
+<div class="tools">
+<a class="back" href="../../index.html">← Portfolio</a>
+<a class="btn sm" href="#contact">Consultation</a>
+</div>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<span class="eyebrow">Law practice</span>
+<h1 class="rv">A clear position. Measured decisions. Your interests protected.</h1>
+<p class="lead rv">We advise companies and private clients, from drafting agreements to complex disputes. We speak plainly about risks and prospects, and we never promise the impossible.</p>
+<div class="cta rv"><a class="btn" href="#contact">Book a consultation</a><a class="btn ghost" href="#quiz">Find your practice area</a></div>
+<ul class="facts"><li>Confidentiality</li><li>Fixed terms</li><li>Written opinion</li></ul>
+</div>
+<figure class="quote rv"><blockquote>Good legal work is quiet: the risk is named early, the options are clear, and nothing in the invoice is a surprise.</blockquote><figcaption>Our working principle (Reval &amp; Partners, fictional practice)</figcaption></figure>
+</div>
+</section>
+
+<section id="practice" aria-labelledby="practice-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Practice areas</span><h2 id="practice-h">Six fields where we are strongest</h2><p class="lead">Select a card to see the matters we handle.</p><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="grid"><details class="card rv" id="practice-corporate"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="20" height="14" rx="2"/><path d="M10 9V6a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M4 15h20"/></svg></span><h3>Corporate law</h3><p>Setting up and supporting companies, and deals between owners.</p></summary><div class="more"><ul><li>Choosing a business form and structure</li><li>Constitutional documents and shareholder agreements</li><li>Entry and exit of partners, share transactions</li><li>Contract drafting and negotiation</li></ul></div></details><details class="card rv" id="practice-realty"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13 14 4l10 9M7 11v12h14V11M12 23v-6h4v6"/></svg></span><h3>Real estate</h3><p>Due diligence, deal support and title disputes.</p></summary><div class="more"><ul><li>Legal review of the property and the seller</li><li>Purchase, sale and lease agreements</li><li>Support with registering rights</li><li>Disputes with counterparties and developers</li></ul></div></details><details class="card rv" id="practice-family"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="9" r="3"/><circle cx="19" cy="11" r="2.5"/><path d="M4 23c0-4 3-7 6-7s6 3 6 7M16 23c0-3 1.5-5 3-5s4 2 4 5"/></svg></span><h3>Family law</h3><p>Sensitive family and property matters, handled calmly and in confidence.</p></summary><div class="more"><ul><li>Prenuptial and marital agreements</li><li>Division of property</li><li>Matters concerning children</li><li>Inheritance and estate planning</li></ul></div></details><details class="card rv" id="practice-tax"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="16" height="22" rx="2"/><path d="M10 8h8M10 13h2M16 13h2M10 18h2M16 18h2"/></svg></span><h3>Tax</h3><p>Tax planning, audits and disagreements with the authorities.</p></summary><div class="more"><ul><li>Assessing the tax risks of transactions</li><li>Preparing for audits</li><li>Responding to requests and findings</li><li>Appealing decisions</li></ul></div></details><details class="card rv" id="practice-labor"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="9" r="4"/><path d="M6 24c0-5 3.5-8 8-8s8 3 8 8"/></svg></span><h3>Employment disputes</h3><p>For employers and employees: contracts, dismissals, claims.</p></summary><div class="more"><ul><li>Employment contracts and internal policies</li><li>Dismissals and redundancies</li><li>Disputes over pay and working conditions</li><li>Representation in negotiations and court</li></ul></div></details><details class="card rv" id="practice-defense"><summary><span class="ico" aria-hidden="true"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3 5 6.5V13c0 6 4 10 9 12 5-2 9-6 9-12V6.5z"/><path d="m10 14 3 3 5-6"/></svg></span><h3>Business defence</h3><p>Claims, inspections, debt recovery and litigation.</p></summary><div class="more"><ul><li>Pre-claim and pre-trial work</li><li>Debt recovery</li><li>Representation in court</li><li>Defence during inspections and proceedings</li></ul></div></details></div>
+</div>
+</section>
+
+<section class="" id="numbers" aria-labelledby="num-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">The practice in numbers</span><h2 id="num-h">Experience proven by results</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="stats"><div class="stat rv"><b data-target="18" data-suffix="+">18+</b><span>years of experience</span></div><div class="stat rv"><b data-target="1240" data-suffix="+">1,240+</b><span>cases closed</span></div><div class="stat rv"><b data-target="860" data-suffix="+">860+</b><span>clients</span></div></div>
+<p class="note">The figures are fictional and shown for demonstration purposes.</p>
+</div>
+</section>
+
+<section class="alt" id="team" aria-labelledby="team-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Team</span><h2 id="team-h">Our lawyers</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="team"><article class="person rv"><svg viewBox="0 0 112 112" role="img" aria-label="Illustrative portrait: Elena Marlowe" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c0"><circle cx="56" cy="56" r="56"/></clipPath></defs><circle cx="56" cy="56" r="56" fill="#DCEBE8"/><g clip-path="url(#c0)"><path d="M16 112c3-26 20-34 40-34s37 8 40 34z" fill="#0F6B63"/><ellipse cx="56" cy="46" rx="19" ry="22" fill="#E8C9A8"/><path d="M36 44c0-18 9-26 20-26s20 8 20 26c-5-8-12-11-20-11s-15 3-20 11z" fill="#14201F"/></g></svg><h3>Elena Marlowe</h3><span class="role">Managing partner</span><p>Corporate law and transactions. Shapes strategy on complex projects.</p></article><article class="person rv"><svg viewBox="0 0 112 112" role="img" aria-label="Illustrative portrait: Daniel Hartwell" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c1"><circle cx="56" cy="56" r="56"/></clipPath></defs><circle cx="56" cy="56" r="56" fill="#E6E2D8"/><g clip-path="url(#c1)"><path d="M16 112c3-26 20-34 40-34s37 8 40 34z" fill="#0F6B63"/><ellipse cx="56" cy="46" rx="19" ry="22" fill="#D9B08C"/><path d="M37 42c0-16 8-24 19-24s19 8 19 24c-4-7-11-10-19-10s-15 3-19 10z" fill="#4A5654"/><path d="M38 52c2 16 9 22 18 22s16-6 18-22c-5 8-11 10-18 10s-13-2-18-10z" fill="#4A5654"/></g></svg><h3>Daniel Hartwell</h3><span class="role">Partner</span><p>Tax and business defence. Leads negotiations and disputes.</p></article><article class="person rv"><svg viewBox="0 0 112 112" role="img" aria-label="Illustrative portrait: Sofia Anders" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c2"><circle cx="56" cy="56" r="56"/></clipPath></defs><circle cx="56" cy="56" r="56" fill="#CFE3DF"/><g clip-path="url(#c2)"><path d="M16 112c3-26 20-34 40-34s37 8 40 34z" fill="#0F6B63"/><ellipse cx="56" cy="46" rx="19" ry="22" fill="#F0D3B5"/><path d="M34 54c-5-26 5-36 22-36s27 10 22 36c-2-12-7-20-22-20S36 42 34 54z" fill="#7A4B2A"/><path d="M34 54c-2 16 0 26 5 33-5-7-7-17-5-33zM78 54c2 16 0 26-5 33 5-7 7-17 5-33z" fill="#7A4B2A"/></g></svg><h3>Sofia Anders</h3><span class="role">Senior associate</span><p>Real estate, family and employment law. Works with private clients.</p></article></div>
+</div>
+</section>
+
+<section id="process" aria-labelledby="proc-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">How we work</span><h2 id="proc-h">Four clear steps</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<ol class="steps"><li class="rv"><h3>Initial conversation</h3><p>You briefly describe the situation. We ask clarifying questions and assess how we can help.</p></li><li class="rv"><h3>Document review</h3><p>We study the materials and set out the legal position, the risks and the options.</p></li><li class="rv"><h3>Agreeing the strategy</h3><p>We discuss timing, cost and expected outcomes with you. Terms are confirmed in writing.</p></li><li class="rv"><h3>Work and reporting</h3><p>We act on the plan and report regularly. You always know where the matter stands.</p></li></ol>
+</div>
+</section>
+
+<section class="alt" id="pricing" aria-labelledby="price-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Consultation pricing</span><h2 id="price-h">Choose a format</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="plans"><article class="plan rv"><h3>Initial</h3><div class="price">from $90</div><span class="dur">30 minutes, online</span><ul><li>Assessment of the situation</li><li>List of required documents</li><li>Guidance on timing and risk</li></ul><a class="btn ghost" href="#contact">Choose</a></article><article class="plan feat rv"><span class="tag">Most popular</span><h3>Standard</h3><div class="price">from $270</div><span class="dur">90 minutes, online or in person</span><ul><li>Review of your documents</li><li>Written opinion</li><li>Step-by-step action plan</li><li>Follow-up questions after the meeting</li></ul><a class="btn" href="#contact">Choose</a></article><article class="plan rv"><h3>Retainer</h3><div class="price">on request</div><span class="dur">Monthly or for the project term</span><ul><li>Dedicated lawyer</li><li>Priority response times</li><li>Participation in negotiations</li><li>Regular reports</li></ul><a class="btn ghost" href="#contact">Choose</a></article></div>
+<p class="note">Prices are illustrative and shown for demonstration.</p>
+</div>
+</section>
+
+<section id="quiz" aria-labelledby="quiz-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Find your practice area</span><h2 id="quiz-h">What kind of help do you need?</h2><p class="lead">Three short questions will point you to the right practice area.</p><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="quiz rv" role="group" aria-labelledby="quiz-h">
+<div class="q-prog" id="q-prog" aria-live="polite"></div>
+<div class="q-bar" aria-hidden="true"><i id="q-bar"></i></div>
+<div id="quiz-body"><noscript>Enable JavaScript to use the interactive selector.</noscript></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="reviews" aria-labelledby="rev-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Testimonials</span><h2 id="rev-h">What clients say</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="revs"><figure class="rev rv"><blockquote><p>They explained the risks without jargon and offered several options. We decided calmly and on time.</p></blockquote><figcaption>Client, small business owner</figcaption></figure><figure class="rev rv"><blockquote><p>It mattered that timing and cost were stated up front and did not change. There was always feedback.</p></blockquote><figcaption>Client, private individual</figcaption></figure><figure class="rev rv"><blockquote><p>A calm, businesslike tone and clear support at every stage. I recommend them to colleagues.</p></blockquote><figcaption>Client, head of HR</figcaption></figure></div>
+<p class="note">Testimonials are fictional and anonymised.</p>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">Questions and answers</span><h2 id="faq-h">Frequently asked questions</h2><div class="rule" aria-hidden="true"><i></i></div></div>
+<div class="faq rv"><details><summary>Is the consultation confidential?</summary><p>Yes. We do not disclose information about your matter to third parties, and work begins with a confidentiality agreement.</p></details><details><summary>How much does it cost and how is the price fixed?</summary><p>The cost is discussed before work starts and confirmed in writing. If the scope changes, we agree the new terms in advance.</p></details><details><summary>Can I come without a full set of documents?</summary><p>Yes. At the first consultation we will identify which documents are needed and how to obtain them.</p></details><details><summary>Do you guarantee a result?</summary><p>No. We assess prospects and risks honestly, but the outcome depends on many circumstances and we cannot promise it.</p></details><details><summary>Do you work remotely?</summary><p>Yes. Consultations and much of the work take place online. Office meetings are by arrangement.</p></details></div>
+</div>
+</section>
+
+<section class="dark" id="contact" aria-labelledby="contact-h">
+<div class="wrap contact">
+<div class="cinfo rv">
+<span class="eyebrow">Consultation</span>
+<h2 id="contact-h">Describe your matter</h2>
+<p>Leave a request and we will contact you during business hours to agree a convenient format.</p>
+<ul><li><b>Hours</b>Mon–Fri, 9:00–19:00</li><li><b>Format</b>Online or in person</li><li><b>Response</b>Within one business day</li></ul>
+</div>
+<div class="form rv" id="cbox">
+<form id="cform" autocomplete="on">
+<div class="f"><label for="cname">Your name</label><input type="text" id="cname" name="name" autocomplete="name" required aria-describedby="e1"><div class="err" id="e1">Please fill in this field.</div></div>
+<div class="f"><label for="ccontact">Phone or e-mail</label><input type="text" id="ccontact" name="contact" autocomplete="email" required aria-describedby="e2"><div class="err" id="e2">Please fill in this field.</div></div>
+<div class="f"><label for="topic">Topic</label><select id="topic" name="topic"><option value="corporate">Corporate law</option><option value="realty">Real estate</option><option value="family">Family law</option><option value="tax">Tax</option><option value="labor">Employment disputes</option><option value="defense">Business defence</option><option value="other">Other / not sure yet</option></select></div>
+<div class="f"><label for="cmsg">Briefly describe the situation (optional)</label><textarea id="cmsg" name="message"></textarea></div>
+<div class="f"><label class="chk" for="ccons" style="font-weight:400"><input type="checkbox" id="ccons" name="consent" required aria-describedby="e3"><span>Demo: tick to continue. Nothing is stored or sent.</span></label><div class="err" id="e3">Consent to data processing is required.</div></div>
+<button class="btn" type="submit">Send request</button>
+<p class="demo-note">Demo form: submission is simulated in the browser.</p>
+</form>
+<div class="ok" role="status" aria-live="polite"><h3 id="ok-h">Request received</h3><p>Thank you! This is a demonstration form: nothing was sent or stored.</p><p class="demo-note">Name submitted: <span id="ok-name"></span></p><button type="button" class="btn ghost sm" id="reset-form">Fill in again</button></div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="top"><a class="logo" href="#top" aria-label="Reval &amp; Partners"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="12" fill="#0F6B63"/><path d="M14 29V11h7.5a5.5 5.5 0 0 1 0 11H14m8 0 5 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-t">Reval &amp; Partners<small>Law Practice</small></span></a><a href="#top">Back to top ↑</a></div>
+<p class="disc">The information on this website is not legal advice and does not create a lawyer-client relationship. All names, figures and testimonials are fictional; any resemblance is coincidental.</p>
+<p><span class="demo">Demo project for portfolio</span></p>
+<p>© 2026 Reval &amp; Partners (fictional practice)</p>
+</div>
+<p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Site design &amp; development: © 2026 Catherine Black · <span class="eml" data-u="hello.c.blake" data-d="gmail.com"><noscript>hello.c.blake [at] gmail.com</noscript></span></p>
+</footer>
+<script>window.__T={"locale": "en-GB", "order": ["corporate", "realty", "family", "tax", "labor", "defense"], "ui": {"qOf": "Question {n} of {m}", "next": "Next", "back": "Back", "show": "Show result", "done": "Done", "rec": "Recommended practice area", "more": "About this area", "ask": "Book a consultation", "again": "Start over", "qNote": "The result is indicative only and is not legal advice.", "menuOpen": "Open menu", "menuClose": "Close menu"}, "areas": {"corporate": {"name": "Corporate law", "blurb": "We help structure your business, formalise relations between owners and reduce risk in your contracts."}, "realty": {"name": "Real estate", "blurb": "We review the property and its paperwork, support the transaction and help resolve disputes with counterparties."}, "family": {"name": "Family law", "blurb": "We help settle family and property matters with care, with a focus on amicable agreements."}, "tax": {"name": "Tax", "blurb": "We assess the tax consequences of your decisions, prepare you for an audit and build your position in a dispute."}, "labor": {"name": "Employment disputes", "blurb": "We help employers set up sound HR processes and help employees protect their rights in a dispute."}, "defense": {"name": "Business defence", "blurb": "We build a defence strategy, help you respond to claims and inspections, and represent you in the dispute."}}, "quiz": [{"q": "What is your matter about?", "opts": [{"t": "A business, a company or contracts", "w": {"corporate": 2, "defense": 1}}, {"t": "Buying, selling or leasing property", "w": {"realty": 2, "family": 1}}, {"t": "Family, marriage or inheritance", "w": {"family": 2, "realty": 1}}, {"t": "Work: dismissal, pay, an employment contract", "w": {"labor": 2}}, {"t": "Taxes or a tax audit", "w": {"tax": 2, "defense": 1}}, {"t": "A claim, a lawsuit or a debt", "w": {"defense": 2, "corporate": 1}}]}, {"q": "Where are you now?", "opts": [{"t": "I am planning and want to reduce risk in advance", "w": {"corporate": 1, "realty": 1, "tax": 1}}, {"t": "A dispute has already started", "w": {"defense": 1, "labor": 1, "family": 1}}, {"t": "I have received a claim, demand or notice", "w": {"defense": 1, "tax": 1, "labor": 1}}]}, {"q": "Who are you?", "opts": [{"t": "A business owner or manager", "w": {"corporate": 1, "tax": 1, "defense": 1}}, {"t": "An employer or an employee", "w": {"labor": 1, "corporate": 1}}, {"t": "A private individual", "w": {"family": 1, "realty": 1, "labor": 1}}]}]};</script>
+<script>
+(function(){
+var D=window.__T, doc=document;
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var bt=doc.getElementById('burger'), mn=doc.getElementById('menu');
+if(bt&&mn){
+ bt.addEventListener('click',function(){var o=mn.classList.toggle('open');bt.setAttribute('aria-expanded',o?'true':'false');bt.setAttribute('aria-label',o?D.ui.menuClose:D.ui.menuOpen)});
+ mn.addEventListener('click',function(e){if(e.target.closest('a.nl, a.btn')&&mn.classList.contains('open')){mn.classList.remove('open');bt.setAttribute('aria-expanded','false');bt.setAttribute('aria-label',D.ui.menuOpen)}});
+ doc.addEventListener('keydown',function(e){if(e.key==='Escape'&&mn.classList.contains('open')){mn.classList.remove('open');bt.setAttribute('aria-expanded','false');bt.focus()}});
+}
+var rvs=[].slice.call(doc.querySelectorAll('.rv'));
+if(!('IntersectionObserver' in window)||reduce){rvs.forEach(function(e){e.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});rvs.forEach(function(e){io.observe(e)})}
+var nf=new Intl.NumberFormat(D.locale);
+function runCount(el){
+ var t=+el.getAttribute('data-target'),suf=el.getAttribute('data-suffix')||'';
+ if(reduce){el.textContent=nf.format(t)+suf;return}
+ var s=null,dur=1400;
+ function step(ts){if(s===null)s=ts;var p=Math.min((ts-s)/dur,1),e=1-Math.pow(1-p,3);el.textContent=nf.format(Math.round(t*e))+suf;if(p<1)requestAnimationFrame(step)}
+ el.textContent=nf.format(0)+suf;requestAnimationFrame(step);
+}
+var cs=[].slice.call(doc.querySelectorAll('[data-target]'));
+if('IntersectionObserver' in window&&!reduce){var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){runCount(x.target);io2.unobserve(x.target)}})},{threshold:.4});cs.forEach(function(c){io2.observe(c)})}
+function openArea(id){var el=doc.getElementById('practice-'+id);if(el){el.open=true;el.classList.add('hl');setTimeout(function(){el.classList.remove('hl')},2500)}}
+if(location.hash.indexOf('#practice-')===0){var h=doc.getElementById(location.hash.slice(1));if(h&&h.tagName==='DETAILS')h.open=true}
+function recommend(ans){
+ var sc={},first=null;D.order.forEach(function(k){sc[k]=0});
+ ans.forEach(function(a,i){var o=D.quiz[i].opts[a];Object.keys(o.w).forEach(function(k){sc[k]+=o.w[k]});if(i===0)first=o.w});
+ var best=D.order.slice().sort(function(a,b){return (sc[b]-sc[a])||((first[b]||0)-(first[a]||0))||(D.order.indexOf(a)-D.order.indexOf(b))});
+ return best[0];
+}
+window.__recommend=recommend;
+var qb=doc.getElementById('quiz-body');
+if(qb){
+ var ans=[],cur=0,qp=doc.getElementById('q-prog'),qbar=doc.getElementById('q-bar');
+ function render(){
+  qb.innerHTML='';var q=D.quiz[cur];
+  qp.textContent=D.ui.qOf.replace('{n}',cur+1).replace('{m}',D.quiz.length);
+  qbar.style.width=((cur)/D.quiz.length*100)+'%';
+  var fs=doc.createElement('fieldset'),lg=doc.createElement('legend');lg.textContent=q.q;lg.tabIndex=-1;fs.appendChild(lg);
+  var nx=doc.createElement('button');
+  q.opts.forEach(function(o,i){
+   var lb=doc.createElement('label');lb.className='opt';
+   var inp=doc.createElement('input');inp.type='radio';inp.name='q'+cur;inp.value=i;if(ans[cur]===i)inp.checked=true;
+   var sp=doc.createElement('span');sp.textContent=o.t;
+   inp.addEventListener('change',function(){ans[cur]=i;nx.disabled=false});
+   lb.appendChild(inp);lb.appendChild(sp);fs.appendChild(lb);
+  });
+  qb.appendChild(fs);
+  var nav=doc.createElement('div');nav.className='q-nav';
+  var bk=doc.createElement('button');bk.type='button';bk.className='btn ghost sm';bk.textContent=D.ui.back;
+  if(cur===0){bk.style.visibility='hidden';bk.tabIndex=-1;bk.setAttribute('aria-hidden','true')}
+  bk.addEventListener('click',function(){cur--;render();lg2()});
+  nx.type='button';nx.className='btn sm';nx.textContent=(cur===D.quiz.length-1)?D.ui.show:D.ui.next;nx.disabled=(ans[cur]===undefined);
+  nx.addEventListener('click',function(){if(ans[cur]===undefined)return;if(cur<D.quiz.length-1){cur++;render();lg2()}else{result()}});
+  nav.appendChild(bk);nav.appendChild(nx);qb.appendChild(nav);
+ }
+ function lg2(){var l=qb.querySelector('legend');if(l)l.focus()}
+ function result(){
+  var id=recommend(ans),a=D.areas[id];qbar.style.width='100%';qp.textContent=D.ui.done;
+  qb.innerHTML='';
+  var w=doc.createElement('div');w.className='q-res';
+  var k=doc.createElement('span');k.className='kick';k.textContent=D.ui.rec;
+  var h=doc.createElement('h3');h.textContent=a.name;h.tabIndex=-1;h.id='q-result';
+  var p=doc.createElement('p');p.textContent=a.blurb;
+  var ac=doc.createElement('div');ac.className='acts';
+  var l1=doc.createElement('a');l1.className='btn ghost sm';l1.href='#practice-'+id;l1.textContent=D.ui.more;
+  l1.addEventListener('click',function(){openArea(id)});
+  var l2=doc.createElement('a');l2.className='btn sm';l2.href='#contact';l2.textContent=D.ui.ask;
+  l2.addEventListener('click',function(){var s=doc.getElementById('topic');if(s)s.value=id});
+  var rs=doc.createElement('button');rs.type='button';rs.className='btn ghost sm';rs.textContent=D.ui.again;
+  rs.addEventListener('click',function(){ans=[];cur=0;render();lg2()});
+  ac.appendChild(l1);ac.appendChild(l2);ac.appendChild(rs);
+  var dis=doc.createElement('p');dis.className='demo-note';dis.textContent=D.ui.qNote;
+  w.appendChild(k);w.appendChild(h);w.appendChild(p);w.appendChild(ac);w.appendChild(dis);qb.appendChild(w);h.focus();
+ }
+ render();
+}
+var fm=doc.getElementById('cform');
+if(fm){
+ fm.setAttribute('novalidate','');
+ fm.addEventListener('submit',function(e){
+  e.preventDefault();var ok=true,first=null;
+  [].slice.call(fm.querySelectorAll('.f')).forEach(function(f){
+   var c=f.querySelector('input,select,textarea');if(!c||!c.required)return;
+   var bad=!c.checkValidity();f.classList.toggle('bad',bad);c.setAttribute('aria-invalid',bad?'true':'false');
+   if(bad){ok=false;if(!first)first=c}
+  });
+  if(!ok){first.focus();return}
+  var box=doc.getElementById('cbox');box.classList.add('sent');
+  doc.getElementById('ok-name').textContent=doc.getElementById('cname').value.trim();
+  var h=doc.getElementById('ok-h');h.tabIndex=-1;h.focus();
+ });
+ fm.addEventListener('input',function(e){var f=e.target.closest('.f');if(f&&f.classList.contains('bad')&&e.target.checkValidity()){f.classList.remove('bad');e.target.setAttribute('aria-invalid','false')}});
+ var rb=doc.getElementById('reset-form');
+ if(rb)rb.addEventListener('click',function(){fm.reset();doc.getElementById('cbox').classList.remove('sent');doc.getElementById('cname').focus()});
+}
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>

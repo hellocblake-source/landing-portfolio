@@ -1,0 +1,17 @@
+# Private: agents and briefs stay on this computer and are never published
+agents/
+
+# Files that Claude sends to this folder (previews, scratch)
+Claude outputs/
+
+# Never publish secrets, archives, logs and system files
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.zip
+*.log
+*.bak
+Thumbs.db
+desktop.ini

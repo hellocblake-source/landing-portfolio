@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datalane — business analytics platform: dashboards, sources, alerts</title>
+<meta name="description" content="Datalane is a fictional business analytics platform: connect any data source, build dashboards in minutes and get alerts before your metrics slip. Portfolio demo project.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Datalane — business analytics platform: dashboards, sources, alerts">
+<meta property="og:description" content="Datalane is a fictional business analytics platform: connect any data source, build dashboards in minutes and get alerts before your metrics slip. Portfolio demo project.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Datalane">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232F5BFF'/%3E%3Cstop offset='1' stop-color='%230b0b0f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23ffffff'/%3E%3Cpath d='M6 22 L13 14 L18 18 L26 8' fill='none' stroke='url(%23g)' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root{--bg:#fff;--ink:#0b0b0f;--mut:#555a6c;--hair:#d8dae2;--ac:#2F5BFF;--font:"Inter Tight",Manrope,Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.5;font-size:17px;overflow-x:hidden;font-feature-settings:"ss01","cv11"}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#000;color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+.grad-text{color:var(--ac)}
+.glass{background:transparent;border:0;border-radius:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1 var(--font);padding:16px 26px;border-radius:0;border:1.5px solid var(--ink);cursor:pointer;text-decoration:none;transition:background .2s,color .2s,border-color .2s;min-height:48px}
+.btn-p{background:var(--ac);border-color:var(--ac);color:#fff}
+.btn-p:hover{background:var(--ink);border-color:var(--ink)}
+.btn-g{background:transparent;color:var(--ink)}
+.btn-g:hover{background:var(--ink);color:#fff}
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--ink)}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.04em}
+.brand svg{width:28px;height:28px}
+nav.main{display:flex;gap:26px;margin-left:36px}
+nav.main a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+nav.main a:hover{color:var(--ac);text-decoration:underline;text-underline-offset:4px}
+.tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pill{font-size:14px;font-weight:600;text-decoration:none;padding:8px 14px;border:1px solid var(--ink);color:var(--ink);min-height:38px;display:inline-flex;align-items:center}
+.pill:hover{background:var(--ink);color:#fff}
+.pill.lang{background:var(--ink);color:#fff}
+.pill.lang:hover{background:var(--ac);border-color:var(--ac)}
+.hero{padding:56px 0 0;text-align:left}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;color:var(--ac);text-transform:uppercase;letter-spacing:.08em}
+.eyebrow i{display:inline-block;width:10px;height:10px;background:var(--ac);margin-right:10px}
+h1{font-size:clamp(46px,11.4vw,176px);line-height:.92;letter-spacing:-.055em;font-weight:800;margin:26px 0 40px}
+.hero-g{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;border-top:1px solid var(--ink);padding-top:24px}
+.lead{grid-column:1/span 6;font-size:clamp(18px,2vw,24px);line-height:1.35;color:var(--ink);letter-spacing:-.01em}
+.hero-r{grid-column:8/span 5}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+.mock{margin:72px 0 0;padding:0;border:1px solid var(--ink);text-align:left;background:#fff}
+.dots{display:flex;gap:6px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--ink)}
+.dots i{width:10px;height:10px;border:1.5px solid var(--ink);border-radius:50%}
+.dots span{margin-left:10px;font-size:13px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr)}
+.kpi{padding:22px 24px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.kpi:last-child{border-right:0}
+.kpi small{display:block;color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.kpi b{display:block;font-size:clamp(26px,4.6vw,56px);font-weight:800;letter-spacing:-.045em;line-height:1.05;margin:6px 0}
+.kpi:first-child b{color:var(--ac)}
+.kpi em{font-style:normal;font-size:13px;font-weight:600;color:var(--ink)}
+.charts{display:grid;grid-template-columns:2fr 1fr}
+.cp{padding:20px 24px}
+.cp+.cp{border-left:1px solid var(--hair)}
+.cp h3{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
+.cp svg{width:100%;height:auto;display:block}
+.cp text{fill:#555a6c;font-size:11px;font-family:var(--font)}
+.cp g[stroke]{stroke:#d8dae2}
+.line{stroke:#0b0b0f;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1}
+.area{fill:#0b0b0f;fill-opacity:.06;opacity:0}
+.dot-end{fill:var(--ac);stroke:#fff;opacity:0}
+.bar-r{fill:#0b0b0f;rx:0;transform-origin:bottom;transform-box:fill-box;transform:scaleY(0)}
+.bar-r:nth-of-type(4){fill:var(--ac)}
+.in .line{animation:draw 2s .2s ease forwards}
+.in .area{animation:fade 1.2s 1.2s forwards}
+.in .bar-r{animation:grow .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms + .3s)}
+.in .dot-end{animation:fade .5s 2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes grow{to{transform:scaleY(1)}}
+section{padding:110px 0 0}
+.sh{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;border-top:1px solid var(--ink);padding-top:24px;margin-bottom:56px}
+.sh h2{grid-column:1/span 8;font-size:clamp(36px,6.4vw,92px);line-height:.98;letter-spacing:-.05em;font-weight:800}
+.sh p{grid-column:9/span 4;color:var(--mut);font-size:18px;align-self:end}
+.logos{padding-top:80px}
+.logos p{color:var(--mut);font-size:14px;margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em}
+.logos ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--hair);border-left:1px solid var(--hair)}
+.logos li{font-weight:800;font-size:clamp(15px,1.8vw,22px);letter-spacing:-.03em;color:var(--ink);padding:26px 18px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);border-top:1px solid var(--ink)}
+.card{padding:28px 28px 36px;position:relative;border-bottom:1px solid var(--ink);border-right:1px solid var(--hair);transition:background .25s}
+.card:hover{background:#f4f6ff}
+.card h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;line-height:1.1;margin:44px 0 10px;font-weight:700}
+.card p{color:var(--mut);font-size:17px;max-width:40ch}
+.ico{width:44px;height:44px;border:1.5px solid var(--ink);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;stroke:var(--ink)}
+.card:hover .ico{background:var(--ac);border-color:var(--ac)}.card:hover .ico svg{stroke:#fff}
+.b1,.b2{grid-column:span 6}.b3,.b4,.b5{grid-column:span 4}.b6{grid-column:span 12;border-right:0}
+.b2,.b5{border-right:0}
+.b6{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:8px 14px;border:1px solid var(--ink);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;counter-reset:s;border-top:1px solid var(--ink)}
+.steps li{padding:28px 28px 40px 0;counter-increment:s;border-right:1px solid var(--hair);padding-left:28px}
+.steps li:first-child{padding-left:0}
+.steps li:last-child{border-right:0}
+.steps li::before{content:counter(s,decimal-leading-zero);font-size:clamp(70px,9vw,140px);font-weight:800;letter-spacing:-.06em;color:var(--ac);display:block;line-height:.9}
+.steps h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;margin:28px 0 10px}
+.steps p{color:var(--mut);font-size:17px;max-width:36ch}
+.toggle{display:flex;align-items:center;margin:0 0 32px;width:max-content;max-width:100%;border:1.5px solid var(--ink)}
+.toggle button{font:600 15px var(--font);color:var(--ink);background:transparent;border:0;padding:12px 22px;cursor:pointer;min-height:46px}
+.toggle button[aria-pressed=true]{background:var(--ink);color:#fff}
+.toggle .save{font-size:12px;margin-left:6px;font-weight:700;color:var(--ac)}
+.toggle button[aria-pressed=true] .save{color:#9db3ff}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.plan{padding:32px 28px;display:flex;flex-direction:column;border-right:1px solid var(--hair);border-bottom:1px solid var(--ink);position:relative}
+.plan:first-child{padding-left:0}
+.plan:last-child{border-right:0}
+.plan.feat{border-top:6px solid var(--ac);margin-top:-1px}
+.tag{position:absolute;top:0;right:28px;background:var(--ac);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;text-transform:uppercase;letter-spacing:.06em}
+.plan h3{font-size:24px;letter-spacing:-.03em}
+.plan .pd{color:var(--mut);font-size:15px;margin:2px 0 28px}
+.price{font-size:clamp(52px,6vw,88px);font-weight:800;letter-spacing:-.06em;line-height:.95}
+.price small{font-size:17px;font-weight:500;color:var(--mut);letter-spacing:0}
+.billed{font-size:14px;color:var(--mut);margin:8px 0 26px;min-height:22px}
+.plan ul{list-style:none;display:grid;gap:0;margin-bottom:30px;flex:1}
+.plan li{padding:10px 0;border-top:1px solid var(--hair);font-size:16px}
+.plan li::before{content:"+ ";color:var(--ac);font-weight:700}
+.tms{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.tm{padding:28px 28px 36px;display:flex;flex-direction:column;gap:28px;margin:0;border-right:1px solid var(--hair)}
+.tm:first-child{padding-left:0}.tm:last-child{border-right:0}
+.tm blockquote{font-size:clamp(20px,2vw,26px);line-height:1.25;letter-spacing:-.02em;font-weight:600}
+.tm figcaption{display:flex;align-items:center;gap:12px;margin-top:auto}
+.av{width:44px;height:44px;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--ink);flex:none;font-size:14px}
+.tm b{display:block;font-size:16px}.tm span{font-size:14px;color:var(--mut)}
+.faq{border-top:1px solid var(--ink)}
+.qi{border-bottom:1px solid var(--hair)}
+.qi h3{font-size:inherit}
+.qb{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;font:600 clamp(20px,2.4vw,30px)/1.2 var(--font);letter-spacing:-.03em;color:var(--ink);background:none;border:0;padding:26px 0;cursor:pointer;min-height:48px}
+.qb:hover{color:var(--ac)}
+.qb::after{content:"+";flex:none;font-size:36px;font-weight:300;line-height:1;color:var(--ac);transition:transform .3s}
+.qb[aria-expanded=true]::after{transform:rotate(45deg)}
+.qa{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.qa.open{grid-template-rows:1fr}
+.qa>div{overflow:hidden}
+.qa p{padding:0 0 28px;color:var(--mut);font-size:18px;max-width:62ch}
+#demo{padding-top:110px}
+.final{padding:48px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;background:var(--ac);color:#fff}
+.final>div:first-child{grid-column:1/span 6}
+.final>div:last-child{grid-column:8/span 5}
+.final h2{font-size:clamp(36px,5.6vw,80px);line-height:.98;letter-spacing:-.05em;margin-bottom:18px;font-weight:800}
+.final p{color:#fff;font-size:18px}
+form{display:grid;gap:14px}
+label{font-size:14px;font-weight:600;color:#fff;display:grid;gap:6px}
+input,select{font:400 17px var(--font);color:var(--ink);background:#fff;border:1.5px solid #fff;border-radius:0;padding:12px 14px;min-height:48px;width:100%}
+input::placeholder{color:#5d6277}
+input:focus,select:focus{outline:3px solid var(--ink);outline-offset:2px}
+.final .btn-p{background:var(--ink);border-color:var(--ink);color:#fff}
+.final .btn-p:hover{background:#fff;color:var(--ink);border-color:#fff}
+.final :focus-visible{outline-color:#fff}
+.thanks{display:none;padding:24px;border:1.5px solid #fff}
+.thanks.show{display:block}
+.thanks h3{font-size:28px;margin-bottom:6px;letter-spacing:-.03em}
+.fine{font-size:13px;color:#fff}
+footer{padding:80px 0 36px}
+footer .fine{color:var(--mut)}
+.fg{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;border-top:1px solid var(--ink);padding-top:28px}
+.fg ul{list-style:none;display:grid;gap:6px;font-size:15px;color:var(--mut)}
+.fg a{text-decoration:none}.fg a:hover{color:var(--ac)}
+.fg strong{color:var(--ink)}
+.demo{margin-top:40px;padding-top:20px;border-top:1px solid var(--hair);font-size:14px;color:var(--mut);display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.demo strong{color:var(--ink)}
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*70ms)}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:980px){
+ nav.main{display:none}
+ .hero-g,.sh,.final{display:block}
+ .lead{margin-bottom:24px}
+ .sh h2{margin-bottom:14px}
+ .final>div:last-child{margin-top:28px}
+ .b1,.b2,.b3,.b4,.b5{grid-column:span 12;border-right:0}
+ .b6{grid-template-columns:1fr}
+ .plans,.tms,.steps{grid-template-columns:1fr}
+ .plan,.tm,.steps li{border-right:0;padding-left:0;border-bottom:1px solid var(--ink)}
+ .plan.feat{padding-top:44px}
+ .tag{right:0}
+ .charts{grid-template-columns:1fr}
+ .cp+.cp{border-left:0;border-top:1px solid var(--hair)}
+ .logos ul{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{width:min(1320px,100% - 32px)}
+ .hero{padding-top:36px}section{padding-top:72px}.logos{padding-top:56px}#demo{padding-top:72px}
+ .kpi{padding:12px}.kpi small{font-size:10px;letter-spacing:.02em}.kpi em{font-size:11px}
+ .cp{padding:14px}
+ .final{padding:26px 20px}
+ .tools{margin-left:0;width:100%}
+ .logos ul{grid-template-columns:repeat(2,1fr)}
+ .demo{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv{opacity:1;transform:none}
+ .line{stroke-dashoffset:0}.area,.dot-end{opacity:1}.bar-r{transform:none}
+}
+</style>
+<meta name="author" content="Catherine Black">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F5BFF"/><stop offset="1" stop-color="#0b0b0f"/></linearGradient>
+  <symbol id="logo" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="0" stroke-width="2" fill="#ffffff" stroke="url(#gr)" /><path d="M6 23 L13 14 L18 19 L26 8" fill="none" stroke="url(#gr)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="8" r="2.4" fill="#2F5BFF"/></symbol>
+ </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Datalane — home"><svg aria-hidden="true"><use href="#logo"/></svg>Datalane</a>
+  <nav class="main" aria-label="Main navigation">
+   <a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="tools">
+   <a class="pill" href="../../index.html">← Portfolio</a>
+   <a class="btn btn-p" href="#demo" style="padding:10px 16px;min-height:38px;font-size:14px">Book a demo</a>
+  </div>
+ </div>
+</header>
+<main id="main">
+<div id="top"></div>
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap">
+  <p class="eyebrow rv"><i></i>New: anomaly-based alerts</p>
+  <h1 id="h1" class="rv" style="--d:1">Every business metric,<br><span class="grad-text">in one lane.</span></h1>
+  <div class="hero-g"><p class="lead rv" style="--d:2">Datalane connects your databases, spreadsheets and apps, builds dashboards in minutes, and tells your team the moment a number drifts off course. No SQL marathons, no midnight exports.</p>
+  <div class="hero-r rv" style="--d:3"><div class="cta">
+   <a class="btn btn-p" href="#demo">Book a demo</a>
+   <a class="btn btn-g" href="#how">See how it works</a>
+  </div>
+  <p class="note">14-day free trial · no credit card · connect in 15 minutes</p></div></div>
+  <div class="mock glass rv" id="mock" style="--d:5" role="img" aria-label="Datalane dashboard mockup: three KPI cards, a revenue line chart and a bar chart by channel">
+   <div class="dots" aria-hidden="true"><i></i><i></i><i></i><span>Datalane · Sales overview</span></div>
+   <div class="kpis" aria-hidden="true">
+    <div class="kpi"><small>Monthly revenue</small><b><span data-count="248.6" data-dec="1" data-pre="$" data-suf="K">0</span></b><em>▲ 12.4%</em></div>
+    <div class="kpi"><small>Active customers</small><b><span data-count="18240" data-dec="0" data-sep=",">0</span></b><em>▲ 8.1%</em></div>
+    <div class="kpi"><small>Churn</small><b><span data-count="3.42" data-dec="2" data-suf="%" data-comma="">0</span></b><em class="dn">▼ 0.6%</em></div>
+   </div>
+   <div class="charts" aria-hidden="true">
+    <div class="cp"><h3>Weekly revenue</h3>
+     <svg viewBox="0 0 520 210" preserveAspectRatio="xMidYMid meet">
+      <defs>
+       <linearGradient id="ls" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F5BFF"/><stop offset="1" stop-color="#0b0b0f"/></linearGradient>
+       <linearGradient id="af" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b0f" stop-opacity=".45"/><stop offset="1" stop-color="#0b0b0f" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g stroke="rgba(255,255,255,.09)"><line x1="40" x2="510" y1="30" y2="30"/><line x1="40" x2="510" y1="80" y2="80"/><line x1="40" x2="510" y1="130" y2="130"/><line x1="40" x2="510" y1="180" y2="180"/></g>
+      <text x="6" y="34">80</text><text x="6" y="84">60</text><text x="6" y="134">40</text><text x="6" y="184">20</text>
+      <path class="area" d="M40 150 L100 138 L160 144 L220 110 L280 118 L340 80 L400 92 L460 52 L510 40 L510 180 L40 180Z" fill="url(#af)"/>
+      <path class="line" pathLength="1" d="M40 150 L100 138 L160 144 L220 110 L280 118 L340 80 L400 92 L460 52 L510 40" fill="none" stroke="url(#ls)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="dot-end" cx="510" cy="40" r="6" fill="#2F5BFF" stroke="#ffffff" stroke-width="3"/>
+      <text x="40" y="203">Aug</text><text x="160" y="203">Sep</text><text x="280" y="203">Oct</text><text x="400" y="203">Nov</text>
+     </svg>
+    </div>
+    <div class="cp"><h3>Acquisition channels</h3>
+     <svg viewBox="0 0 260 210" preserveAspectRatio="xMidYMid meet">
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F5BFF"/><stop offset="1" stop-color="#0b0b0f"/></linearGradient></defs>
+      <line x1="10" x2="250" y1="180" y2="180" stroke="rgba(255,255,255,.12)"/>
+      <rect class="bar-r" style="--i:0" x="16" y="100" width="26" height="80" rx="6" fill="url(#bg)"/>
+      <rect class="bar-r" style="--i:1" x="52" y="70" width="26" height="110" rx="6" fill="url(#bg)"/>
+      <rect class="bar-r" style="--i:2" x="88" y="120" width="26" height="60" rx="6" fill="url(#bg)"/>
+      <rect class="bar-r" style="--i:3" x="124" y="40" width="26" height="140" rx="6" fill="url(#bg)"/>
+      <rect class="bar-r" style="--i:4" x="160" y="85" width="26" height="95" rx="6" fill="url(#bg)"/>
+      <rect class="bar-r" style="--i:5" x="196" y="55" width="26" height="125" rx="6" fill="url(#bg)"/>
+      <text x="16" y="203">Organic</text><text x="110" y="203">Paid</text><text x="196" y="203">Partners</text>
+     </svg>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="logos" aria-labelledby="lg">
+ <div class="wrap">
+  <p id="lg" class="rv">Trusted by teams at growing companies (fictional examples)</p>
+  <ul class="rv" style="--d:1" aria-label="Customers">
+   <li>◆ Lumora</li><li>▲ Kestrel&amp;Co</li><li>● Voltaic</li><li>■ Brightpine</li><li>◇ Nordhaven</li><li>▼ Quillbase</li>
+  </ul>
+ </div>
+</section>
+
+<section id="features" aria-labelledby="fh">
+ <div class="wrap">
+  <div class="sh rv"><h2 id="fh">Everything analytics needs, in one place</h2><p>Six building blocks that take you from raw data to a decision.</p></div>
+  <div class="bento">
+   <article class="card glass b1 rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></div><h3>No-code dashboards</h3><p>Drag widgets, filter by period and segment, and share a link with your team.</p></article>
+   <article class="card glass b2 rv" style="--d:1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h3>One data model</h3><p>Define a metric once and it is calculated the same way in every report.</p></article>
+   <article class="card glass b3 rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg></div><h3>Smart alerts</h3><p>Get email or chat notifications when a metric leaves its normal range.</p></article>
+   <article class="card glass b4 rv" style="--d:1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M17 4.5a3.5 3.5 0 0 1 0 7M19 14.5c1.7.8 3 2.6 3 5.5"/></svg></div><h3>Built for teams</h3><p>Comment on charts, set roles and share workspaces.</p></article>
+   <article class="card glass b5 rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Secure by design</h3><p>Encryption, audit log and role-based access.</p></article>
+   <article class="card glass b6 rv"><div><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h5l2-6 3 12 2-6h4"/></svg></div><h3>Plugs into your stack</h3><p>Ready-made connectors for databases, files and apps. New data syncs on a schedule, so nothing needs updating by hand.</p></div>
+    <div class="chips" role="list" aria-label="Data sources"><span role="listitem">PostgreSQL</span><span role="listitem">CSV / XLSX</span><span role="listitem">REST API</span><span role="listitem">Webhooks</span><span role="listitem">Data warehouse</span><span role="listitem">CRM</span><span role="listitem">Ad accounts</span><span role="listitem">+40</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="how" aria-labelledby="hh">
+ <div class="wrap">
+  <div class="sh rv"><h2 id="hh">How it works</h2><p>From connection to your first dashboard in a single working day, often less.</p></div>
+  <ol class="steps">
+   <li class="glass rv"><h3>Connect your sources</h3><p>Pick a connector, grant read-only access, and data starts flowing in automatically.</p></li>
+   <li class="glass rv" style="--d:1"><h3>Build a dashboard</h3><p>Start from a template or assemble your own from widgets. Metrics follow one shared model.</p></li>
+   <li class="glass rv" style="--d:2"><h3>Set up alerts</h3><p>Define a normal range for key metrics and a channel for notifications. Datalane flags trouble first.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="pricing" aria-labelledby="ph">
+ <div class="wrap">
+  <div class="sh rv"><h2 id="ph">Pricing</h2><p>Straightforward terms, no hidden fees. Figures below are for demo purposes.</p></div>
+  <div class="toggle glass rv" role="group" aria-label="Billing period">
+   <button type="button" id="bm" aria-pressed="true">Monthly</button>
+   <button type="button" id="by" aria-pressed="false">Yearly <span class="save grad-text">save 20%</span></button>
+  </div>
+  <div class="plans">
+   <article class="plan glass rv"><h3>Starter</h3><p class="pd">For small teams</p>
+    <div class="price"><span data-m="$19" data-y="$15">$19</span><small> / mo</small></div><p class="billed" data-bm="Billed monthly" data-by="Billed yearly">Billed monthly</p>
+    <ul><li>Up to 3 users</li><li>5 data sources</li><li>10 dashboards</li><li>Basic alerts</li></ul>
+    <a class="btn btn-g" href="#demo">Get started</a></article>
+   <article class="plan glass feat rv" style="--d:1"><span class="tag">Most popular</span><h3>Growth</h3><p class="pd">For growing companies</p>
+    <div class="price"><span data-m="$59" data-y="$47">$59</span><small> / mo</small></div><p class="billed" data-bm="Billed monthly" data-by="Billed yearly">Billed monthly</p>
+    <ul><li>Up to 15 users</li><li>25 data sources</li><li>Unlimited dashboards</li><li>Anomaly alerts</li></ul>
+    <a class="btn btn-p" href="#demo">Choose Growth</a></article>
+   <article class="plan glass rv" style="--d:2"><h3>Business</h3><p class="pd">For larger teams</p>
+    <div class="price"><span data-m="$149" data-y="$119">$149</span><small> / mo</small></div><p class="billed" data-bm="Billed monthly" data-by="Billed yearly">Billed monthly</p>
+    <ul><li>Unlimited users</li><li>All connectors</li><li>Roles and audit log</li><li>Dedicated manager</li></ul>
+    <a class="btn btn-g" href="#demo">Contact us</a></article>
+  </div>
+  <p class="note" style="text-align:center">Demo pricing: not real prices.</p>
+ </div>
+</section>
+
+<section aria-labelledby="th">
+ <div class="wrap">
+  <div class="sh rv"><h2 id="th">What teams say</h2></div>
+  <div class="tms">
+   <figure class="tm glass rv"><blockquote><p>We used to spend half of Friday building the weekly report by hand. Now it updates itself and we spend that time on decisions.</p></blockquote><figcaption><span class="av" aria-hidden="true">AK</span><div><b>Anna K.</b><span>Head of Sales, Lumora</span></div></figcaption></figure>
+   <figure class="tm glass rv" style="--d:1"><blockquote><p>Alerts saved our peak season: we spotted a conversion dip within an hour instead of at the end of the week.</p></blockquote><figcaption><span class="av" aria-hidden="true">MS</span><div><b>Michael S.</b><span>Product Manager, Voltaic</span></div></figcaption></figure>
+   <figure class="tm glass rv" style="--d:2"><blockquote><p>One shared metric model ended the "whose numbers are right" debate. Everyone looks at the same dashboard.</p></blockquote><figcaption><span class="av" aria-hidden="true">EP</span><div><b>Elena P.</b><span>CFO, Brightpine</span></div></figcaption></figure>
+  </div>
+  <p class="note" style="text-align:center">Testimonials are fictional; names and companies are made up for the demo.</p>
+ </div>
+</section>
+
+<section id="faq" aria-labelledby="qh">
+ <div class="wrap">
+  <div class="sh rv"><h2 id="qh">Frequently asked questions</h2></div>
+  <div class="faq">
+   <div class="qi glass rv"><h3><button class="qb" type="button" aria-expanded="false" aria-controls="a1" id="q1">Do I need to know SQL?</button></h3><div class="qa" id="a1" role="region" aria-labelledby="q1"><div><p>No. Standard dashboards are built with the mouse, and SQL is there for anyone who wants more flexibility.</p></div></div></div>
+   <div class="qi glass rv"><h3><button class="qb" type="button" aria-expanded="false" aria-controls="a2" id="q2">How fast can we get started?</button></h3><div class="qa" id="a2" role="region" aria-labelledby="q2"><div><p>Usually your first dashboard is ready within one working day: connect a source and pick a template.</p></div></div></div>
+   <div class="qi glass rv"><h3><button class="qb" type="button" aria-expanded="false" aria-controls="a3" id="q3">Where is my data stored, and is it secure?</button></h3><div class="qa" id="a3" role="region" aria-labelledby="q3"><div><p>Data is encrypted in transit and at rest, access is limited by role, and user actions are recorded in an audit log.</p></div></div></div>
+   <div class="qi glass rv"><h3><button class="qb" type="button" aria-expanded="false" aria-controls="a4" id="q4">Can I change or cancel my plan?</button></h3><div class="qa" id="a4" role="region" aria-labelledby="q4"><div><p>Yes, you can switch plans at any time, and on yearly billing the remaining balance is prorated.</p></div></div></div>
+   <div class="qi glass rv"><h3><button class="qb" type="button" aria-expanded="false" aria-controls="a5" id="q5">Is there a free trial?</button></h3><div class="qa" id="a5" role="region" aria-labelledby="q5"><div><p>Yes, 14 days free with no card required. That is enough time to connect your data and judge the results.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="demo" aria-labelledby="dh" style="padding-top:30px">
+ <div class="wrap">
+  <div class="final glass rv">
+   <div><h2 id="dh">See Datalane on your own data</h2><p>Leave your details. In this demo the form sends nothing, but it behaves like the real thing.</p></div>
+   <div>
+    <form id="demoform" novalidate>
+     <label for="fn">Name<input id="fn" name="name" type="text" autocomplete="name" placeholder="How should we address you" required></label>
+     <label for="fe">Work email<input id="fe" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+     <label for="fs">Team size<select id="fs" name="team"><option>1-10 people</option><option>11-100 people</option><option>100+ people</option></select></label>
+     <p class="fine" id="err" role="alert" style="color:#fda4af;min-height:18px"></p>
+     <button class="btn btn-p" type="submit">Book a demo</button>
+     <p class="fine">Demo form: nothing is sent anywhere.</p>
+    </form>
+    <div class="thanks" id="thanks" role="status" tabindex="-1"><h3>Thank you!</h3><p>This is a demo form, so nothing was sent. In a real project we would reply within a day.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Datalane</a><p class="fine" style="margin-top:10px;max-width:34ch">A fictional business analytics platform for a portfolio.</p></div>
+   <ul aria-label="Contacts"><li><strong>Contacts</strong></li><li><a href="mailto:hello@example.com">hello@example.com</a></li><li>+0 (000) 000-00-00</li><li>1 Sample Street, Anytown</li></ul>
+   <ul><li><strong>Navigation</strong></li><li><a href="#features">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="../../index.html">← Portfolio</a></li></ul>
+  </div>
+  <div class="demo"><span><strong>Demo project for portfolio</strong> — all companies, people, plans and contacts are fictional.</span><span>© 2026 Datalane (example.com)</span></div>
+ </div>
+<p class="author-credit" style="text-align:center;margin:0;padding:14px 16px 20px;font-size:.85rem;line-height:1.5;color:inherit;background:transparent">Site design &amp; development: © 2026 Catherine Black · <span class="eml" data-u="hello.c.blake" data-d="gmail.com"><noscript>hello.c.blake [at] gmail.com</noscript></span></p>
+</footer>
+<script>
+(function(){
+ var d=document,root=d.documentElement;
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var DEC=false?',':'.';
+ root.classList.add('js');
+ function fmt(n,dec,sep){
+  var s=n.toFixed(dec).split('.');
+  if(sep)s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,sep);
+  return s.join(DEC);
+ }
+ function setNum(el,v){el.textContent=(el.dataset.pre||'')+fmt(v,+el.dataset.dec||0,el.dataset.sep)+(el.dataset.suf||'')}
+ function count(el){
+  var to=parseFloat(el.dataset.count);
+  if(reduce){setNum(el,to);return}
+  var t0=null,dur=1800;
+  function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);setNum(el,to*e);if(p<1)requestAnimationFrame(step)}
+  requestAnimationFrame(step);
+ }
+ var cnts=d.querySelectorAll('[data-count]');
+ cnts.forEach(function(el){setNum(el,parseFloat(el.dataset.count))});
+ var els=d.querySelectorAll('.rv');
+ if('IntersectionObserver' in window&&!reduce){
+  cnts.forEach(function(el){setNum(el,0)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(el){io.observe(el)});
+ }else{els.forEach(function(el){el.classList.add('in')});}
+ var bm=d.getElementById('bm'),by=d.getElementById('by');
+ function bill(y){
+  bm.setAttribute('aria-pressed',String(!y));by.setAttribute('aria-pressed',String(y));
+  d.querySelectorAll('.price span').forEach(function(s){s.textContent=y?s.dataset.y:s.dataset.m});
+  d.querySelectorAll('.billed').forEach(function(s){s.textContent=y?s.dataset.by:s.dataset.bm});
+ }
+ bm.addEventListener('click',function(){bill(false)});
+ by.addEventListener('click',function(){bill(true)});
+ d.querySelectorAll('.qb').forEach(function(b){
+  b.addEventListener('click',function(){
+   var open=b.getAttribute('aria-expanded')==='true';
+   b.setAttribute('aria-expanded',String(!open));
+   d.getElementById(b.getAttribute('aria-controls')).classList.toggle('open',!open);
+  });
+ });
+ var f=d.getElementById('demoform'),err=d.getElementById('err'),th=d.getElementById('thanks');
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=d.getElementById('fn').value.trim(),m=d.getElementById('fe').value.trim();
+  if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){err.textContent='Please enter your name and a valid email.';return}
+  err.textContent='';f.style.display='none';th.classList.add('show');th.focus();
+ });
+})();
+</script>
+<script>(function(){document.querySelectorAll('.eml').forEach(function(e){var a=document.createElement('a'),m=e.getAttribute('data-u')+'@'+e.getAttribute('data-d');a.href='mailto:'+m;a.textContent=m;e.textContent='';e.appendChild(a);});})();</script>
+</body>
+</html>
