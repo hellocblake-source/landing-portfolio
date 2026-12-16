@@ -9,179 +9,187 @@
 <meta name="description" content="One Screen is a landing page studio. Fast single-file pages that explain your offer above the fold. From $120, 3–7 days, two revision rounds.">
 <meta property="og:title" content="One Screen — landing page studio">
 <meta property="og:description" content="Landing pages that make sense above the fold. From $120, delivered in 3–7 days.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0e11'/%3E%3Cpath d='M8 13V8h5M24 13V8h-5M8 19v5h5M24 19v5h-5' fill='none' stroke='%23c6f432' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050808'/%3E%3Cpath d='M4 24l8-12 5 7 4-5 7 10z' fill='none' stroke='%2352c9c9' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <style>
-:root{--bg:#0c0e11;--bg2:#12151a;--ink:#eceef2;--mute:#8b919c;--lime:#c6f432;--line:#242932}
+:root{--bg:#030505;--ink:#e9efee;--mute:#9aa7a5;--teal:#52c9c9;--line:#1c2a2a}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:'Inter Tight','Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.12rem;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}img,svg{display:block;max-width:100%}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--lime);color:#000;padding:8px 12px;z-index:99}
-:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-.hd{position:sticky;top:0;z-index:20;background:rgba(12,14,17,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.hd-in{display:flex;justify-content:space-between;align-items:center;height:62px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
-.logo svg{width:26px;height:26px}
-.nav{display:flex;gap:28px}.nav a{text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}.nav a:hover{color:var(--lime)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;background:var(--lime);color:#0c0e11;font-weight:700;text-decoration:none;border:0;border-radius:4px;cursor:pointer;font:inherit;font-weight:700;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #fff}
-.btn.line{background:transparent;color:var(--ink);border:1px solid #3a404b}.btn.line:hover{box-shadow:4px 4px 0 var(--lime);border-color:var(--lime)}
-.btn.sm{padding:9px 16px;font-size:.86rem}
-.hero{padding:76px 0 40px;display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:end}
-.hero h1{font-size:clamp(3rem,9vw,8rem);line-height:.9;letter-spacing:-.045em;font-weight:800;text-transform:uppercase}
-.hero h1 span{color:var(--lime)}
-.hero .side p{color:var(--mute);margin:14px 0 26px;max-width:36ch}
-.vf{position:relative;margin:26px 0 0;aspect-ratio:21/8;border:1px solid var(--line);background:linear-gradient(135deg,#12151a,#0c0e11);overflow:hidden}
-.vf svg{position:absolute;inset:0;width:100%;height:100%}
-.vf .cap{position:absolute;left:16px;bottom:12px}
-.vf .cap.r{left:auto;right:16px}
-.cur{animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
-.tick{border-block:1px solid var(--line);overflow:hidden;margin-top:34px;padding:16px 0;background:var(--lime);color:#0c0e11}
-.tick div{display:flex;gap:46px;width:max-content;animation:mq 26s linear infinite;font-weight:800;text-transform:uppercase;font-size:1.25rem;letter-spacing:-.01em}
-.tick span::after{content:"✦";margin-left:46px}
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:96px 0}
-.hd2{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:38px;flex-wrap:wrap}
-.hd2 h2{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.035em;line-height:1;font-weight:800;text-transform:uppercase}
-.manifest{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
-.manifest article{padding:32px 28px;border-right:1px solid var(--line)}.manifest article:last-child{border:0}
-.manifest .n{font-family:'JetBrains Mono',monospace;color:var(--lime);font-size:.85rem}
-.manifest h3{font-size:1.7rem;letter-spacing:-.02em;margin:14px 0 8px}
-.manifest p{color:var(--mute);font-size:.96rem}
-.wk{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
-.rows{border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,background .25s}
-.row:hover,.row:focus-visible{padding-left:16px;background:var(--bg2)}
-.row b{font-size:1.65rem;letter-spacing:-.025em;font-weight:700}
-.row i{font-style:normal}
-.row .thm{display:none}
-.row .ar{color:var(--lime);font-size:1.4rem;transition:transform .25s}.row:hover .ar{transform:translateX(6px) rotate(-45deg)}
-.pv{position:sticky;top:90px;border:1px solid var(--line);background:var(--bg2);aspect-ratio:16/10;overflow:hidden}
-.pv img{width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .25s}
-.pv::after{content:"PREVIEW";position:absolute;left:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;background:var(--lime);color:#000;padding:3px 8px}
-.pr{width:100%;border-collapse:collapse}
-.pr tr{border-bottom:1px solid var(--line)}
-.pr td{padding:28px 14px 28px 0;vertical-align:top}
-.pr .nm{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;width:24%}
-.pr .ds{color:var(--mute);width:42%}
-.pr .ds ul{list-style:none;display:grid;gap:5px}.pr .ds li::before{content:"+ ";color:var(--lime);font-family:'JetBrains Mono',monospace}
-.pr .pc{font-size:2.4rem;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
-.pr .go{text-align:right}
-.pr tr.hot .nm::after{content:"most picked";display:block;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.08em;background:var(--lime);color:#000;width:max-content;padding:2px 8px;margin-top:8px;text-transform:uppercase;font-weight:500}
-.fastbar{margin-top:30px;border:1px dashed #3a404b;padding:22px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
-.fastbar b{color:var(--lime)}
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.proc li{list-style:none;border-top:2px solid var(--lime);padding-top:16px}
-.proc .mono{color:var(--lime)}.proc h3{font-size:1.4rem;margin:8px 0 6px;letter-spacing:-.02em}.proc p{color:var(--mute);font-size:.94rem}
+.wrap{width:min(1100px,100% - 44px);margin-inline:auto}
+.m{font-family:'Montserrat',sans-serif}
+h1,h2,h3{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1.08}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--teal);color:#000;padding:8px 12px;z-index:99}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.hero{position:relative;min-height:max(720px,100vh);isolation:isolate}
+.scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;transition:filter 1s}
+.hero[data-s="1"] .scene{filter:hue-rotate(0deg) brightness(1)}.hero[data-s="2"] .scene{filter:hue-rotate(12deg) brightness(.92)}.hero[data-s="3"] .scene{filter:hue-rotate(-10deg) brightness(1.05)}.hero[data-s="4"] .scene{filter:hue-rotate(25deg) brightness(.85)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0 14px;border-bottom:1px solid rgba(255,255,255,.35)}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:'Cormorant Garamond';font-weight:700;font-size:1.35rem;letter-spacing:.04em;text-transform:uppercase}
+.logo svg{width:28px;height:20px}
+.links{display:flex;gap:30px}.links a{font-family:'Montserrat';font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff}.links a:hover{color:var(--teal)}
+.burger{display:none}
+.hc{padding:12vh 0 40px;display:grid;grid-template-columns:1fr 90px;gap:30px;align-items:start;min-height:56vh}
+.hc h1{font-size:clamp(2.4rem,6.4vw,4.4rem);color:var(--teal);transition:opacity .35s}
+.hc p{max-width:44ch;margin-top:22px;font-size:1.15rem;color:#e6ecec;transition:opacity .35s}
+.out{opacity:0}
+.cta{display:flex;gap:18px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;font-family:'Montserrat';font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#000;background:var(--teal);border:1px solid var(--teal);border-radius:2px;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--teal)}
+.btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}.btn.o:hover{border-color:var(--teal);color:var(--teal)}
+.dots{list-style:none;display:grid;gap:14px;justify-items:end;font-family:'Montserrat';font-size:.8rem;color:#c8d2d1}
+.dots button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:14px;opacity:.7}
+.dots button::after{content:"";width:0;height:1px;background:#fff;transition:width .3s}
+.dots button[aria-current=true]{opacity:1;font-size:1.15rem;font-weight:600;color:#fff}.dots button[aria-current=true]::after{width:70px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:34px 0 42px;border-bottom:1px solid rgba(255,255,255,.3)}
+.three article{display:grid;grid-template-columns:34px 1fr;gap:16px}
+.three svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:1.2}
+.three p{font-size:.92rem;color:#d8e0df;line-height:1.45}
+.three a{display:inline-block;margin-top:12px;font-family:'Montserrat';font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#fff}.three a:hover{color:var(--teal)}
+section{padding:90px 0}
+.sh{text-align:center;margin-bottom:46px}
+.sh h2{font-size:1.1rem;letter-spacing:.14em;color:var(--teal)}
+.sh p{margin-top:12px;color:var(--ink);font-size:1.05rem}
+.tours{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:end}
+.tour{position:relative;display:block;aspect-ratio:3/5.2;border-radius:6px;overflow:hidden;text-decoration:none;border:1px solid #26302f;transition:transform .35s,border-color .35s;background:#071010}
+.tour:nth-child(2){transform:translateY(-12px);border-color:rgba(82,201,201,.55)}
+.tour:hover,.tour:focus-visible{transform:translateY(-16px);border-color:var(--teal)}
+.tour svg{position:absolute;inset:0;width:100%;height:100%}
+.tour::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.92))}
+.tour .tx{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:22px 20px;text-align:center}
+.tour h3{font-size:1.15rem;letter-spacing:.08em}
+.tour .pr{font-family:'Montserrat';font-weight:600;color:var(--teal);font-size:1.5rem;margin:6px 0}
+.tour ul{list-style:none;font-size:.95rem;color:#cdd7d6;max-height:0;opacity:0;overflow:hidden;transition:max-height .4s,opacity .4s}
+.tour:hover ul,.tour:focus-visible ul{max-height:120px;opacity:1}
+.tour small{display:block;color:var(--mute);font-size:.9rem}
+.note{text-align:center;margin-top:36px;color:var(--mute)}.note a{color:var(--teal)}
+.disc{position:relative;padding:110px 0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 30% 40%,#0c2a1f,#020605 70%)}
+.disc::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(circle at 20% 30%,rgba(30,90,60,.2) 0 2px,transparent 2px 22px);opacity:.5;mask-image:linear-gradient(90deg,#000,transparent 80%)}
+.dg{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.disc h2{font-size:clamp(2rem,4.6vw,3.4rem);color:var(--teal)}
+.watch{display:inline-flex;align-items:center;gap:18px;margin:36px 0 34px;text-decoration:none;font-size:1.2rem}
+.watch i{width:56px;height:56px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;transition:border-color .25s}
+.watch i::before{content:"";border-left:16px solid #fff;border-block:10px solid transparent;margin-left:5px;transition:border-color .25s}
+.watch:hover i{border-color:var(--teal)}.watch:hover i::before{border-left-color:var(--teal)}
+.q{font-size:1rem;color:#d8e0df;max-width:36ch}.q small{display:block;margin-top:8px;color:var(--mute);font-size:.85rem}
+.col{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.col a{position:relative;display:block;aspect-ratio:16/10;border-radius:4px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#111;transition:transform .3s,border-color .3s}
+.col a:nth-child(3n+2){transform:translateY(26px)}.col a:nth-child(3n){transform:translateY(-14px)}
+.col a:hover,.col a:focus-visible{transform:scale(1.06);border-color:var(--teal);z-index:2}
+.col img{width:100%;height:100%;object-fit:cover;object-position:top;filter:brightness(.7) saturate(.9)}
+.col a:hover img{filter:none}
+.col a::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid #fff;border-radius:50%;background:rgba(0,0,0,.35)}
+.col a::before{content:"";position:absolute;left:50%;top:50%;z-index:1;margin:-7px 0 0 -4px;border-left:11px solid #fff;border-block:7px solid transparent}
+.col span{position:absolute;left:8px;bottom:6px;z-index:1;font-family:'Montserrat';font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-shadow:0 1px 4px #000}
 details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lime);font-size:1.6rem;line-height:1;transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--mute);padding:0 40px 24px 0;max-width:70ch}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-family:'Montserrat';font-size:.86rem;letter-spacing:.06em;text-transform:uppercase}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--teal);font-size:1.3rem;line-height:1;transition:transform .25s}details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 40px 22px 0;color:#c4cecd}
 .ct{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.ct h2{font-size:clamp(2.4rem,6vw,5rem);line-height:.92;letter-spacing:-.04em;font-weight:800;text-transform:uppercase}
-.ct h2 span{color:var(--lime)}
-.ct p{color:var(--mute);margin:20px 0}
-.mailline{display:inline-block;font-family:'JetBrains Mono',monospace;border:1px solid var(--lime);padding:12px 16px;color:var(--lime)}.mailline a{text-decoration:none}
+.ct h2{font-size:clamp(1.8rem,4vw,2.8rem);color:var(--teal)}.ct p{margin:16px 0 22px;color:#c4cecd}
+.mailline{font-family:'Montserrat';font-size:.86rem;letter-spacing:.05em;border:1px solid var(--teal);padding:12px 16px;display:inline-block}.mailline a{text-decoration:none;color:var(--teal)}
 form{display:grid;gap:16px}
-label{display:grid;gap:6px;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-input,select,textarea{font:inherit;font-family:'Inter Tight',sans-serif;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--bg2);border:1px solid #333944;border-radius:4px;padding:14px;width:100%}
-select option{background:#12151a}
-input:focus,select:focus,textarea:focus{border-color:var(--lime);outline:0}
-input.bad{border-color:#ff5d5d}
-textarea{min-height:110px;resize:vertical}
-.res{font-size:.92rem;min-height:1.4em}.res.ok{color:var(--lime)}.res.err{color:#ff7b7b}
+label{display:grid;gap:6px;font-family:'Montserrat';font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{font:inherit;font-size:1.05rem;letter-spacing:0;text-transform:none;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid #2a3837;border-radius:3px;padding:13px 14px;width:100%}
+select option{background:#0a1010}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--teal)}input.bad{border-color:#ff6b6b}
+textarea{min-height:104px;resize:vertical}
+.res{min-height:1.4em;font-size:1rem}.res.ok{color:var(--teal)}.res.err{color:#ff8b8b}
 #send{justify-self:start}
-footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mute);font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
-@media (max-width:920px){.hero,.wk,.ct{grid-template-columns:1fr}.nav{display:none}.manifest,.proc{grid-template-columns:1fr}.manifest article{border-right:0;border-bottom:1px solid var(--line)}.pv{display:none}.row{grid-template-columns:1fr auto}.row .mono{display:none}.row .thm{display:block;grid-column:1/-1;aspect-ratio:16/8;overflow:hidden;border:1px solid var(--line)}.row .thm img{width:100%;height:100%;object-fit:cover;object-position:top}.pr,.pr tbody,.pr tr,.pr td{display:block;width:100%!important}.pr td{padding:10px 0}.pr tr{padding:22px 0}.pr .go{text-align:left}section{padding:64px 0}.vf{aspect-ratio:16/9}}
+footer{padding:50px 0 44px;text-align:center;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
+.soc{display:flex;gap:34px;justify-content:center;margin-bottom:24px}
+.soc a{width:26px;height:26px;color:#fff}.soc a:hover{color:var(--teal)}.soc svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.links{display:none}.hc{grid-template-columns:1fr}.dots{display:flex;justify-content:flex-start;gap:20px}.dots button::after{display:none}.three{grid-template-columns:1fr;gap:26px}.tours{grid-template-columns:1fr 1fr}.tour:nth-child(2){transform:none}.tour ul{max-height:120px;opacity:1}.dg,.ct{grid-template-columns:1fr}.col a:nth-child(n){transform:none}.col{grid-template-columns:1fr 1fr}section{padding:62px 0}.hero{min-height:680px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="hd"><div class="wrap hd-in">
- <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#c6f432"/><path d="M8 13V8h5M24 13V8h-5M8 19v5h5M24 19v5h-5" fill="none" stroke="#0c0e11" stroke-width="2.6" stroke-linecap="round"/></svg>One Screen</a>
- <nav class="nav" aria-label="Sections"><a href="#why">Approach</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
- <a class="btn sm" href="#contact">Start a project</a>
-</div></header>
-<main id="main">
-<div class="wrap" id="top">
- <div class="hero">
-  <h1>One screen.<br><span>One job.</span></h1>
-  <div class="side"><span class="mono">Landing page studio / 2026</span><p>We build single-page sites that explain your offer above the fold and make the next step obvious. Fast, light, and free of third-party scripts.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#work">See the work ↗</a><a class="btn line" href="#pricing">Pricing</a></div></div>
- </div>
- <div class="vf rv" aria-hidden="true">
-  <svg viewBox="0 0 840 320" preserveAspectRatio="xMidYMid slice"><g stroke="#c6f432" stroke-width="3" fill="none" stroke-linecap="square"><path d="M40 70V40h30M800 70V40h-30M40 250v30h30M800 250v30h-30"/></g>
-   <rect x="120" y="70" width="420" height="22" fill="#eceef2"/><rect x="120" y="104" width="300" height="22" fill="#eceef2"/><rect x="120" y="150" width="250" height="9" fill="#3a404b"/><rect x="120" y="168" width="200" height="9" fill="#3a404b"/>
-   <rect x="120" y="204" width="132" height="38" fill="#c6f432"/><rect x="264" y="204" width="132" height="38" fill="none" stroke="#3a404b" stroke-width="2"/>
-   <rect x="600" y="70" width="150" height="172" fill="none" stroke="#3a404b" stroke-width="2"/><rect x="618" y="88" width="114" height="64" fill="#1d222a"/><rect x="618" y="166" width="80" height="8" fill="#3a404b"/><rect x="618" y="182" width="56" height="8" fill="#3a404b"/>
-   <rect class="cur" x="426" y="104" width="14" height="22" fill="#c6f432"/></svg>
-  <span class="mono cap">viewport 1440 × 900</span><span class="mono cap r">everything above the fold</span>
- </div>
-</div>
-<div class="tick" aria-hidden="true"><div><span>Clear offer</span><span>Fast load</span><span>Responsive</span><span>No trackers</span><span>Two languages</span><span>Live in days</span><span>Clear offer</span><span>Fast load</span><span>Responsive</span><span>No trackers</span><span>Two languages</span><span>Live in days</span></div></div>
-
-<section id="why"><div class="wrap">
- <div class="hd2 rv"><h2>Approach</h2><span class="mono">01 / why one screen</span></div>
- <div class="manifest">
-  <article class="rv"><span class="n">/01</span><h3>One message</h3><p>A visitor decides in seconds. We write the offer and the single action first, then design around them.</p></article>
-  <article class="rv"><span class="n">/02</span><h3>One file</h3><p>Each page is a single HTML file with its own fonts and images. No page builders, no waiting on someone else’s servers.</p></article>
-  <article class="rv"><span class="n">/03</span><h3>One clean surface</h3><p>A strict content security policy, no third-party scripts, and an email address that never sits in the markup as plain text.</p></article>
- </div>
-</div></section>
-
-<section id="work" style="padding-top:10px"><div class="wrap">
- <div class="hd2 rv"><h2>Selected work</h2><span class="mono">02 / six niches, twelve designs</span></div>
- <div class="wk">
-  <div class="rows rv" id="rows">
-   <a class="row" href="../../saas/en/index.html" data-img="../../assets/thumbs/saas-en.jpg"><span class="mono">01</span><b>Datalane <i class="mono">SaaS / analytics</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/saas-en.jpg" alt="Datalane landing page" loading="lazy"></span></a>
-   <a class="row" href="../../salon/en/index.html" data-img="../../assets/thumbs/salon-en.jpg"><span class="mono">02</span><b>Lumière <i class="mono">Beauty salon</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/salon-en.jpg" alt="Lumière beauty salon landing page" loading="lazy"></span></a>
-   <a class="row" href="../../master/en/index.html" data-img="../../assets/thumbs/master-en.jpg"><span class="mono">03</span><b>Handy Key <i class="mono">Handyman</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/master-en.jpg" alt="Handy Key handyman landing page" loading="lazy"></span></a>
-   <a class="row" href="../../lawyer/en/index.html" data-img="../../assets/thumbs/lawyer-en.jpg"><span class="mono">04</span><b>Reval &amp; Partners <i class="mono">Law practice</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/lawyer-en.jpg" alt="Reval and Partners law practice landing page" loading="lazy"></span></a>
-   <a class="row" href="../../cafe/en/index.html" data-img="../../assets/thumbs/cafe-en.jpg"><span class="mono">05</span><b>Warm Crumb <i class="mono">Café &amp; bakery</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/cafe-en.jpg" alt="Warm Crumb café landing page" loading="lazy"></span></a>
-   <a class="row" href="../../restaurant/en/index.html" data-img="../../assets/thumbs/restaurant-en.jpg"><span class="mono">06</span><b>Verde &amp; Oro <i class="mono">Restaurant</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/restaurant-en.jpg" alt="Verde and Oro restaurant landing page" loading="lazy"></span></a>
+<header class="hero" id="top" data-s="0">
+ <svg class="scene" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><symbol id="p" viewBox="0 0 40 100" preserveAspectRatio="none"><path d="M20 0L33 32H26L37 62H28L40 94H0L12 62H3L14 32H7z"/></symbol>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2328"/><stop offset=".55" stop-color="#4a555c"/><stop offset="1" stop-color="#8a979c"/></linearGradient>
+<linearGradient id="snow1" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="480"><stop offset="0" stop-color="#eef3f4"/><stop offset=".2" stop-color="#cfd9dc"/><stop offset=".42" stop-color="#7d8a90"/><stop offset="1" stop-color="#46525a"/></linearGradient>
+<linearGradient id="snow2" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="500"><stop offset="0" stop-color="#9aa8ad"/><stop offset=".4" stop-color="#4e5b62"/><stop offset="1" stop-color="#27313a"/></linearGradient>
+<linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46cfc8"/><stop offset=".45" stop-color="#1b8186"/><stop offset="1" stop-color="#082a2e"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset=".94" stop-color="#000"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9ea" stop-opacity="0"/><stop offset=".5" stop-color="#dfe9ea" stop-opacity=".55"/><stop offset="1" stop-color="#dfe9ea" stop-opacity="0"/></linearGradient>
+<radialGradient id="vg" cx=".5" cy=".45" r=".8"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
+<filter id="rough" x="-2%" y="-5%" width="104%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="16"/></filter>
+<filter id="cloud"><feTurbulence type="fractalNoise" baseFrequency=".003 .011" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .86  0 0 0 0 .91  0 0 0 0 .93  0 0 0 1.9 -.8"/></filter>
+<filter id="rip" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".002 .09" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="b6"><feGaussianBlur stdDeviation="9"/></filter><filter id="b1"><feGaussianBlur stdDeviation=".7"/></filter>
+<clipPath id="lc"><rect x="0" y="476" width="1440" height="324"/></clipPath></defs>
+<rect width="1440" height="800" fill="url(#sky)"/>
+<rect width="1440" height="330" filter="url(#cloud)" opacity=".4"/>
+<g filter="url(#rough)"><polygon points="0,213 11,210 22,207 34,204 45,199 56,208 68,209 79,214 90,227 101,241 112,252 124,265 135,277 146,277 158,272 169,273 180,283 191,269 202,265 214,265 225,270 236,272 248,262 259,247 270,236 281,242 292,246 304,255 315,269 326,267 338,276 349,266 360,269 371,274 382,271 394,284 405,288 416,295 428,305 439,304 450,297 461,306 472,309 484,311 495,301 506,322 518,330 529,337 540,346 551,355 562,350 574,351 585,339 596,344 608,346 619,352 630,348 641,349 652,350 664,344 675,342 686,332 698,329 709,337 720,335 731,319 742,313 754,296 765,292 776,298 788,296 799,293 810,283 821,286 832,290 844,306 855,312 866,308 878,317 889,305 900,300 911,301 922,308 934,301 945,296 956,293 968,298 979,295 990,305 1001,291 1012,282 1024,281 1035,267 1046,272 1058,263 1069,266 1080,261 1091,263 1102,265 1114,266 1125,274 1136,283 1148,279 1159,269 1170,258 1181,261 1192,257 1204,252 1215,261 1226,260 1238,268 1249,288 1260,298 1271,302 1282,297 1294,312 1305,316 1316,315 1328,311 1339,301 1350,294 1361,306 1372,316 1384,319 1395,312 1406,315 1418,323 1429,329 1440,334 1440,800 0,800" fill="url(#snow1)"/></g>
+<rect y="430" width="1440" height="70" fill="url(#mist)" filter="url(#b6)" opacity=".4"/>
+<g filter="url(#rough)"><polygon points="0,394 11,400 22,409 34,411 45,420 56,417 68,421 79,424 90,423 101,421 112,423 124,427 135,429 146,432 158,435 169,429 180,428 191,432 202,434 214,427 225,427 236,428 248,428 259,421 270,420 281,422 292,426 304,423 315,426 326,428 338,434 349,444 360,448 371,444 382,437 394,434 405,433 416,437 428,435 439,437 450,443 461,441 472,440 484,447 495,449 506,453 518,455 529,452 540,455 551,456 562,451 574,448 585,449 596,454 608,462 619,465 630,465 641,467 652,471 664,475 675,481 686,488 698,502 709,504 720,511 731,513 742,513 754,507 765,506 776,505 788,502 799,506 810,512 821,504 832,497 844,496 855,488 866,491 878,493 889,490 900,487 911,488 922,485 934,482 945,484 956,484 968,489 979,488 990,482 1001,481 1012,475 1024,470 1035,470 1046,463 1058,460 1069,462 1080,461 1091,463 1102,459 1114,455 1125,455 1136,454 1148,447 1159,443 1170,433 1181,433 1192,433 1204,435 1215,439 1226,435 1238,436 1249,437 1260,444 1271,448 1282,444 1294,445 1305,449 1316,453 1328,454 1339,449 1350,447 1361,446 1372,441 1384,435 1395,427 1406,418 1418,413 1429,408 1440,408 1440,800 0,800" fill="url(#snow2)"/></g>
+<rect y="450" width="1440" height="40" fill="url(#mist)" filter="url(#b6)" opacity=".3"/>
+<g filter="url(#rough)"><polygon points="0,465 11,468 22,471 34,470 45,472 56,474 68,479 79,481 90,486 101,489 112,489 124,489 135,491 146,494 158,495 169,499 180,501 191,506 202,509 214,509 225,511 236,512 248,513 259,513 270,513 281,515 292,516 304,514 315,514 326,514 338,514 349,512 360,509 371,507 382,502 394,498 405,497 416,497 428,494 439,492 450,492 461,491 472,491 484,493 495,494 506,493 518,490 529,489 540,489 551,489 562,486 574,487 585,488 596,489 608,490 619,492 630,494 641,495 652,497 664,497 675,499 686,497 698,497 709,499 720,501 731,501 742,498 754,495 765,494 776,493 788,494 799,496 810,495 821,494 832,493 844,492 855,492 866,494 878,498 889,499 900,499 911,501 922,501 934,502 945,504 956,502 968,501 979,500 990,501 1001,501 1012,499 1024,497 1035,498 1046,499 1058,500 1069,501 1080,500 1091,498 1102,497 1114,498 1125,498 1136,502 1148,503 1159,503 1170,502 1181,502 1192,501 1204,503 1215,506 1226,505 1238,505 1249,502 1260,501 1271,501 1282,499 1294,495 1305,493 1316,487 1328,482 1339,481 1350,477 1361,478 1372,476 1384,476 1395,472 1406,471 1418,471 1429,471 1440,471 1440,800 0,800" fill="#141b1f"/></g>
+<rect y="476" width="1440" height="324" fill="url(#lk)"/>
+<g clip-path="url(#lc)"><g filter="url(#rip)" opacity=".5"><g transform="translate(0 956) scale(1 -1)"><polygon points="0,213 11,210 22,207 34,204 45,199 56,208 68,209 79,214 90,227 101,241 112,252 124,265 135,277 146,277 158,272 169,273 180,283 191,269 202,265 214,265 225,270 236,272 248,262 259,247 270,236 281,242 292,246 304,255 315,269 326,267 338,276 349,266 360,269 371,274 382,271 394,284 405,288 416,295 428,305 439,304 450,297 461,306 472,309 484,311 495,301 506,322 518,330 529,337 540,346 551,355 562,350 574,351 585,339 596,344 608,346 619,352 630,348 641,349 652,350 664,344 675,342 686,332 698,329 709,337 720,335 731,319 742,313 754,296 765,292 776,298 788,296 799,293 810,283 821,286 832,290 844,306 855,312 866,308 878,317 889,305 900,300 911,301 922,308 934,301 945,296 956,293 968,298 979,295 990,305 1001,291 1012,282 1024,281 1035,267 1046,272 1058,263 1069,266 1080,261 1091,263 1102,265 1114,266 1125,274 1136,283 1148,279 1159,269 1170,258 1181,261 1192,257 1204,252 1215,261 1226,260 1238,268 1249,288 1260,298 1271,302 1282,297 1294,312 1305,316 1316,315 1328,311 1339,301 1350,294 1361,306 1372,316 1384,319 1395,312 1406,315 1418,323 1429,329 1440,334 1440,800 0,800" fill="url(#snow1)"/><polygon points="0,394 11,400 22,409 34,411 45,420 56,417 68,421 79,424 90,423 101,421 112,423 124,427 135,429 146,432 158,435 169,429 180,428 191,432 202,434 214,427 225,427 236,428 248,428 259,421 270,420 281,422 292,426 304,423 315,426 326,428 338,434 349,444 360,448 371,444 382,437 394,434 405,433 416,437 428,435 439,437 450,443 461,441 472,440 484,447 495,449 506,453 518,455 529,452 540,455 551,456 562,451 574,448 585,449 596,454 608,462 619,465 630,465 641,467 652,471 664,475 675,481 686,488 698,502 709,504 720,511 731,513 742,513 754,507 765,506 776,505 788,502 799,506 810,512 821,504 832,497 844,496 855,488 866,491 878,493 889,490 900,487 911,488 922,485 934,482 945,484 956,484 968,489 979,488 990,482 1001,481 1012,475 1024,470 1035,470 1046,463 1058,460 1069,462 1080,461 1091,463 1102,459 1114,455 1125,455 1136,454 1148,447 1159,443 1170,433 1181,433 1192,433 1204,435 1215,439 1226,435 1238,436 1249,437 1260,444 1271,448 1282,444 1294,445 1305,449 1316,453 1328,454 1339,449 1350,447 1361,446 1372,441 1384,435 1395,427 1406,418 1418,413 1429,408 1440,408 1440,800 0,800" fill="#2d363c"/><polygon points="0,465 11,468 22,471 34,470 45,472 56,474 68,479 79,481 90,486 101,489 112,489 124,489 135,491 146,494 158,495 169,499 180,501 191,506 202,509 214,509 225,511 236,512 248,513 259,513 270,513 281,515 292,516 304,514 315,514 326,514 338,514 349,512 360,509 371,507 382,502 394,498 405,497 416,497 428,494 439,492 450,492 461,491 472,491 484,493 495,494 506,493 518,490 529,489 540,489 551,489 562,486 574,487 585,488 596,489 608,490 619,492 630,494 641,495 652,497 664,497 675,499 686,497 698,497 709,499 720,501 731,501 742,498 754,495 765,494 776,493 788,494 799,496 810,495 821,494 832,493 844,492 855,492 866,494 878,498 889,499 900,499 911,501 922,501 934,502 945,504 956,502 968,501 979,500 990,501 1001,501 1012,499 1024,497 1035,498 1046,499 1058,500 1069,501 1080,500 1091,498 1102,497 1114,498 1125,498 1136,502 1148,503 1159,503 1170,502 1181,502 1192,501 1204,503 1215,506 1226,505 1238,505 1249,502 1260,501 1271,501 1282,499 1294,495 1305,493 1316,487 1328,482 1339,481 1350,477 1361,478 1372,476 1384,476 1395,472 1406,471 1418,471 1429,471 1440,471 1440,800 0,800" fill="#161d21"/></g></g>
+<g opacity=".28" stroke="#d9ffff" stroke-width="1"><path d="M160 520h280M620 548h360M1000 600h300M90 650h240M520 705h460"/></g></g>
+<g filter="url(#b1)"><use href="#p" x="164" y="374" width="113" height="248" fill="#05100e"/><use href="#p" x="-18" y="386" width="115" height="253" fill="#05100e"/><use href="#p" x="363" y="391" width="121" height="266" fill="#05100e"/><use href="#p" x="341" y="406" width="104" height="229" fill="#05100e"/><use href="#p" x="-12" y="415" width="91" height="199" fill="#05100e"/><use href="#p" x="33" y="418" width="89" height="196" fill="#05100e"/><use href="#p" x="271" y="418" width="125" height="274" fill="#05100e"/><use href="#p" x="281" y="429" width="109" height="239" fill="#05100e"/><use href="#p" x="-29" y="435" width="87" height="192" fill="#05100e"/><use href="#p" x="-5" y="443" width="93" height="204" fill="#05100e"/><use href="#p" x="245" y="445" width="96" height="210" fill="#05100e"/><use href="#p" x="241" y="449" width="87" height="191" fill="#05100e"/><use href="#p" x="287" y="455" width="85" height="187" fill="#05100e"/><use href="#p" x="267" y="486" width="81" height="178" fill="#05100e"/><use href="#p" x="168" y="487" width="60" height="132" fill="#05100e"/><use href="#p" x="67" y="487" width="99" height="218" fill="#05100e"/><use href="#p" x="22" y="490" width="72" height="159" fill="#05100e"/><use href="#p" x="236" y="496" width="92" height="202" fill="#05100e"/><use href="#p" x="97" y="496" width="82" height="180" fill="#05100e"/><use href="#p" x="-10" y="500" width="59" height="130" fill="#05100e"/><use href="#p" x="17" y="500" width="84" height="185" fill="#05100e"/><use href="#p" x="29" y="502" width="63" height="139" fill="#05100e"/><use href="#p" x="380" y="510" width="77" height="169" fill="#05100e"/><use href="#p" x="352" y="519" width="68" height="149" fill="#05100e"/><use href="#p" x="378" y="522" width="61" height="133" fill="#05100e"/><use href="#p" x="237" y="526" width="83" height="182" fill="#05100e"/><use href="#p" x="115" y="531" width="66" height="144" fill="#05100e"/><use href="#p" x="310" y="543" width="75" height="165" fill="#05100e"/><use href="#p" x="279" y="550" width="59" height="130" fill="#05100e"/><use href="#p" x="16" y="557" width="59" height="130" fill="#05100e"/><use href="#p" x="147" y="364" width="181" height="397" fill="#020807"/><use href="#p" x="225" y="364" width="180" height="396" fill="#020807"/><use href="#p" x="82" y="378" width="181" height="398" fill="#020807"/><use href="#p" x="93" y="378" width="142" height="312" fill="#020807"/><use href="#p" x="195" y="409" width="151" height="333" fill="#020807"/><use href="#p" x="39" y="412" width="149" height="327" fill="#020807"/><use href="#p" x="11" y="430" width="124" height="273" fill="#020807"/><use href="#p" x="254" y="431" width="132" height="291" fill="#020807"/><use href="#p" x="86" y="434" width="155" height="342" fill="#020807"/><use href="#p" x="176" y="434" width="115" height="253" fill="#020807"/><use href="#p" x="31" y="443" width="123" height="271" fill="#020807"/><use href="#p" x="-22" y="453" width="110" height="242" fill="#020807"/><use href="#p" x="49" y="479" width="110" height="243" fill="#020807"/><use href="#p" x="190" y="518" width="114" height="252" fill="#020807"/><use href="#p" x="1313" y="384" width="111" height="244" fill="#05100e"/><use href="#p" x="1332" y="396" width="122" height="268" fill="#05100e"/><use href="#p" x="1454" y="404" width="106" height="233" fill="#05100e"/><use href="#p" x="1393" y="408" width="107" height="235" fill="#05100e"/><use href="#p" x="1432" y="418" width="114" height="250" fill="#05100e"/><use href="#p" x="1420" y="419" width="98" height="216" fill="#05100e"/><use href="#p" x="1456" y="432" width="92" height="202" fill="#05100e"/><use href="#p" x="1224" y="433" width="89" height="196" fill="#05100e"/><use href="#p" x="1470" y="436" width="115" height="254" fill="#05100e"/><use href="#p" x="1317" y="437" width="119" height="261" fill="#05100e"/><use href="#p" x="1450" y="442" width="124" height="273" fill="#05100e"/><use href="#p" x="1360" y="443" width="88" height="195" fill="#05100e"/><use href="#p" x="1049" y="446" width="80" height="177" fill="#05100e"/><use href="#p" x="1248" y="447" width="80" height="176" fill="#05100e"/><use href="#p" x="1473" y="448" width="115" height="252" fill="#05100e"/><use href="#p" x="1125" y="459" width="81" height="177" fill="#05100e"/><use href="#p" x="1059" y="468" width="114" height="252" fill="#05100e"/><use href="#p" x="1049" y="473" width="79" height="174" fill="#05100e"/><use href="#p" x="1398" y="476" width="66" height="146" fill="#05100e"/><use href="#p" x="1466" y="478" width="83" height="182" fill="#05100e"/><use href="#p" x="1121" y="482" width="79" height="174" fill="#05100e"/><use href="#p" x="1013" y="482" width="75" height="164" fill="#05100e"/><use href="#p" x="1175" y="488" width="70" height="155" fill="#05100e"/><use href="#p" x="1371" y="495" width="92" height="203" fill="#05100e"/><use href="#p" x="1379" y="528" width="78" height="172" fill="#05100e"/><use href="#p" x="1094" y="530" width="69" height="152" fill="#05100e"/><use href="#p" x="1158" y="546" width="71" height="155" fill="#05100e"/><use href="#p" x="1261" y="548" width="57" height="125" fill="#05100e"/><use href="#p" x="1387" y="559" width="65" height="144" fill="#05100e"/><use href="#p" x="1061" y="566" width="66" height="144" fill="#05100e"/><use href="#p" x="1338" y="331" width="182" height="401" fill="#020807"/><use href="#p" x="1473" y="367" width="163" height="358" fill="#020807"/><use href="#p" x="1470" y="386" width="162" height="356" fill="#020807"/><use href="#p" x="1228" y="387" width="144" height="316" fill="#020807"/><use href="#p" x="1452" y="413" width="150" height="330" fill="#020807"/><use href="#p" x="1327" y="426" width="120" height="265" fill="#020807"/><use href="#p" x="1449" y="432" width="138" height="304" fill="#020807"/><use href="#p" x="1421" y="436" width="127" height="279" fill="#020807"/><use href="#p" x="1199" y="437" width="148" height="325" fill="#020807"/><use href="#p" x="1329" y="442" width="136" height="299" fill="#020807"/><use href="#p" x="1457" y="459" width="145" height="318" fill="#020807"/><use href="#p" x="1240" y="464" width="129" height="284" fill="#020807"/><use href="#p" x="1318" y="489" width="111" height="245" fill="#020807"/><use href="#p" x="1202" y="527" width="110" height="243" fill="#020807"/></g>
+<rect width="1440" height="800" fill="url(#vg)"/><rect width="1440" height="800" fill="url(#fade)"/></svg>
+ <div class="wrap">
+  <nav class="nav" aria-label="Sections">
+   <a class="logo" href="#top"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 18l8-12 5 7 4-5 9 10z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>One Screen</a>
+   <div class="links"><a href="#top">Main</a><a href="#process">About us</a><a href="#plans">Plans</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contacts</a></div>
+   <a class="btn o" style="padding:8px 16px;font-size:.62rem" href="#contact">Start</a>
+  </nav>
+  <div class="hc">
+   <div><h1 id="ht">One screen</h1><p id="hp">Everything your customer needs fits above the fold. We build one-page sites that explain your offer in seconds and make the next step obvious.</p>
+    <div class="cta"><a class="btn" href="#plans">See plans</a><a class="btn o" href="#gallery">Our work</a></div></div>
+   <ol class="dots" id="dots" aria-label="Slides"><li><button type="button" aria-current="true">01</button></li><li><button type="button">02</button></li><li><button type="button">03</button></li><li><button type="button">04</button></li><li><button type="button">05</button></li></ol>
   </div>
-  <div class="pv rv" aria-hidden="true"><img id="pv" src="../../assets/thumbs/saas-en.jpg" alt=""></div>
+  <div class="three" id="process">
+   <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29s9-8 9-15a9 9 0 10-18 0c0 7 9 15 9 15z"/><circle cx="16" cy="14" r="3.2"/></svg><div><p><b>1 · Brief.</b> A short questionnaire: what you do, who buys, and what a visitor should do next.</p><a href="#contact">More detailed ⇥</a></div></article>
+   <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29s9-8 9-15a9 9 0 10-18 0c0 7 9 15 9 15z"/><circle cx="16" cy="14" r="3.2"/></svg><div><p><b>2 · Design &amp; build.</b> We agree on sections and style, then assemble and test the page on phone and desktop.</p><a href="#plans">More detailed ⇥</a></div></article>
+   <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29s9-8 9-15a9 9 0 10-18 0c0 7 9 15 9 15z"/><circle cx="16" cy="14" r="3.2"/></svg><div><p><b>3 · Revise &amp; launch.</b> Two revision rounds, then publishing at a free GitHub Pages address.</p><a href="#faq">More detailed ⇥</a></div></article>
+  </div>
  </div>
- <p class="mono" style="margin-top:22px">All brands are fictional demo projects. <a href="../../index.html" style="color:var(--lime)">Full portfolio →</a></p>
+</header>
+
+<main id="main">
+<section id="plans"><div class="wrap">
+ <div class="sh rv"><h2>Popular plans</h2><p>Fixed prices. 3–7 days and two revision rounds in every plan.</p></div>
+ <div class="tours">
+  <a class="tour rv" href="#contact" data-pick="Start — $120"><svg viewBox="0 0 300 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c160" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(160,35%,38%)"/><stop offset=".6" stop-color="hsl(170,40%,22%)"/><stop offset="1" stop-color="#050807"/></linearGradient></defs><rect width="300" height="520" fill="url(#c160)"/><polygon points="0,330 70,230 120,290 190,190 300,310 300,520 0,520" fill="hsl(170,30%,14%)" opacity=".85"/><polygon points="0,380 90,300 160,360 230,280 300,350 300,520 0,520" fill="#050b09"/><use href="#p" x="20" y="210" width="54" height="120" fill="#030807"/><use href="#p" x="60" y="170" width="72" height="160" fill="#030807"/><use href="#p" x="230" y="190" width="63" height="140" fill="#030807"/><use href="#p" x="260" y="220" width="50" height="110" fill="#030807"/></svg><div class="tx"><h3>Start</h3><div class="pr">$120</div><ul><li>One landing page, 4–5 sections</li><li>Responsive, contact form</li><li>Published on GitHub Pages</li></ul><small>A one-page business card</small></div></a>
+  <a class="tour rv" href="#contact" data-pick="Business — $290"><svg viewBox="0 0 300 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(200,35%,38%)"/><stop offset=".6" stop-color="hsl(190,40%,22%)"/><stop offset="1" stop-color="#050807"/></linearGradient></defs><rect width="300" height="520" fill="url(#c200)"/><polygon points="0,330 70,230 120,290 190,190 300,310 300,520 0,520" fill="hsl(190,30%,14%)" opacity=".85"/><polygon points="0,380 90,300 160,360 230,280 300,350 300,520 0,520" fill="#050b09"/><use href="#p" x="10" y="240" width="40" height="90" fill="#030807"/><use href="#p" x="250" y="230" width="45" height="100" fill="#030807"/></svg><div class="tx"><h3>Business</h3><div class="pr">$290</div><ul><li>Up to 8 sections</li><li>Calculator, quiz or filters</li><li>Help with copy and offer</li></ul><small>Most picked</small></div></a>
+  <a class="tour rv" href="#contact" data-pick="Full — $550"><svg viewBox="0 0 300 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c25" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(25,35%,38%)"/><stop offset=".6" stop-color="hsl(30,40%,22%)"/><stop offset="1" stop-color="#050807"/></linearGradient></defs><rect width="300" height="520" fill="url(#c25)"/><polygon points="0,330 70,230 120,290 190,190 300,310 300,520 0,520" fill="hsl(30,30%,14%)" opacity=".85"/><polygon points="0,380 90,300 160,360 230,280 300,350 300,520 0,520" fill="#050b09"/><use href="#p" x="120" y="180" width="68" height="150" fill="#030807"/><use href="#p" x="150" y="220" width="50" height="110" fill="#030807"/></svg><div class="tx"><h3>Full</h3><div class="pr">$550</div><ul><li>Custom design for your brand</li><li>Two language versions</li><li>Animation and rich interaction</li></ul><small>Built from scratch</small></div></a>
+  <a class="tour rv" href="#contact" data-pick="Landing page in 48 hours — $190"><svg viewBox="0 0 300 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c140" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(140,35%,38%)"/><stop offset=".6" stop-color="hsl(160,40%,22%)"/><stop offset="1" stop-color="#050807"/></linearGradient></defs><rect width="300" height="520" fill="url(#c140)"/><polygon points="0,330 70,230 120,290 190,190 300,310 300,520 0,520" fill="hsl(160,30%,14%)" opacity=".85"/><polygon points="0,380 90,300 160,360 230,280 300,350 300,520 0,520" fill="#050b09"/><use href="#p" x="40" y="180" width="68" height="150" fill="#030807"/><use href="#p" x="220" y="160" width="76" height="170" fill="#030807"/><use href="#p" x="90" y="210" width="54" height="120" fill="#030807"/></svg><div class="tx"><h3>48 hours</h3><div class="pr">$190</div><ul><li>Up to 5 sections</li><li>Live in two days</li><li>One revision round</li></ul><small>When you are in a hurry</small></div></a>
+ </div>
+ <p class="note">Details of the express plan: <a href="../../fast48/en/index.html">landing page in 48 hours</a>.</p>
 </div></section>
 
-<section id="pricing"><div class="wrap">
- <div class="hd2 rv"><h2>Pricing</h2><span class="mono">03 / fixed price, 3–7 days, 2 revision rounds</span></div>
- <table class="pr rv"><tbody>
-  <tr><td class="nm">Start</td><td class="ds"><ul><li>One landing page, 4–5 sections</li><li>Responsive layout</li><li>Contact form to your inbox</li><li>Publishing on GitHub Pages</li></ul></td><td class="pc">$120</td><td class="go"><a class="btn line" href="#contact" data-pick="Start — $120">Pick ↗</a></td></tr>
-  <tr class="hot"><td class="nm">Business</td><td class="ds"><ul><li>Up to 8 sections, structured offer</li><li>Interactive element: calculator, quiz or filters</li><li>Help with copy and positioning</li><li>Everything in Start</li></ul></td><td class="pc">$290</td><td class="go"><a class="btn" href="#contact" data-pick="Business — $290">Pick ↗</a></td></tr>
-  <tr><td class="nm">Full</td><td class="ds"><ul><li>Custom design for your brand</li><li>Two language versions</li><li>Animation and rich interaction</li><li>Everything in Business</li></ul></td><td class="pc">$550</td><td class="go"><a class="btn line" href="#contact" data-pick="Full — $550">Pick ↗</a></td></tr>
- </tbody></table>
- <div class="fastbar rv"><span>In a hurry? Get a landing page in <b>48 hours</b> for <b>$190</b>.</span><a class="btn line sm" href="../../fast48/en/index.html">See the 48h offer →</a></div>
+<section class="disc" id="gallery"><div class="wrap dg">
+ <div class="rv"><h2>See our work in a new way</h2>
+  <a class="watch" href="../../index.html"><i></i>Open the portfolio</a>
+  <p class="q">“A good landing page is quiet. The visitor understands it in five seconds and does not remember how.”<small>— One Screen</small></p></div>
+ <div class="col rv">
+  <a href="../../saas/en/index.html" aria-label="Datalane, SaaS landing page"><img src="../../assets/thumbs/saas-en.jpg" alt="" loading="lazy"><span>Datalane</span></a>
+  <a href="../../salon/en/index.html" aria-label="Lumière, beauty salon landing page"><img src="../../assets/thumbs/salon-en.jpg" alt="" loading="lazy"><span>Lumière</span></a>
+  <a href="../../master/en/index.html" aria-label="Handy Key, handyman landing page"><img src="../../assets/thumbs/master-en.jpg" alt="" loading="lazy"><span>Handy Key</span></a>
+  <a href="../../lawyer/en/index.html" aria-label="Reval and Partners, law practice landing page"><img src="../../assets/thumbs/lawyer-en.jpg" alt="" loading="lazy"><span>Reval &amp; Partners</span></a>
+  <a href="../../cafe/en/index.html" aria-label="Warm Crumb, café landing page"><img src="../../assets/thumbs/cafe-en.jpg" alt="" loading="lazy"><span>Warm Crumb</span></a>
+  <a href="../../restaurant/en/index.html" aria-label="Verde and Oro, restaurant landing page"><img src="../../assets/thumbs/restaurant-en.jpg" alt="" loading="lazy"><span>Verde &amp; Oro</span></a>
+ </div>
 </div></section>
 
-<section id="process" style="padding-top:10px"><div class="wrap">
- <div class="hd2 rv"><h2>Process</h2><span class="mono">04 / four steps</span></div>
- <ol class="proc">
-  <li class="rv"><span class="mono">Step 1</span><h3>Brief</h3><p>A short questionnaire: what you do, who buys, what a visitor should do next.</p></li>
-  <li class="rv"><span class="mono">Step 2</span><h3>Structure &amp; style</h3><p>We agree on sections, copy and the look while changes are still cheap.</p></li>
-  <li class="rv"><span class="mono">Step 3</span><h3>Build</h3><p>Page assembly, checks on phone and desktop, and a live preview link.</p></li>
-  <li class="rv"><span class="mono">Step 4</span><h3>Revise &amp; launch</h3><p>Two revision rounds, then publishing at a free GitHub Pages address.</p></li>
- </ol>
-</div></section>
-
-<section id="faq" style="padding-top:10px"><div class="wrap" style="max-width:860px">
- <div class="hd2 rv"><h2>FAQ</h2><span class="mono">05 / answers</span></div>
+<section id="faq"><div class="wrap" style="max-width:820px">
+ <div class="sh rv"><h2>Questions</h2></div>
  <details class="rv"><summary>What’s included in the price?</summary><p>One landing page: structure, design, responsive build, a contact form and publishing. Extra pages or new sections after sign-off are quoted separately.</p></details>
- <details class="rv"><summary>Do I need my own domain and hosting?</summary><p>Not to start. The page is published for free on GitHub Pages. You can connect your own domain later.</p></details>
+ <details class="rv"><summary>Do I need my own domain and hosting?</summary><p>Not to start. The page is published for free on GitHub Pages, and a domain can be connected later.</p></details>
  <details class="rv"><summary>Who provides the copy and photos?</summary><p>Ideally you do, since they are yours and more accurate. With Business and Full we help shape the structure and the offer.</p></details>
  <details class="rv"><summary>What counts as a revision round?</summary><p>You get a working version, send one consolidated list of comments, and we apply them. We do that twice, then launch.</p></details>
- <details class="rv"><summary>Does the contact form really send something?</summary><p>The form gathers the details and opens a ready email in your mail app. Server-side delivery or CRM hookups are quoted separately.</p></details>
+ <details class="rv"><summary>Does the contact form really send something?</summary><p>It gathers the details and opens a ready email in your mail app. Server-side delivery or CRM hookups are quoted separately.</p></details>
 </div></section>
 
-<section id="contact" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap ct">
- <div class="rv"><span class="mono">06 / contact</span><h2 style="margin-top:14px">Tell us<br>about <span>it.</span></h2><p>Two sentences about the project are enough. We will reply with the right plan and timing within one business day.</p><div class="mailline"><span class="eml"><noscript>hello.c.blake [at] gmail.com</noscript></span></div></div>
+<section id="contact" style="border-top:1px solid var(--line)"><div class="wrap ct">
+ <div class="rv"><h2>Tell us about your project</h2><p>Two sentences are enough. We will reply with the right plan and timing within one business day.</p><div class="mailline"><span class="eml"><noscript>hello.c.blake [at] gmail.com</noscript></span></div></div>
  <form id="brief" class="rv" novalidate>
   <label>Name<input id="f-name" autocomplete="name" maxlength="80" placeholder="How should we address you"></label>
   <label>Reply-to email<input id="f-contact" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></label>
@@ -189,14 +197,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <label>About the project<textarea id="f-msg" maxlength="800" placeholder="What you do and what a visitor should do on the page"></textarea></label>
   <button class="btn" type="submit">Prepare the email</button>
   <p class="res" id="res" role="status" aria-live="polite"></p>
-  <a class="btn line" id="send" href="#" hidden>Open the email in your mail app</a>
+  <a class="btn o" id="send" href="#" hidden>Open the email in your mail app</a>
  </form>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Design &amp; development: Catherine Black · © 2026 One Screen. All rights reserved.</span><a href="../../index.html">← Portfolio</a></div></footer>
+<footer><div class="wrap">
+ <div class="soc"><a href="#contact" aria-label="Write to us"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="../../index.html" aria-label="Portfolio"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 14h4"/></svg></a><a href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+ Design &amp; development: Catherine Black · © 2026 One Screen. All rights reserved.
+</div></footer>
 <script>
 window.T={err:'Please enter your name and a valid email address.',ok:'{n}, your email is ready. Press the button below to open it in your mail app.',subj:'Enquiry from One Screen',nm:'Name',ct:'Email',tp:'Request'};
-(function(){var im=document.getElementById('pv');document.querySelectorAll('.row').forEach(function(r){function s(){im.src=r.getAttribute('data-img')}r.addEventListener('mouseenter',s);r.addEventListener('focus',s)})})();
+(function(){
+var S=[['One screen','Everything your customer needs fits above the fold. We build one-page sites that explain your offer in seconds and make the next step obvious.'],['Fast launch','From brief to a live link in 3–7 days, or in 48 hours when you are in a hurry. Fixed prices, no surprises.'],['Time to launch','Tell us what you do and what a visitor should do next. We handle structure, design, build and publishing.'],['Light and safe','Each page is a single file with no third-party scripts and a strict content security policy.'],['Two languages','Every page can ship in Russian and English, each version with its own design.']];
+var h=document.querySelector('.hero'),t=document.getElementById('ht'),p=document.getElementById('hp'),b=[].slice.call(document.querySelectorAll('#dots button')),cur=0,tm=null,calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(i){cur=i;t.classList.add('out');p.classList.add('out');setTimeout(function(){t.textContent=S[i][0];p.textContent=S[i][1];t.classList.remove('out');p.classList.remove('out')},calm?0:300);h.setAttribute('data-s',i);b.forEach(function(x,j){x.setAttribute('aria-current',String(j===i))})}
+b.forEach(function(x,i){x.addEventListener('click',function(){go(i);stop()})});
+function start(){if(!calm&&!tm)tm=setInterval(function(){go((cur+1)%5)},7000)}function stop(){clearInterval(tm);tm=null}
+start();h.addEventListener('mouseenter',stop);h.addEventListener('mouseleave',start);
+})();
 </script>
 <script>
 (function(){'use strict';
