@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Screen — landing page studio: from brief to live in 3–7 days</title>
+<meta name="description" content="One Screen is a landing page studio. Fast single-file pages that explain your offer above the fold. From $120, 3–7 days, two revision rounds.">
+<meta property="og:title" content="One Screen — landing page studio">
+<meta property="og:description" content="Landing pages that make sense above the fold. From $120, delivered in 3–7 days.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0e11'/%3E%3Cpath d='M8 13V8h5M24 13V8h-5M8 19v5h5M24 19v5h-5' fill='none' stroke='%23c6f432' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root{--bg:#0c0e11;--bg2:#12151a;--ink:#eceef2;--mute:#8b919c;--lime:#c6f432;--line:#242932}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Inter Tight','Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img,svg{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--lime);color:#000;padding:8px 12px;z-index:99}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.hd{position:sticky;top:0;z-index:20;background:rgba(12,14,17,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;justify-content:space-between;align-items:center;height:62px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.logo svg{width:26px;height:26px}
+.nav{display:flex;gap:28px}.nav a{text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}.nav a:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;background:var(--lime);color:#0c0e11;font-weight:700;text-decoration:none;border:0;border-radius:4px;cursor:pointer;font:inherit;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #fff}
+.btn.line{background:transparent;color:var(--ink);border:1px solid #3a404b}.btn.line:hover{box-shadow:4px 4px 0 var(--lime);border-color:var(--lime)}
+.btn.sm{padding:9px 16px;font-size:.86rem}
+.hero{padding:76px 0 40px;display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:end}
+.hero h1{font-size:clamp(3rem,9vw,8rem);line-height:.9;letter-spacing:-.045em;font-weight:800;text-transform:uppercase}
+.hero h1 span{color:var(--lime)}
+.hero .side p{color:var(--mute);margin:14px 0 26px;max-width:36ch}
+.vf{position:relative;margin:26px 0 0;aspect-ratio:21/8;border:1px solid var(--line);background:linear-gradient(135deg,#12151a,#0c0e11);overflow:hidden}
+.vf svg{position:absolute;inset:0;width:100%;height:100%}
+.vf .cap{position:absolute;left:16px;bottom:12px}
+.vf .cap.r{left:auto;right:16px}
+.cur{animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.tick{border-block:1px solid var(--line);overflow:hidden;margin-top:34px;padding:16px 0;background:var(--lime);color:#0c0e11}
+.tick div{display:flex;gap:46px;width:max-content;animation:mq 26s linear infinite;font-weight:800;text-transform:uppercase;font-size:1.25rem;letter-spacing:-.01em}
+.tick span::after{content:"✦";margin-left:46px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.hd2{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:38px;flex-wrap:wrap}
+.hd2 h2{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.035em;line-height:1;font-weight:800;text-transform:uppercase}
+.manifest{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
+.manifest article{padding:32px 28px;border-right:1px solid var(--line)}.manifest article:last-child{border:0}
+.manifest .n{font-family:'JetBrains Mono',monospace;color:var(--lime);font-size:.85rem}
+.manifest h3{font-size:1.7rem;letter-spacing:-.02em;margin:14px 0 8px}
+.manifest p{color:var(--mute);font-size:.96rem}
+.wk{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,background .25s}
+.row:hover,.row:focus-visible{padding-left:16px;background:var(--bg2)}
+.row b{font-size:1.65rem;letter-spacing:-.025em;font-weight:700}
+.row i{font-style:normal}
+.row .thm{display:none}
+.row .ar{color:var(--lime);font-size:1.4rem;transition:transform .25s}.row:hover .ar{transform:translateX(6px) rotate(-45deg)}
+.pv{position:sticky;top:90px;border:1px solid var(--line);background:var(--bg2);aspect-ratio:16/10;overflow:hidden}
+.pv img{width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .25s}
+.pv::after{content:"PREVIEW";position:absolute;left:10px;top:10px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;background:var(--lime);color:#000;padding:3px 8px}
+.pr{width:100%;border-collapse:collapse}
+.pr tr{border-bottom:1px solid var(--line)}
+.pr td{padding:28px 14px 28px 0;vertical-align:top}
+.pr .nm{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;width:24%}
+.pr .ds{color:var(--mute);width:42%}
+.pr .ds ul{list-style:none;display:grid;gap:5px}.pr .ds li::before{content:"+ ";color:var(--lime);font-family:'JetBrains Mono',monospace}
+.pr .pc{font-size:2.4rem;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
+.pr .go{text-align:right}
+.pr tr.hot .nm::after{content:"most picked";display:block;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.08em;background:var(--lime);color:#000;width:max-content;padding:2px 8px;margin-top:8px;text-transform:uppercase;font-weight:500}
+.fastbar{margin-top:30px;border:1px dashed #3a404b;padding:22px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.fastbar b{color:var(--lime)}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.proc li{list-style:none;border-top:2px solid var(--lime);padding-top:16px}
+.proc .mono{color:var(--lime)}.proc h3{font-size:1.4rem;margin:8px 0 6px;letter-spacing:-.02em}.proc p{color:var(--mute);font-size:.94rem}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lime);font-size:1.6rem;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding:0 40px 24px 0;max-width:70ch}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ct h2{font-size:clamp(2.4rem,6vw,5rem);line-height:.92;letter-spacing:-.04em;font-weight:800;text-transform:uppercase}
+.ct h2 span{color:var(--lime)}
+.ct p{color:var(--mute);margin:20px 0}
+.mailline{display:inline-block;font-family:'JetBrains Mono',monospace;border:1px solid var(--lime);padding:12px 16px;color:var(--lime)}.mailline a{text-decoration:none}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{font:inherit;font-family:'Inter Tight',sans-serif;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--bg2);border:1px solid #333944;border-radius:4px;padding:14px;width:100%}
+select option{background:#12151a}
+input:focus,select:focus,textarea:focus{border-color:var(--lime);outline:0}
+input.bad{border-color:#ff5d5d}
+textarea{min-height:110px;resize:vertical}
+.res{font-size:.92rem;min-height:1.4em}.res.ok{color:var(--lime)}.res.err{color:#ff7b7b}
+#send{justify-self:start}
+footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mute);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (max-width:920px){.hero,.wk,.ct{grid-template-columns:1fr}.nav{display:none}.manifest,.proc{grid-template-columns:1fr}.manifest article{border-right:0;border-bottom:1px solid var(--line)}.pv{display:none}.row{grid-template-columns:1fr auto}.row .mono{display:none}.row .thm{display:block;grid-column:1/-1;aspect-ratio:16/8;overflow:hidden;border:1px solid var(--line)}.row .thm img{width:100%;height:100%;object-fit:cover;object-position:top}.pr,.pr tbody,.pr tr,.pr td{display:block;width:100%!important}.pr td{padding:10px 0}.pr tr{padding:22px 0}.pr .go{text-align:left}section{padding:64px 0}.vf{aspect-ratio:16/9}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="wrap hd-in">
+ <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#c6f432"/><path d="M8 13V8h5M24 13V8h-5M8 19v5h5M24 19v5h-5" fill="none" stroke="#0c0e11" stroke-width="2.6" stroke-linecap="round"/></svg>One Screen</a>
+ <nav class="nav" aria-label="Sections"><a href="#why">Approach</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+ <a class="btn sm" href="#contact">Start a project</a>
+</div></header>
+<main id="main">
+<div class="wrap" id="top">
+ <div class="hero">
+  <h1>One screen.<br><span>One job.</span></h1>
+  <div class="side"><span class="mono">Landing page studio / 2026</span><p>We build single-page sites that explain your offer above the fold and make the next step obvious. Fast, light, and free of third-party scripts.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#work">See the work ↗</a><a class="btn line" href="#pricing">Pricing</a></div></div>
+ </div>
+ <div class="vf rv" aria-hidden="true">
+  <svg viewBox="0 0 840 320" preserveAspectRatio="xMidYMid slice"><g stroke="#c6f432" stroke-width="3" fill="none" stroke-linecap="square"><path d="M40 70V40h30M800 70V40h-30M40 250v30h30M800 250v30h-30"/></g>
+   <rect x="120" y="70" width="420" height="22" fill="#eceef2"/><rect x="120" y="104" width="300" height="22" fill="#eceef2"/><rect x="120" y="150" width="250" height="9" fill="#3a404b"/><rect x="120" y="168" width="200" height="9" fill="#3a404b"/>
+   <rect x="120" y="204" width="132" height="38" fill="#c6f432"/><rect x="264" y="204" width="132" height="38" fill="none" stroke="#3a404b" stroke-width="2"/>
+   <rect x="600" y="70" width="150" height="172" fill="none" stroke="#3a404b" stroke-width="2"/><rect x="618" y="88" width="114" height="64" fill="#1d222a"/><rect x="618" y="166" width="80" height="8" fill="#3a404b"/><rect x="618" y="182" width="56" height="8" fill="#3a404b"/>
+   <rect class="cur" x="426" y="104" width="14" height="22" fill="#c6f432"/></svg>
+  <span class="mono cap">viewport 1440 × 900</span><span class="mono cap r">everything above the fold</span>
+ </div>
+</div>
+<div class="tick" aria-hidden="true"><div><span>Clear offer</span><span>Fast load</span><span>Responsive</span><span>No trackers</span><span>Two languages</span><span>Live in days</span><span>Clear offer</span><span>Fast load</span><span>Responsive</span><span>No trackers</span><span>Two languages</span><span>Live in days</span></div></div>
+
+<section id="why"><div class="wrap">
+ <div class="hd2 rv"><h2>Approach</h2><span class="mono">01 / why one screen</span></div>
+ <div class="manifest">
+  <article class="rv"><span class="n">/01</span><h3>One message</h3><p>A visitor decides in seconds. We write the offer and the single action first, then design around them.</p></article>
+  <article class="rv"><span class="n">/02</span><h3>One file</h3><p>Each page is a single HTML file with its own fonts and images. No page builders, no waiting on someone else’s servers.</p></article>
+  <article class="rv"><span class="n">/03</span><h3>One clean surface</h3><p>A strict content security policy, no third-party scripts, and an email address that never sits in the markup as plain text.</p></article>
+ </div>
+</div></section>
+
+<section id="work" style="padding-top:10px"><div class="wrap">
+ <div class="hd2 rv"><h2>Selected work</h2><span class="mono">02 / six niches, twelve designs</span></div>
+ <div class="wk">
+  <div class="rows rv" id="rows">
+   <a class="row" href="../../saas/en/index.html" data-img="../../assets/thumbs/saas-en.jpg"><span class="mono">01</span><b>Datalane <i class="mono">SaaS / analytics</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/saas-en.jpg" alt="Datalane landing page" loading="lazy"></span></a>
+   <a class="row" href="../../salon/en/index.html" data-img="../../assets/thumbs/salon-en.jpg"><span class="mono">02</span><b>Lumière <i class="mono">Beauty salon</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/salon-en.jpg" alt="Lumière beauty salon landing page" loading="lazy"></span></a>
+   <a class="row" href="../../master/en/index.html" data-img="../../assets/thumbs/master-en.jpg"><span class="mono">03</span><b>Handy Key <i class="mono">Handyman</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/master-en.jpg" alt="Handy Key handyman landing page" loading="lazy"></span></a>
+   <a class="row" href="../../lawyer/en/index.html" data-img="../../assets/thumbs/lawyer-en.jpg"><span class="mono">04</span><b>Reval &amp; Partners <i class="mono">Law practice</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/lawyer-en.jpg" alt="Reval and Partners law practice landing page" loading="lazy"></span></a>
+   <a class="row" href="../../cafe/en/index.html" data-img="../../assets/thumbs/cafe-en.jpg"><span class="mono">05</span><b>Warm Crumb <i class="mono">Café &amp; bakery</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/cafe-en.jpg" alt="Warm Crumb café landing page" loading="lazy"></span></a>
+   <a class="row" href="../../restaurant/en/index.html" data-img="../../assets/thumbs/restaurant-en.jpg"><span class="mono">06</span><b>Verde &amp; Oro <i class="mono">Restaurant</i></b><span class="ar">→</span><span class="thm"><img src="../../assets/thumbs/restaurant-en.jpg" alt="Verde and Oro restaurant landing page" loading="lazy"></span></a>
+  </div>
+  <div class="pv rv" aria-hidden="true"><img id="pv" src="../../assets/thumbs/saas-en.jpg" alt=""></div>
+ </div>
+ <p class="mono" style="margin-top:22px">All brands are fictional demo projects. <a href="../../index.html" style="color:var(--lime)">Full portfolio →</a></p>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+ <div class="hd2 rv"><h2>Pricing</h2><span class="mono">03 / fixed price, 3–7 days, 2 revision rounds</span></div>
+ <table class="pr rv"><tbody>
+  <tr><td class="nm">Start</td><td class="ds"><ul><li>One landing page, 4–5 sections</li><li>Responsive layout</li><li>Contact form to your inbox</li><li>Publishing on GitHub Pages</li></ul></td><td class="pc">$120</td><td class="go"><a class="btn line" href="#contact" data-pick="Start — $120">Pick ↗</a></td></tr>
+  <tr class="hot"><td class="nm">Business</td><td class="ds"><ul><li>Up to 8 sections, structured offer</li><li>Interactive element: calculator, quiz or filters</li><li>Help with copy and positioning</li><li>Everything in Start</li></ul></td><td class="pc">$290</td><td class="go"><a class="btn" href="#contact" data-pick="Business — $290">Pick ↗</a></td></tr>
+  <tr><td class="nm">Full</td><td class="ds"><ul><li>Custom design for your brand</li><li>Two language versions</li><li>Animation and rich interaction</li><li>Everything in Business</li></ul></td><td class="pc">$550</td><td class="go"><a class="btn line" href="#contact" data-pick="Full — $550">Pick ↗</a></td></tr>
+ </tbody></table>
+ <div class="fastbar rv"><span>In a hurry? Get a landing page in <b>48 hours</b> for <b>$190</b>.</span><a class="btn line sm" href="../../fast48/en/index.html">See the 48h offer →</a></div>
+</div></section>
+
+<section id="process" style="padding-top:10px"><div class="wrap">
+ <div class="hd2 rv"><h2>Process</h2><span class="mono">04 / four steps</span></div>
+ <ol class="proc">
+  <li class="rv"><span class="mono">Step 1</span><h3>Brief</h3><p>A short questionnaire: what you do, who buys, what a visitor should do next.</p></li>
+  <li class="rv"><span class="mono">Step 2</span><h3>Structure &amp; style</h3><p>We agree on sections, copy and the look while changes are still cheap.</p></li>
+  <li class="rv"><span class="mono">Step 3</span><h3>Build</h3><p>Page assembly, checks on phone and desktop, and a live preview link.</p></li>
+  <li class="rv"><span class="mono">Step 4</span><h3>Revise &amp; launch</h3><p>Two revision rounds, then publishing at a free GitHub Pages address.</p></li>
+ </ol>
+</div></section>
+
+<section id="faq" style="padding-top:10px"><div class="wrap" style="max-width:860px">
+ <div class="hd2 rv"><h2>FAQ</h2><span class="mono">05 / answers</span></div>
+ <details class="rv"><summary>What’s included in the price?</summary><p>One landing page: structure, design, responsive build, a contact form and publishing. Extra pages or new sections after sign-off are quoted separately.</p></details>
+ <details class="rv"><summary>Do I need my own domain and hosting?</summary><p>Not to start. The page is published for free on GitHub Pages. You can connect your own domain later.</p></details>
+ <details class="rv"><summary>Who provides the copy and photos?</summary><p>Ideally you do, since they are yours and more accurate. With Business and Full we help shape the structure and the offer.</p></details>
+ <details class="rv"><summary>What counts as a revision round?</summary><p>You get a working version, send one consolidated list of comments, and we apply them. We do that twice, then launch.</p></details>
+ <details class="rv"><summary>Does the contact form really send something?</summary><p>The form gathers the details and opens a ready email in your mail app. Server-side delivery or CRM hookups are quoted separately.</p></details>
+</div></section>
+
+<section id="contact" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap ct">
+ <div class="rv"><span class="mono">06 / contact</span><h2 style="margin-top:14px">Tell us<br>about <span>it.</span></h2><p>Two sentences about the project are enough. We will reply with the right plan and timing within one business day.</p><div class="mailline"><span class="eml"><noscript>hello.c.blake [at] gmail.com</noscript></span></div></div>
+ <form id="brief" class="rv" novalidate>
+  <label>Name<input id="f-name" autocomplete="name" maxlength="80" placeholder="How should we address you"></label>
+  <label>Reply-to email<input id="f-contact" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></label>
+  <label>What do you need<select id="f-type"><option>Start — $120</option><option>Business — $290</option><option>Full — $550</option><option>Landing page in 48 hours — $190</option><option>Not sure yet, need advice</option></select></label>
+  <label>About the project<textarea id="f-msg" maxlength="800" placeholder="What you do and what a visitor should do on the page"></textarea></label>
+  <button class="btn" type="submit">Prepare the email</button>
+  <p class="res" id="res" role="status" aria-live="polite"></p>
+  <a class="btn line" id="send" href="#" hidden>Open the email in your mail app</a>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Design &amp; development: Catherine Black · © 2026 One Screen. All rights reserved.</span><a href="../../index.html">← Portfolio</a></div></footer>
+<script>
+window.T={err:'Please enter your name and a valid email address.',ok:'{n}, your email is ready. Press the button below to open it in your mail app.',subj:'Enquiry from One Screen',nm:'Name',ct:'Email',tp:'Request'};
+(function(){var im=document.getElementById('pv');document.querySelectorAll('.row').forEach(function(r){function s(){im.src=r.getAttribute('data-img')}r.addEventListener('mouseenter',s);r.addEventListener('focus',s)})})();
+</script>
+<script>
+(function(){'use strict';
+var U='hello.c.blake',D='gmail.com',T=window.T||{};
+function q(s,r){return (r||document).querySelector(s)}
+function qa(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+qa('.eml').forEach(function(el){var a=document.createElement('a');a.href='mailto:'+U+'@'+D;a.textContent=U+'@'+D;el.textContent='';el.appendChild(a)});
+var rv=qa('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});rv.forEach(function(n){io.observe(n)})}else{rv.forEach(function(n){n.classList.add('in')})}
+var f=q('#brief');
+if(f){
+ qa('[data-pick]').forEach(function(b){b.addEventListener('click',function(){var s=q('#f-type'),v=b.getAttribute('data-pick');for(var i=0;i<s.options.length;i++){if(s.options[i].value===v){s.selectedIndex=i}}})});
+ f.addEventListener('submit',function(ev){ev.preventDefault();
+  var n=q('#f-name'),c=q('#f-contact'),t=q('#f-type'),m=q('#f-msg'),res=q('#res'),send=q('#send');
+  [n,c].forEach(function(x){x.classList.remove('bad')});
+  var bad=false;
+  if(n.value.trim().length<2){n.classList.add('bad');bad=true}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.value.trim())){c.classList.add('bad');bad=true}
+  if(bad){res.textContent=T.err;res.className='res err';send.hidden=true;return}
+  var body=T.nm+': '+n.value.trim()+'\n'+T.ct+': '+c.value.trim()+'\n'+T.tp+': '+t.value+'\n\n'+m.value.trim();
+  send.href='mailto:'+U+'@'+D+'?subject='+encodeURIComponent(T.subj+' — '+t.value)+'&body='+encodeURIComponent(body);
+  send.hidden=false;res.textContent=T.ok.replace('{n}',n.value.trim());res.className='res ok';
+ });
+}
+})();
+
+</script>
+</body>
+</html>

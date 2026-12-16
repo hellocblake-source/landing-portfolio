@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лендинг за 48 часов — 12 000 ₽ · Один экран</title>
+<meta name="description" content="Лендинг за 48 часов: до 5 блоков, адаптив, форма заявки и публикация. 12 000 ₽, один круг правок. Предложение студии «Один экран».">
+<meta property="og:title" content="Лендинг за 48 часов — 12 000 ₽">
+<meta property="og:description" content="Быстрый запуск одностраничного сайта: 2 дня от брифа до публикации.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff3d00'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='900' font-size='15' fill='%23fff'%3E48%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root{--bg:#fffdf6;--ink:#0b0b0b;--red:#ff3d00;--yel:#ffe14d;--mute:#4a4a4a;--b:2.5px solid #0b0b0b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img,svg{display:block;max-width:100%}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3,.big{font-family:'Montserrat','Inter',sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--yel);padding:8px 12px;z-index:99}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.hd{position:sticky;top:0;z-index:30;background:var(--yel);border-bottom:var(--b)}
+.hd-in{display:flex;justify-content:space-between;align-items:center;height:62px;gap:14px}
+.logo{font-family:'Montserrat',sans-serif;font-weight:900;text-decoration:none;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.logo b{background:var(--ink);color:var(--yel);padding:3px 9px;border-radius:6px}
+.nav{display:flex;gap:22px;font-weight:600;font-size:.9rem}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;font-size:.92rem;background:var(--red);color:#fff;border:var(--b);border-radius:12px;box-shadow:5px 5px 0 var(--ink);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.w{background:#fff;color:var(--ink)}.btn.y{background:var(--yel);color:var(--ink)}
+.btn.sm{padding:9px 16px;font-size:.78rem;box-shadow:3px 3px 0 var(--ink)}
+.hero{padding:64px 0 52px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.stk{display:inline-block;background:var(--ink);color:var(--yel);font-weight:700;font-size:.82rem;padding:6px 12px;border-radius:8px;transform:rotate(-2deg);margin-bottom:20px}
+.hero h1{font-size:clamp(2.7rem,7.2vw,6rem)}
+.hero h1 mark{background:var(--yel);padding:0 .12em;box-shadow:inset 0 -.18em 0 var(--red);color:inherit}
+.hero p.lead{font-size:1.15rem;color:var(--mute);margin:24px 0 30px;max-width:44ch}
+.cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.pricetag{position:relative;display:inline-block;background:var(--red);color:#fff;border:var(--b);border-radius:14px;padding:10px 20px;transform:rotate(3deg);box-shadow:5px 5px 0 var(--ink)}
+.pricetag b{font-family:'Montserrat';font-size:1.8rem;font-weight:900}
+.clock{background:var(--ink);color:#fff;border-radius:26px;padding:34px 28px;border:var(--b);box-shadow:10px 10px 0 var(--red);text-align:center;position:relative}
+.clock .mono{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
+.clock .t{font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:clamp(2.6rem,7vw,4.6rem);color:var(--yel);letter-spacing:-.04em;margin:10px 0;font-variant-numeric:tabular-nums}
+.clock .bar{height:14px;background:#2a2a2a;border-radius:7px;overflow:hidden}
+.clock .bar i{display:block;height:100%;width:0;background:var(--red);border-radius:7px;transition:width 1s linear}
+.clock small{display:block;margin-top:14px;color:#aaa;font-size:.84rem}
+section{padding:84px 0}
+.sh{margin-bottom:40px}.sh h2{font-size:clamp(2rem,5vw,3.6rem)}.sh p{margin-top:14px;color:var(--mute);max-width:56ch}
+.inc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.inc article{border:var(--b);border-radius:18px;padding:26px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+.inc article:nth-child(3n+2){background:var(--yel)}
+.inc .n{font-family:'Montserrat';font-weight:900;font-size:2.6rem;color:var(--red);line-height:1}
+.inc h3{font-size:1.2rem;margin:10px 0 6px}.inc p{font-size:.95rem;color:#333}
+.tl{border:var(--b);border-radius:24px;background:#fff;padding:30px;box-shadow:8px 8px 0 var(--ink)}
+.tl-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tl-top .big{font-size:clamp(1.8rem,4vw,2.8rem)}.tl-top .big span{color:var(--red)}
+.seg{display:grid;grid-template-columns:6fr 14fr 20fr 8fr;gap:4px;margin:6px 0}
+.seg i{height:14px;background:#e8e4d6;border:2px solid var(--ink);border-radius:7px;transition:background .25s}
+.seg i.on{background:var(--yel)}.seg i.cur{background:var(--red)}
+input[type=range]{width:100%;accent-color:var(--red);height:34px;cursor:pointer;margin:6px 0 12px}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px}
+.stg{border:2.5px solid #cfc9b5;border-radius:14px;padding:16px;color:#777;transition:all .25s}
+.stg b{font-family:'Montserrat';text-transform:uppercase;font-size:.78rem;display:block;margin-bottom:6px}
+.stg h3{font-size:1.05rem;margin-bottom:6px}.stg p{font-size:.88rem}
+.stg.act{border-color:var(--ink);background:var(--yel);color:var(--ink);transform:translateY(-4px);box-shadow:4px 4px 0 var(--ink)}
+.ex{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;font-weight:700;font-size:.92rem;padding:10px 16px;border:var(--b);border-radius:999px;background:#fff;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--yel)}
+.exp{margin-top:22px;color:var(--mute)}
+.shot{border:var(--b);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:#eee;aspect-ratio:16/10;display:block}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.deal{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px}
+.pc{background:var(--red);color:#fff;border:var(--b);border-radius:24px;padding:34px;box-shadow:8px 8px 0 var(--ink)}
+.pc .big{font-size:clamp(3rem,7vw,5rem)}.pc p{margin:10px 0 22px;opacity:.95}
+.need{border:var(--b);border-radius:24px;padding:34px;background:#fff}
+.need h3{font-size:1.5rem;margin-bottom:16px}.need ul{list-style:none;display:grid;gap:12px}
+.need li{padding-left:34px;position:relative}.need li::before{content:"✓";position:absolute;left:0;top:-2px;width:24px;height:24px;border-radius:50%;background:var(--yel);border:2px solid var(--ink);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+.need .warn{margin-top:20px;padding:14px 16px;background:var(--yel);border-radius:12px;font-size:.92rem;border:2px dashed var(--ink)}
+details{border:var(--b);border-radius:16px;background:#fff;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-family:'Montserrat';font-weight:900;font-size:1.5rem;line-height:1;color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 20px;color:var(--mute)}
+.order{background:var(--ink);color:#fff;border-radius:34px 34px 0 0}
+.order .oin{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.order h2{font-size:clamp(2.2rem,5vw,4rem);color:var(--yel)}
+.order p{color:#ccc;margin:18px 0}
+.mailbox{display:inline-block;background:var(--yel);color:var(--ink);padding:12px 18px;border-radius:12px;font-weight:800}.mailbox a{text-decoration:none}
+form{background:#fff;color:var(--ink);border-radius:22px;border:var(--b);padding:28px;display:grid;gap:14px;box-shadow:8px 8px 0 var(--red)}
+label{display:grid;gap:6px;font-weight:700;font-size:.88rem}
+input,select,textarea{font:inherit;font-weight:400;padding:12px 14px;border:var(--b);border-radius:10px;background:#fff;width:100%}
+input.bad{border-color:var(--red);background:#fff0ec}
+textarea{min-height:100px;resize:vertical}
+.res{min-height:1.4em;font-size:.92rem;font-weight:600}.res.ok{color:#0a7a3d}.res.err{color:var(--red)}
+#send{justify-self:start}
+footer{background:var(--ink);color:#aaa;padding:26px 0 40px;font-size:.88rem;border-top:1px solid #333}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.hero,.ex,.deal,.order .oin{grid-template-columns:1fr}.inc{grid-template-columns:1fr}.stages{grid-template-columns:1fr 1fr}.nav{display:none}section{padding:58px 0}.hero{padding-top:38px}}
+@media (max-width:520px){.stages{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="hd"><div class="wrap hd-in">
+ <a class="logo" href="#top"><b>48</b> часов</a>
+ <nav class="nav" aria-label="Разделы"><a href="#inc">Что входит</a><a href="#hours">Как идут часы</a><a href="#ex">Примеры</a><a href="#deal">Условия</a><a href="#faq">Вопросы</a></nav>
+ <a class="btn sm" href="#order">Заказать</a>
+</div></header>
+<main id="main">
+<div class="wrap" id="top"><div class="hero">
+ <div>
+  <span class="stk">Предложение студии «Один экран»</span>
+  <h1>Лендинг<br>за <mark>48 часов</mark></h1>
+  <p class="lead">Быстрый запуск одностраничного сайта, когда нужно «вчера»: два дня от готового брифа до публикации. Без бесконечных согласований и без потери качества.</p>
+  <div class="cta"><a class="btn" href="#order">Заказать лендинг</a><span class="pricetag"><b>12 000 ₽</b></span></div>
+ </div>
+ <div class="clock rv" aria-label="Демонстрационный таймер">
+  <span class="mono">осталось до публикации</span>
+  <div class="t" id="clk" aria-hidden="true">48:00:00</div>
+  <div class="bar" aria-hidden="true"><i id="clkbar"></i></div>
+  <small>Демо-таймер: так выглядит отсчёт после старта проекта</small>
+ </div>
+</div></div>
+
+<section id="inc" style="padding-top:20px"><div class="wrap">
+ <div class="sh rv"><h2>Что входит</h2><p>Один законченный лендинг, который можно сразу показывать клиентам.</p></div>
+ <div class="inc">
+  <article class="rv"><div class="n">01</div><h3>Лендинг до 5 блоков</h3><p>Первый экран с предложением, выгоды, как это работает, отзывы или цены, призыв к действию.</p></article>
+  <article class="rv"><div class="n">02</div><h3>Адаптив</h3><p>Одинаково удобно на телефоне, планшете и компьютере. Проверяем перед сдачей.</p></article>
+  <article class="rv"><div class="n">03</div><h3>Форма заявки</h3><p>Посетитель оставляет имя и почту, вы получаете готовое письмо с данными.</p></article>
+  <article class="rv"><div class="n">04</div><h3>Публикация</h3><p>Выкладываем на GitHub Pages: рабочая ссылка, которую можно отправить сразу.</p></article>
+  <article class="rv"><div class="n">05</div><h3>Безопасная вёрстка</h3><p>Без сторонних скриптов, почта не лежит в коде открытым текстом.</p></article>
+  <article class="rv"><div class="n">06</div><h3>1 круг правок</h3><p>Присылаете единым списком замечания, мы вносим их в рамках тех же 48 часов.</p></article>
+ </div>
+</div></section>
+
+<section id="hours" style="padding-top:20px"><div class="wrap">
+ <div class="sh rv"><h2>Как идут 48 часов</h2><p>Подвигайте ползунок или нажмите «Запустить» и посмотрите, чем занят проект в каждый момент.</p></div>
+ <div class="tl rv">
+  <div class="tl-top"><div class="big">Час <span id="hn">0</span> из 48</div><button class="btn y sm" type="button" id="play">▶ Запустить</button></div>
+  <div class="seg" aria-hidden="true"><i data-s="0"></i><i data-s="1"></i><i data-s="2"></i><i data-s="3"></i></div>
+  <input type="range" id="hr" min="0" max="48" step="1" value="0" aria-label="Час проекта от 0 до 48">
+  <div class="stages">
+   <div class="stg act" data-s="0"><b>0–6 ч</b><h3>Бриф и материалы</h3><p>Заполняем анкету, вы присылаете тексты, логотип и фото.</p></div>
+   <div class="stg" data-s="1"><b>6–20 ч</b><h3>Структура и дизайн</h3><p>Собираем блоки, выбираем стиль, цвета и шрифты.</p></div>
+   <div class="stg" data-s="2"><b>20–40 ч</b><h3>Вёрстка</h3><p>Делаем страницу, форму, адаптив и проверяем на устройствах.</p></div>
+   <div class="stg" data-s="3"><b>40–48 ч</b><h3>Правки и запуск</h3><p>Один круг правок и публикация на рабочий адрес.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="ex" style="padding-top:20px"><div class="wrap">
+ <div class="sh rv"><h2>Какой это будет лендинг</h2><p>Выберите нишу, чтобы посмотреть пример качества. В 48 часов укладывается страница такого уровня, но проще по объёму.</p></div>
+ <div class="ex rv">
+  <div><div class="chips" role="group" aria-label="Ниша примера">
+   <button class="chip" type="button" data-k="saas" aria-pressed="true">SaaS</button><button class="chip" type="button" data-k="salon" aria-pressed="false">Салон</button><button class="chip" type="button" data-k="master" aria-pressed="false">Мастер</button><button class="chip" type="button" data-k="lawyer" aria-pressed="false">Юрист</button><button class="chip" type="button" data-k="cafe" aria-pressed="false">Кафе</button><button class="chip" type="button" data-k="restaurant" aria-pressed="false">Ресторан</button></div>
+   <p class="exp" id="exn">Datalane: платформа бизнес-аналитики. Нажмите на картинку, чтобы открыть живой сайт.</p></div>
+  <a class="shot" id="exl" href="../../saas/ru/index.html"><img id="exi" src="../../assets/thumbs/saas-ru.jpg" alt="Пример лендинга Datalane"></a>
+ </div>
+</div></section>
+
+<section id="deal" style="padding-top:20px"><div class="wrap">
+ <div class="sh rv"><h2>Условия</h2></div>
+ <div class="deal">
+  <div class="pc rv"><div class="big">12 000 ₽</div><p>Фиксированная цена за один лендинг до 5 блоков. Срок: 48 часов, один круг правок.</p><a class="btn w" href="#order" data-pick="Лендинг за 48 часов — 12 000 ₽">Заказать</a></div>
+  <div class="need rv"><h3>Что нужно от вас</h3><ul><li>Заполненный бриф: чем занимаетесь, кому продаёте, что должен сделать посетитель</li><li>Тексты или хотя бы тезисы для каждого блока</li><li>Логотип и фотографии, если они есть</li><li>Быстрые ответы на уточнения в течение рабочего дня</li></ul><p class="warn"><b>Важно:</b> 48 часов отсчитываются с момента, когда у нас есть заполненный бриф и материалы. Если нужно больше блоков или страниц, подойдёт обычный тариф из <a href="../../studio/ru/index.html#price">студии «Один экран»</a>.</p></div>
+ </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap" style="max-width:820px">
+ <div class="sh rv"><h2>Вопросы</h2></div>
+ <details class="rv"><summary>Почему так быстро?</summary><p>Страница строится на готовой проверенной основе, а структуру мы согласуем заранее. Поэтому уходит время только на ваши данные и стиль.</p></details>
+ <details class="rv"><summary>Что, если нужно больше пяти блоков?</summary><p>Тогда лучше взять обычный тариф: у него срок от 3 до 7 дней и больше возможностей для структуры.</p></details>
+ <details class="rv"><summary>Нужен ли домен и хостинг?</summary><p>Нет. Публикуем бесплатно на GitHub Pages. Свой домен можно подключить позже.</p></details>
+ <details class="rv"><summary>А если правок будет больше одного круга?</summary><p>Дополнительные правки обсуждаются отдельно и не входят в эти 48 часов.</p></details>
+ <details class="rv"><summary>Как работает форма на сайте?</summary><p>Форма собирает данные и открывает письмо в почтовой программе посетителя. Серверный приём заявок обсуждается отдельно.</p></details>
+</div></section>
+
+<section id="order" class="order" style="padding-bottom:70px"><div class="wrap oin">
+ <div class="rv"><h2>Запустим<br>таймер?</h2><p>Напишите пару строк о проекте. Ответим в течение рабочего дня и подтвердим, укладывается ли задача в 48 часов.</p><div class="mailbox"><span class="eml"><noscript>ppgolik [at] mail.ru</noscript></span></div></div>
+ <form id="brief" class="rv" novalidate>
+  <label>Имя<input id="f-name" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться"></label>
+  <label>Почта для ответа<input id="f-contact" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></label>
+  <label>Что нужно<select id="f-type"><option>Лендинг за 48 часов — 12 000 ₽</option><option>Старт — 8 000 ₽</option><option>Бизнес — 18 000 ₽</option><option>Под ключ — 35 000 ₽</option><option>Пока не знаю, нужна консультация</option></select></label>
+  <label>О проекте<textarea id="f-msg" maxlength="800" placeholder="Ниша, цель страницы, когда нужен результат"></textarea></label>
+  <button class="btn" type="submit">Подготовить письмо</button>
+  <p class="res" id="res" role="status" aria-live="polite"></p>
+  <a class="btn y" id="send" href="#" hidden>Открыть письмо в почте</a>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Дизайн и вёрстка: Екатерина Чернявская · © 2026 Один экран. Все права защищены.</span><a href="../../index.html">← К портфолио</a></div></footer>
+<script>
+window.T={err:'Укажите имя и корректный адрес почты.',ok:'{n}, письмо подготовлено. Нажмите кнопку ниже, чтобы открыть его в почтовой программе.',subj:'Заявка: лендинг за 48 часов',nm:'Имя',ct:'Почта',tp:'Что нужно'};
+(function(){
+var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function p2(n){return (n<10?'0':'')+n}
+// demo clock
+var clk=document.getElementById('clk'),cb=document.getElementById('clkbar'),left=48*3600-1;
+function paint(){var h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;clk.textContent=p2(h)+':'+p2(m)+':'+p2(s);cb.style.width=((48*3600-left)/(48*3600)*100).toFixed(2)+'%'}
+paint();if(!calm){setInterval(function(){left=left>0?left-1:48*3600-1;paint()},1000)}
+// timeline
+var hr=document.getElementById('hr'),hn=document.getElementById('hn'),st=document.querySelectorAll('.stg'),sg=document.querySelectorAll('.seg i'),pb=document.getElementById('play'),tm=null;
+function stage(h){return h<6?0:h<20?1:h<40?2:3}
+function upd(){var h=+hr.value,s=stage(h);hn.textContent=h;st.forEach(function(e,i){e.classList.toggle('act',i===s)});sg.forEach(function(e,i){e.className=i<s?'on':i===s?'cur':''})}
+hr.addEventListener('input',upd);upd();
+function stop(){if(tm){clearInterval(tm);tm=null}pb.textContent='▶ Запустить'}
+pb.addEventListener('click',function(){if(tm){stop();return}if(calm){hr.value=48;upd();return}if(+hr.value>=48)hr.value=0;pb.textContent='❚❚ Пауза';tm=setInterval(function(){if(+hr.value>=48){stop();return}hr.value=+hr.value+1;upd()},140)});
+hr.addEventListener('pointerdown',stop);
+// examples
+var EX={saas:['Datalane: платформа бизнес-аналитики. Нажмите на картинку, чтобы открыть живой сайт.','Пример лендинга Datalane'],salon:['Lumière: салон красоты с услугами, ценами и онлайн-записью.','Пример лендинга салона красоты Lumière'],master:['Мастер Ключ: мастер на час, калькулятор стоимости и заявка.','Пример лендинга мастера на час'],lawyer:['Reval & Partners: юридическая практика, квиз и консультация.','Пример лендинга юридической практики'],cafe:['Тёплый хлеб: кофейня и пекарня, меню и контакты.','Пример лендинга кофейни'],restaurant:['Verde & Oro: ресторан, сезонное меню и бронирование.','Пример лендинга ресторана']};
+var ch=document.querySelectorAll('.chip');
+ch.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');ch.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.getElementById('exi').src='../../assets/thumbs/'+k+'-ru.jpg';document.getElementById('exi').alt=EX[k][1];document.getElementById('exl').href='../../'+k+'/ru/index.html';document.getElementById('exn').textContent=EX[k][0]})});
+})();
+</script>
+<script>
+(function(){'use strict';
+var U='ppgolik',D='mail.ru',T=window.T||{};
+function q(s,r){return (r||document).querySelector(s)}
+function qa(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+qa('.eml').forEach(function(el){var a=document.createElement('a');a.href='mailto:'+U+'@'+D;a.textContent=U+'@'+D;el.textContent='';el.appendChild(a)});
+var rv=qa('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});rv.forEach(function(n){io.observe(n)})}else{rv.forEach(function(n){n.classList.add('in')})}
+var f=q('#brief');
+if(f){
+ qa('[data-pick]').forEach(function(b){b.addEventListener('click',function(){var s=q('#f-type'),v=b.getAttribute('data-pick');for(var i=0;i<s.options.length;i++){if(s.options[i].value===v){s.selectedIndex=i}}})});
+ f.addEventListener('submit',function(ev){ev.preventDefault();
+  var n=q('#f-name'),c=q('#f-contact'),t=q('#f-type'),m=q('#f-msg'),res=q('#res'),send=q('#send');
+  [n,c].forEach(function(x){x.classList.remove('bad')});
+  var bad=false;
+  if(n.value.trim().length<2){n.classList.add('bad');bad=true}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.value.trim())){c.classList.add('bad');bad=true}
+  if(bad){res.textContent=T.err;res.className='res err';send.hidden=true;return}
+  var body=T.nm+': '+n.value.trim()+'\n'+T.ct+': '+c.value.trim()+'\n'+T.tp+': '+t.value+'\n\n'+m.value.trim();
+  send.href='mailto:'+U+'@'+D+'?subject='+encodeURIComponent(T.subj+' — '+t.value)+'&body='+encodeURIComponent(body);
+  send.hidden=false;res.textContent=T.ok.replace('{n}',n.value.trim());res.className='res ok';
+ });
+}
+})();
+
+</script>
+</body>
+</html>
